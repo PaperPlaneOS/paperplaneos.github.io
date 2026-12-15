@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add games: PaperPlane Docs</title>
+<meta name="description" content="Games are stored on the GAMES drive of the microSD card, in one folder for each system. PaperPlane does not include games or BIOS files.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Add games: PaperPlane Docs">
+<meta property="og:description" content="Games are stored on the GAMES drive of the microSD card, in one folder for each system. PaperPlane does not include games or BIOS files.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Add games</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html" aria-current="page">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Add games</h1>
+<p class="lead">Games are stored on the <code>GAMES</code> drive of the microSD card, in one folder for each system. PaperPlane does not include
+games or BIOS files.</p>
+<h2 id="copy-games-from-a-computer">Copy games from a computer</h2>
+<ol>
+<li>Power off the device and insert the card into your computer.</li>
+<li>Open the drive named <code>GAMES</code>. It is created the first time PaperPlane starts.</li>
+<li>Copy each game to the folder for its system.</li>
+<li>Eject the card safely and return it to the device.</li>
+</ol>
+<p>Games can also be copied over Wi-Fi. See <a href="file-transfer.html">File transfer</a>.</p>
+<p>A system appears in the menu when its folder contains a game. Games can be organised in subfolders.</p>
+<h2 id="game-folders">Game folders</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Folder</th>
+<th>Files</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Game Boy</td>
+<td><code>Roms/GB</code></td>
+<td>.gb .gbc .dmg .zip</td>
+</tr>
+<tr>
+<td>Game Boy Color</td>
+<td><code>Roms/GBC</code></td>
+<td>.gbc .gb .dmg .zip</td>
+</tr>
+<tr>
+<td>Game Boy Advance</td>
+<td><code>Roms/GBA</code></td>
+<td>.gba .bin .agb .zip</td>
+</tr>
+<tr>
+<td>Super Game Boy</td>
+<td><code>Roms/SGB</code></td>
+<td>.gb .gbc .sgb .zip</td>
+</tr>
+<tr>
+<td>NES</td>
+<td><code>Roms/NES</code></td>
+<td>.nes .fds .unf .unif .zip</td>
+</tr>
+<tr>
+<td>Super Nintendo</td>
+<td><code>Roms/SNES</code></td>
+<td>.sfc .smc .swc .fig .bs .st .zip</td>
+</tr>
+<tr>
+<td>Nintendo 64</td>
+<td><code>Roms/N64</code></td>
+<td>.z64 .n64 .v64 .zip</td>
+</tr>
+<tr>
+<td>Pokémon Mini</td>
+<td><code>Roms/PKM</code></td>
+<td>.min .zip</td>
+</tr>
+<tr>
+<td>Master System</td>
+<td><code>Roms/SMS</code></td>
+<td>.sms .zip</td>
+</tr>
+<tr>
+<td>Game Gear</td>
+<td><code>Roms/GG</code></td>
+<td>.gg .zip</td>
+</tr>
+<tr>
+<td>SG-1000</td>
+<td><code>Roms/SG1000</code></td>
+<td>.sg .sc .zip</td>
+</tr>
+<tr>
+<td>Mega Drive / Genesis</td>
+<td><code>Roms/MD</code></td>
+<td>.md .gen .smd .bin .68k .sgd .zip</td>
+</tr>
+<tr>
+<td>Mega-CD / Sega CD</td>
+<td><code>Roms/SEGACD</code></td>
+<td>.cue .chd .iso .m3u</td>
+</tr>
+<tr>
+<td>32X</td>
+<td><code>Roms/32X</code></td>
+<td>.32x .zip</td>
+</tr>
+<tr>
+<td>Dreamcast</td>
+<td><code>Roms/DC</code></td>
+<td>.chd .cdi .gdi .cue .m3u</td>
+</tr>
+<tr>
+<td>PlayStation</td>
+<td><code>Roms/PS</code></td>
+<td>.cue .chd .pbp .m3u .img .mdf .toc .cbn .iso .exe</td>
+</tr>
+<tr>
+<td>PSP</td>
+<td><code>Roms/PSP</code></td>
+<td>.iso .cso .chd .pbp</td>
+</tr>
+<tr>
+<td>PC Engine</td>
+<td><code>Roms/PCE</code></td>
+<td>.pce .cue .ccd .chd .toc .m3u .zip</td>
+</tr>
+<tr>
+<td>Neo Geo Pocket</td>
+<td><code>Roms/NGP</code></td>
+<td>.ngp .zip</td>
+</tr>
+<tr>
+<td>Neo Geo Pocket Color</td>
+<td><code>Roms/NGPC</code></td>
+<td>.ngc .ngpc .npc .ngp .zip</td>
+</tr>
+<tr>
+<td>WonderSwan</td>
+<td><code>Roms/WSC</code></td>
+<td>.ws .wsc .pc2 .zip</td>
+</tr>
+<tr>
+<td>PICO-8</td>
+<td><code>Roms/PICO8</code></td>
+<td>.p8 .png</td>
+</tr>
+<tr>
+<td>Ports</td>
+<td><code>Roms/PORTS</code></td>
+<td>.sh</td>
+</tr>
+</tbody>
+</table></div>
+<p>Zipped games are supported but take slightly longer to open.</p>
+<h2 id="disc-games">Disc games</h2>
+<ul>
+<li>Keep a <code>.cue</code> file and its <code>.bin</code> files in the same folder. The menu lists only the <code>.cue</code> file.</li>
+<li>Keep a Dreamcast <code>.gdi</code> file and its track files in the same folder.</li>
+<li>For a game with several discs, an <code>.m3u</code> file can list the discs. It is a text file with one disc file name on each
+  line.</li>
+</ul>
+<h2 id="bios-files">BIOS files</h2>
+<p>Place BIOS files in the <code>Bios</code> folder. A folder named after the system, for example <code>Bios/PS</code>, is used instead when it
+exists.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Files</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mega-CD / Sega CD</td>
+<td><code>bios_CD_U.bin</code>, <code>bios_CD_E.bin</code> or <code>bios_CD_J.bin</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>PC Engine</td>
+<td><code>syscard3.pce</code></td>
+<td>For CD games only</td>
+</tr>
+<tr>
+<td>PlayStation</td>
+<td><code>scph1001.bin</code>, <code>scph5501.bin</code>, <code>scph7001.bin</code> and others</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Dreamcast</td>
+<td><code>dc_boot.bin</code> and <code>dc_flash.bin</code>, in <code>Bios/DC/dc</code></td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p>Other systems do not require a BIOS file.</p>
+<h2 id="box-art-and-video-previews">Box art and video previews</h2>
+<p>Box art appears beside the game list. A video preview plays when a game stays selected. Both are optional. Use the same
+file name as the game and place the files in the <code>boxart</code> and <code>video</code> folders inside the game’s folder.</p>
+<p>For <code>Roms/GBA/Skyland.gba</code>:</p>
+<ul>
+<li><strong>Box art:</strong> <code>Roms/GBA/boxart/Skyland.png</code>. PNG or JPEG, up to about 1000 × 1000 pixels.</li>
+<li><strong>Video preview:</strong> <code>Roms/GBA/video/Skyland.mp4</code>. MP4 with H.264 video and AAC audio, up to 480 × 360 pixels and 30
+  frames per second.</li>
+</ul>
+<p>A video size of 320 × 240 pixels is recommended. The screensaver uses the same video previews.</p>
+<p>The <code>.media</code> and <code>.videos</code> folders are also supported. They are used when <code>boxart</code> and <code>video</code> contain no file for the
+game.</p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="install.html"><small>Previous</small>Install</a><a class="next" href="update.html"><small>Next</small>Update</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#copy-games-from-a-computer">Copy games from a computer</a></li><li><a href="#game-folders">Game folders</a></li><li><a href="#disc-games">Disc games</a></li><li><a href="#bios-files">BIOS files</a></li><li><a href="#box-art-and-video-previews">Box art and video previews</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSH: PaperPlane Docs</title>
+<meta name="description" content="SSH provides access to the PaperPlane command line from another computer. It is intended for advanced users and is off by default.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="SSH: PaperPlane Docs">
+<meta property="og:description" content="SSH provides access to the PaperPlane command line from another computer. It is intended for advanced users and is off by default.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: SSH</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html" aria-current="page">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>SSH</h1>
+<p class="lead">SSH provides access to the PaperPlane command line from another computer. It is intended for advanced users and is off
+by default.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The user name and password are the same on every PaperPlane device. Switch SSH on only in a network that you trust,
+and switch it off when it is not in use.</p>
+</div>
+<h2 id="connect">Connect</h2>
+<ol>
+<li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>.</li>
+<li>Set Settings &gt; Network &gt; SSH to On. The device’s address is shown below the settings.</li>
+<li>On the computer, connect as <code>root</code>:</li>
+</ol>
+<pre><code class="language-sh">ssh root@&lt;address&gt;
+</code></pre>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>User</td>
+<td><code>root</code></td>
+</tr>
+<tr>
+<td>Password</td>
+<td><code>paperplane</code></td>
+</tr>
+<tr>
+<td>Port</td>
+<td>22</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="copy-files">Copy files</h2>
+<p>The <code>GAMES</code> drive is at <code>/mnt/games</code>. Files can be copied with <code>scp</code> or any SFTP client:</p>
+<pre><code class="language-sh">scp Skyland.gba root@&lt;address&gt;:/mnt/games/Roms/GBA/
+</code></pre>
+<p>PaperPlane’s system files are read-only.</p>
+<h2 id="use-an-ssh-key">Use an SSH key</h2>
+<ol>
+<li>Copy the contents of the computer’s public key file, for example <code>id_ed25519.pub</code>.</li>
+<li>Add it to the file <code>PaperPlane/ssh/authorized_keys</code> on the <code>GAMES</code> drive, with one key on each line. Create the file
+   if it does not exist.</li>
+<li>Switch SSH off and on again.</li>
+</ol>
+<p>Signing in with the password remains possible.</p>
+<h2 id="availability">Availability</h2>
+<p>SSH runs while Wi-Fi is on, including during games. It stops when the device sleeps and starts again after it wakes.
+Open sessions are closed. The setting is kept after a restart.</p>
+<p>To connect from outside the local network, use <a href="tailscale.html">Tailscale</a>.</p>
+<h2 id="host-key-warning">Host key warning</h2>
+<p>PaperPlane creates its host key when SSH is first switched on and stores it on the <code>GAMES</code> drive. After a new image is
+written to the card, the key is different and the computer shows a warning. Remove the old key from the computer:</p>
+<pre><code class="language-sh">ssh-keygen -R &lt;address&gt;
+</code></pre>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="file-transfer.html"><small>Previous</small>File transfer</a><a class="next" href="tailscale.html"><small>Next</small>Tailscale</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#connect">Connect</a></li><li><a href="#copy-files">Copy files</a></li><li><a href="#use-an-ssh-key">Use an SSH key</a></li><li><a href="#availability">Availability</a></li><li><a href="#host-key-warning">Host key warning</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

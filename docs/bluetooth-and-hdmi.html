@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluetooth and HDMI: PaperPlane Docs</title>
+<meta name="description" content="Anbernic models support Bluetooth controllers and HDMI output to a TV.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Bluetooth and HDMI: PaperPlane Docs">
+<meta property="og:description" content="Anbernic models support Bluetooth controllers and HDMI output to a TV.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Bluetooth and HDMI</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html" aria-current="page">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Bluetooth and HDMI</h1>
+<p class="lead">Anbernic models support Bluetooth controllers and HDMI output to a TV.</p>
+<h2 id="pair-a-controller">Pair a controller</h2>
+<ol>
+<li>Open Settings &gt; Network &gt; Bluetooth and set Bluetooth to On.</li>
+<li>Put the controller in pairing mode. See the controller’s manual.</li>
+<li>Select the controller in the list and press A.</li>
+</ol>
+<p>When pairing is complete, the controller is shown as “Connected”. If it is not listed, press X to scan again.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Bluetooth screen with a connected controller" src="../assets/screens/bluetooth.webp" /></p>
+<p>Bluetooth is for game controllers only. Headphones and speakers are not supported, yet.</p>
+<h2 id="use-a-controller">Use a controller</h2>
+<p>A controller works in the menu and in games. In games, the first controller and the device’s own buttons both control
+player 1. A second controller is player 2.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Controller button</th>
+<th>Function in games</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Home</td>
+<td>Opens RetroArch’s menu</td>
+</tr>
+<tr>
+<td>Home with Start</td>
+<td>Returns to the PaperPlane menu</td>
+</tr>
+</tbody>
+</table></div>
+<p>These combinations are not available on Xbox controllers.</p>
+<p>In a port, a controller that was connected before the port started replaces the device’s own buttons.</p>
+<h2 id="reconnect-or-remove-a-controller">Reconnect or remove a controller</h2>
+<p>To reconnect a paired controller, press its Home button, or select it in the list and press A. Bluetooth is switched off
+during sleep, so the controller must be reconnected after the device wakes.</p>
+<p>To remove a controller, select it and press Y.</p>
+<p>PaperPlane remembers whether Bluetooth was on when the device was powered off. Switch it off when it is not in use to
+save power.</p>
+<h2 id="connect-a-tv">Connect a TV</h2>
+<p>Connect the device to the TV with an HDMI cable that fits its HDMI port. The picture and sound switch to the TV, and
+return to the device when the cable is disconnected.</p>
+<ul>
+<li>The TV must support a resolution of 1280 × 720 or 640 × 480 pixels.</li>
+<li>The menu uses the Hangar - List theme on the TV when Art Book Next is selected.</li>
+<li>The volume and brightness buttons have no effect. Use the TV’s remote control.</li>
+<li>Closing the lid has no effect, so the device can be used closed with a controller.</li>
+</ul>
+<h3 id="during-a-game">During a game</h3>
+<p>A game can be moved to the TV while it is running. PaperPlane saves the game, then opens it again on the TV at the same
+point. The same happens when the cable is disconnected.</p>
+<p>A port closes when the cable is connected or disconnected. Save in the port first.</p>
+<h2 id="bluetooth-messages">Bluetooth messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Put the controller in pairing mode.</td>
+<td>No devices were found.</td>
+</tr>
+<tr>
+<td>Could not pair.</td>
+<td>The controller did not respond. Put it in pairing mode again.</td>
+</tr>
+<tr>
+<td>Could not connect.</td>
+<td>The paired controller is off or out of range.</td>
+</tr>
+<tr>
+<td>Restart needed</td>
+<td>Bluetooth could not be switched off completely. Restart the device.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="power-management.html"><small>Previous</small>Power management</a><a class="next" href="portmaster.html"><small>Next</small>PortMaster</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#pair-a-controller">Pair a controller</a></li><li><a href="#use-a-controller">Use a controller</a></li><li><a href="#reconnect-or-remove-a-controller">Reconnect or remove a controller</a></li><li><a href="#connect-a-tv">Connect a TV</a></li><li><a href="#bluetooth-messages">Bluetooth messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

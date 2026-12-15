@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PortMaster: PaperPlane Docs</title>
+<meta name="description" content="PortMaster installs ports: games that run directly on Linux, without an emulator. It is available on every supported device.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="PortMaster: PaperPlane Docs">
+<meta property="og:description" content="PortMaster installs ports: games that run directly on Linux, without an emulator. It is available on every supported device.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: PortMaster</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html" aria-current="page">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>PortMaster</h1>
+<p class="lead"><a href="https://portmaster.games/">PortMaster</a> installs ports: games that run directly on Linux, without an emulator. It is
+available on every supported device.</p>
+<h2 id="install-portmaster">Install PortMaster</h2>
+<ol>
+<li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>.</li>
+<li>Open Settings &gt; Apps &gt; Install PortMaster and press A.</li>
+<li>Wait for the message “PortMaster installed”.</li>
+</ol>
+<p>PaperPlane downloads the latest official release. The Install PortMaster setting is removed when the installation is
+complete.</p>
+<h2 id="install-a-port">Install a port</h2>
+<ol>
+<li>Open Ports on the main screen and start PortMaster.</li>
+<li>Select a port and install it.</li>
+<li>Close PortMaster. The port appears in the Ports list.</li>
+</ol>
+<p>Some ports include all required files. Others need files from a copy of the game that you own. PortMaster shows the
+requirements for each port.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Ports list with several games installed" src="../assets/screens/ports.webp" /></p>
+<h2 id="play-a-port">Play a port</h2>
+<p>Select a port and press A. To quit, hold the hotkey button (Menu, or F on the A10 Mini V4 and the R36S) and press Start.
+Alternatively, hold Power for one second to return to the menu.</p>
+<p>Ports differ from other games:</p>
+<ul>
+<li>They are not saved when they are closed. Use the port’s own save function before quitting.</li>
+<li>Most ports do not use the combinations in Settings &gt; Hotkeys.</li>
+<li>A port closes when a TV is connected or disconnected.</li>
+</ul>
+<h2 id="install-without-wi-fi">Install without Wi-Fi</h2>
+<ol>
+<li>Download <code>PortMaster.zip</code> from
+   <a href="https://github.com/PortsMaster/PortMaster-GUI/releases/latest">PortMaster’s releases</a> and unpack it.</li>
+<li>Copy the <code>PortMaster</code> folder to <code>Roms/PORTS</code> on the <code>GAMES</code> drive.</li>
+<li>Copy <code>PortMaster.sh</code> from inside that folder to <code>Roms/PORTS</code>.</li>
+</ol>
+<h2 id="files">Files</h2>
+<ul>
+<li><strong>Ports:</strong> <code>Roms/PORTS</code></li>
+<li><strong>Settings and saves:</strong> <code>Saves/PORTS</code>, or the port’s own folder in <code>Roms/PORTS</code></li>
+<li><strong>Logs:</strong> <code>PaperPlane/logs/ports</code>, one file for each port</li>
+</ul>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Install failed (No Wi-Fi)</td>
+<td>The device is not connected to the internet.</td>
+</tr>
+<tr>
+<td>Install failed (Download)</td>
+<td>The download was interrupted or is damaged. Check the date and time, then try again.</td>
+</tr>
+<tr>
+<td>Install failed (No space)</td>
+<td>Free some space on the <code>GAMES</code> drive and try again.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="bluetooth-and-hdmi.html"><small>Previous</small>Bluetooth and HDMI</a><a class="next" href="wi-fi.html"><small>Next</small>Wi-Fi</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#install-portmaster">Install PortMaster</a></li><li><a href="#install-a-port">Install a port</a></li><li><a href="#play-a-port">Play a port</a></li><li><a href="#install-without-wi-fi">Install without Wi-Fi</a></li><li><a href="#files">Files</a></li><li><a href="#messages">Messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install: PaperPlane Docs</title>
+<meta name="description" content="PaperPlane runs entirely from the microSD card and does not modify the device. This page describes each installation step in detail.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Install: PaperPlane Docs">
+<meta property="og:description" content="PaperPlane runs entirely from the microSD card and does not modify the device. This page describes each installation step in detail.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Install</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html" aria-current="page">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Install</h1>
+<p class="lead">PaperPlane runs entirely from the microSD card and does not modify the device. This page describes each installation
+step in detail.</p>
+<h2 id="requirements">Requirements</h2>
+<ul>
+<li>A <a href="supported-devices.html">supported handheld</a> with a charged battery</li>
+<li>A microSD card of 8 GB or larger. Everything on it is erased.</li>
+<li>A computer with a card reader</li>
+</ul>
+<h2 id="choose-the-image">Choose the image</h2>
+<p>Each image is made for one model. Download the image for your exact model from <a href="../download.html">Download</a>. An image for
+a different model may not start.</p>
+<h2 id="verify-the-download">Verify the download</h2>
+<p>This step is optional. Each download has a checksum file with the same name, ending in <code>.sha256</code>. Place both files in
+the same folder and run:</p>
+<pre><code class="language-sh"># macOS
+shasum -a 256 -c &lt;image&gt;.img.xz.sha256
+
+# Linux
+sha256sum -c &lt;image&gt;.img.xz.sha256
+</code></pre>
+<p>The result is <code>OK</code> if the download is complete and unchanged.</p>
+<h2 id="write-the-image">Write the image</h2>
+<p>The image must be written with one of the tools below. Copying the file to the card does not work.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Writing an image erases everything on the selected drive. Make sure the correct card is selected.</p>
+</div>
+<h3 id="balenaetcher">balenaEtcher</h3>
+<ol>
+<li>Open <a href="https://etcher.balena.io/">balenaEtcher</a> and choose “Flash from file”.</li>
+<li>Select the <code>.img.xz</code> file.</li>
+<li>Select the card and start writing.</li>
+</ol>
+<h3 id="raspberry-pi-imager">Raspberry Pi Imager</h3>
+<ol>
+<li>Open <a href="https://www.raspberrypi.com/software/">Raspberry Pi Imager</a> and choose “Use custom” from the list of
+   operating systems.</li>
+<li>Select the <code>.img.xz</code> file.</li>
+<li>Select the card and start writing. If asked to apply OS customisation settings, choose “No”.</li>
+</ol>
+<h3 id="linux-command-line">Linux command line</h3>
+<p>Identify the card with <code>lsblk</code>, then replace <code>/dev/sdX</code> with its name:</p>
+<pre><code class="language-sh">xz -dc &lt;image&gt;.img.xz | sudo dd of=/dev/sdX bs=4M conv=fsync status=progress
+</code></pre>
+<h2 id="start-the-device">Start the device</h2>
+<ol>
+<li>Insert the card into the device. If there are two card slots, use the one marked TF1 and leave the other empty.</li>
+<li>Power on.</li>
+</ol>
+<p>The first start shows “Preparing card…” while PaperPlane creates the <code>GAMES</code> partition in the remaining space on the
+card. Do not power off during this step. The language and theme selection follows.</p>
+<p>After the first start, a computer shows two drives:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Drive</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BOOT</code></td>
+<td>The files that start the device. Do not change them.</td>
+</tr>
+<tr>
+<td><code>GAMES</code></td>
+<td>Games, saves, BIOS files and settings.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="select-the-screen-type">Select the screen type</h2>
+<p>Some Anbernic models are sold with different screen types. PaperPlane detects the type automatically. If the picture is
+missing or garbled:</p>
+<ol>
+<li>Power off.</li>
+<li>Hold Volume Down and power on. Keep holding Volume Down for a few seconds.</li>
+</ol>
+<p>PaperPlane switches to the other screen type and remembers the setting. Repeat the steps to switch back.</p>
+<h2 id="return-to-the-previous-system">Return to the previous system</h2>
+<p>Power off and remove the PaperPlane card. If your previous system runs from a card, insert that card.</p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="./"><small>Previous</small>Quick start</a><a class="next" href="add-games.html"><small>Next</small>Add games</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#requirements">Requirements</a></li><li><a href="#choose-the-image">Choose the image</a></li><li><a href="#verify-the-download">Verify the download</a></li><li><a href="#write-the-image">Write the image</a></li><li><a href="#start-the-device">Start the device</a></li><li><a href="#select-the-screen-type">Select the screen type</a></li><li><a href="#return-to-the-previous-system">Return to the previous system</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

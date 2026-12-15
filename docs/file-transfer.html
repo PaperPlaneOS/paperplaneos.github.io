@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File transfer: PaperPlane Docs</title>
+<meta name="description" content="File transfer copies files to and from the GAMES drive over Wi-Fi, without removing the card. It works with any web browser on a computer or phone.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="File transfer: PaperPlane Docs">
+<meta property="og:description" content="File transfer copies files to and from the GAMES drive over Wi-Fi, without removing the card. It works with any web browser on a computer or phone.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: File transfer</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html" aria-current="page">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>File transfer</h1>
+<p class="lead">File transfer copies files to and from the <code>GAMES</code> drive over Wi-Fi, without removing the card. It works with any web
+browser on a computer or phone.</p>
+<h2 id="start-file-transfer">Start File transfer</h2>
+<ol>
+<li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>. The computer or phone must be on the same network.</li>
+<li>Open Settings &gt; Apps &gt; File transfer.</li>
+<li>Scan the QR code with a phone, or enter the address shown on the screen in a web browser.</li>
+<li>If asked, enter the user and password shown on the screen.</li>
+</ol>
+<p>The QR code signs in without a password. A new password is created each time File transfer is opened.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The File transfer screen with an address, a password and a QR code" src="../assets/screens/transfer.webp" /></p>
+<p>File transfer runs only while this screen is open. Press B to stop it. The device does not go to sleep by itself during
+this time, but pressing Power stops the transfer.</p>
+<h2 id="use-the-browser-page">Use the browser page</h2>
+<p>The page shows the contents of the <code>GAMES</code> drive. Open the folder for a system, for example <code>Roms/GBA</code>, then add the
+games.</p>
+<ul>
+<li><strong>Upload:</strong> select files, or drag files and folders onto the page.</li>
+<li><strong>Upload folder:</strong> select a complete folder. This is available in desktop browsers.</li>
+<li><strong>Download:</strong> select a file name.</li>
+<li><strong>New folder, Rename, Delete:</strong> manage files on the card.</li>
+</ul>
+<p>If a file with the same name exists, the page asks before replacing it. An interrupted upload does not leave an
+incomplete file.</p>
+<h2 id="connect-with-webdav">Connect with WebDAV</h2>
+<p>File transfer also supports WebDAV, which opens the <code>GAMES</code> drive in a file manager. Use the same address, user and
+password.</p>
+<ul>
+<li><strong>macOS:</strong> in Finder, choose Go &gt; Connect to Server and enter the address.</li>
+<li><strong>Windows:</strong> in File Explorer, choose Map network drive and enter the address.</li>
+</ul>
+<p>By default, Windows does not download files larger than 50 MB through WebDAV. Use the browser page for larger files.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>A single file can be up to 4 GB. This is a limit of the card’s FAT32 format.</li>
+<li>The main folders, such as <code>Roms</code> and <code>Saves</code>, and the system folders cannot be renamed or deleted.</li>
+<li>The <code>PaperPlane</code> folder is read-only. Wi-Fi passwords are not shown.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The connection is not encrypted. Use File transfer only on a network that you trust.</p>
+</div>
+<h2 id="manage-files-on-the-device">Manage files on the device</h2>
+<p>Settings &gt; Apps &gt; Files copies, moves, renames and deletes files without a computer.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Open a folder</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Go back, or close Files</td>
+</tr>
+<tr>
+<td>Y</td>
+<td>Show the actions: Copy, Move, Rename, Delete, Info, New folder and others</td>
+</tr>
+<tr>
+<td>Select</td>
+<td>Select several items</td>
+</tr>
+<tr>
+<td>Start</td>
+<td>Paste the copied or moved items</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wi-Fi not connected</td>
+<td>Press A to open the Wi-Fi screen.</td>
+</tr>
+<tr>
+<td>Card not ready</td>
+<td>The <code>GAMES</code> drive is not available. Restart the device.</td>
+</tr>
+<tr>
+<td>Can’t start file transfer</td>
+<td>Close the screen and open it again.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="wi-fi.html"><small>Previous</small>Wi-Fi</a><a class="next" href="ssh.html"><small>Next</small>SSH</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#start-file-transfer">Start File transfer</a></li><li><a href="#use-the-browser-page">Use the browser page</a></li><li><a href="#connect-with-webdav">Connect with WebDAV</a></li><li><a href="#limits">Limits</a></li><li><a href="#manage-files-on-the-device">Manage files on the device</a></li><li><a href="#messages">Messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

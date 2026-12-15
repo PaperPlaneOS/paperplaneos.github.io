@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick start: PaperPlane Docs</title>
+<meta name="description" content="Write PaperPlane to a microSD card, start it and add games. For details and alternatives, see Install.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Quick start: PaperPlane Docs">
+<meta property="og:description" content="Write PaperPlane to a microSD card, start it and add games. For details and alternatives, see Install.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Quick start</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./" aria-current="page">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc numbered">
+<h1>Quick start</h1>
+<p class="lead">Write PaperPlane to a microSD card, start it and add games. For details and alternatives, see <a href="install.html">Install</a>.</p>
+<p>You need a <a href="supported-devices.html">supported handheld</a> with a charged battery, a spare microSD card of 8 GB or larger, and a
+computer with a card reader.</p>
+<h2 id="download-the-image">Download the image</h2>
+<p>Download the image for your exact model from <a href="../download.html">Download</a>. The file name ends in <code>.img.xz</code>. Do not unpack
+it.</p>
+<h2 id="write-the-image-to-the-card">Write the image to the card</h2>
+<p>Open the image in <a href="https://etcher.balena.io/">balenaEtcher</a>, or choose “Use custom” in
+<a href="https://www.raspberrypi.com/software/">Raspberry Pi Imager</a>, then select the card.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This erases everything on the card. Make sure the correct card is selected.</p>
+</div>
+<h2 id="insert-the-card-and-power-on">Insert the card and power on</h2>
+<p>If the device has two card slots, use the one marked TF1 and leave the other empty. The first start shows “Preparing
+card…” and takes longer than usual.</p>
+<h2 id="choose-a-language-and-a-theme">Choose a language and a theme</h2>
+<p>Select with the D-pad and press A to confirm. Both can be changed later in Settings.</p>
+<p class="pair"><img width="1440" height="960" loading="lazy" alt="The language list: English, Español, Português, Chinese" src="../assets/screens/first-language.webp" />
+<img width="1440" height="960" loading="lazy" alt="The theme picker: Art Book Next, Hangar Grid, Hangar List" src="../assets/screens/first-theme.webp" /></p>
+<h2 id="add-games">Add games</h2>
+<ol>
+<li>Power off and insert the card into your computer.</li>
+<li>Open the drive named <code>GAMES</code>.</li>
+<li>Copy each game to the folder for its system, for example <code>Roms/GBA</code> for Game Boy Advance.</li>
+<li>Eject the card safely, return it to the device and power on.</li>
+</ol>
+<p>The menu shows every system that has games. Press A to open a system, then A again to start a game.</p>
+<p>Box art and video previews are optional. Place them in the <code>boxart</code> and <code>video</code> folders inside the system’s folder, with
+the same file name as the game. For <code>Roms/GBA/Skyland.gba</code>, use <code>Roms/GBA/boxart/Skyland.png</code> and
+<code>Roms/GBA/video/Skyland.mp4</code>. For folders, file types and BIOS files, see <a href="add-games.html">Add games</a>.</p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="next" href="install.html"><small>Next</small>Install</a></nav>
+</main>
+
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inputs and hotkeys: PaperPlane Docs</title>
+<meta name="description" content="Hotkeys are button combinations that control the emulator during a game. They are set in Settings &gt; Hotkeys.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Inputs and hotkeys: PaperPlane Docs">
+<meta property="og:description" content="Hotkeys are button combinations that control the emulator during a game. They are set in Settings &gt; Hotkeys.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Inputs and hotkeys</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html" aria-current="page">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Inputs and hotkeys</h1>
+<p class="lead">Hotkeys are button combinations that control the emulator during a game. They are set in Settings &gt; Hotkeys.</p>
+<h2 id="the-hotkey-button">The hotkey button</h2>
+<p>Every combination starts with the hotkey button. It is Menu on Anbernic models, and F on the A10 Mini V4 and the R36S.
+Hold it, then press the second button.</p>
+<h2 id="default-hotkeys">Default hotkeys</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Button</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fast forward (hold)</td>
+<td>R1</td>
+<td>Runs the game faster while held</td>
+</tr>
+<tr>
+<td>Fast forward (toggle)</td>
+<td>L1</td>
+<td>Switches fast forward on or off</td>
+</tr>
+<tr>
+<td>Save state</td>
+<td>L2</td>
+<td>Saves the game’s state to the current slot</td>
+</tr>
+<tr>
+<td>Load state</td>
+<td>R2</td>
+<td>Loads the state from the current slot</td>
+</tr>
+<tr>
+<td>State slot -</td>
+<td>Left</td>
+<td>Selects the previous slot</td>
+</tr>
+<tr>
+<td>State slot +</td>
+<td>Right</td>
+<td>Selects the next slot</td>
+</tr>
+<tr>
+<td>Show FPS</td>
+<td>Y</td>
+<td>Shows or hides the frame rate</td>
+</tr>
+<tr>
+<td>Screenshot</td>
+<td>Not set</td>
+<td>Saves a picture to the <code>Screenshots</code> folder</td>
+</tr>
+<tr>
+<td>RetroArch menu</td>
+<td>X</td>
+<td>Opens the emulator’s menu</td>
+</tr>
+<tr>
+<td>Quit game</td>
+<td>Start</td>
+<td>Returns to the PaperPlane menu</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="change-a-hotkey">Change a hotkey</h2>
+<ol>
+<li>Open Settings and select the Hotkeys tab.</li>
+<li>Select a function and press A.</li>
+<li>Press the new button. Press B to cancel.</li>
+</ol>
+<p>If the button is already in use, press A to swap the two functions. Press X to clear a hotkey. “Reset to defaults”
+restores all hotkeys.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Hotkeys tab in Settings" src="../assets/screens/hotkeys.webp" /></p>
+<h2 id="psp-games">PSP games</h2>
+<p>PSP games run by default in the Standalone PPSSPP emulator. They use the same hotkeys, with two differences: the
+RetroArch menu hotkey opens PPSSPP’s own menu, and Show FPS is not available.</p>
+<p>To run PSP games in RetroArch instead, change Settings &gt; General &gt; PSP emulator from Standalone to RetroArch.</p>
+<h2 id="retroarch-settings">RetroArch settings</h2>
+<p>Press the hotkey button and X during a game to open RetroArch’s menu. Use it to change controls, video settings and
+core options. Press the same combination again to return to the game.</p>
+<p>To change settings for all games, open Settings &gt; Apps &gt; Open RetroArch.</p>
+<p>Changes are kept only after they are saved. In RetroArch’s menu, choose Main Menu &gt; Configuration File &gt; Save Current
+Configuration.</p>
+<p>Settings &gt; Apps &gt; Reset RetroArch restores the default settings. It also removes saved overrides and button remaps.
+Games and saves are not affected.</p>
+<h2 id="volume-and-brightness">Volume and brightness</h2>
+<p>The volume keys change the volume in the menu and in games. Hold the hotkey button and press the volume keys to change
+the brightness. Both can also be set in Settings &gt; General.</p>
+<h2 id="input-test">Input test</h2>
+<p>Settings &gt; Apps &gt; Input test shows every button and analog stick on the device. Each button lights up while it is
+pressed, and a dot shows the position of each stick. Hold B for one second to leave.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Input test screen with two analog sticks" src="../assets/screens/sticks.webp" /></p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="saves-and-resume.html"><small>Previous</small>Saves and resume</a><a class="next" href="power-management.html"><small>Next</small>Power management</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#the-hotkey-button">The hotkey button</a></li><li><a href="#default-hotkeys">Default hotkeys</a></li><li><a href="#change-a-hotkey">Change a hotkey</a></li><li><a href="#psp-games">PSP games</a></li><li><a href="#retroarch-settings">RetroArch settings</a></li><li><a href="#volume-and-brightness">Volume and brightness</a></li><li><a href="#input-test">Input test</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "release": { "version": null, "notes": null },
+  "devices": [
+    { "id": "rg-sp", "name": "Anbernic RG SP", "status": "supported", "chip": "Allwinner H700", "screen": "3.4″, 720 × 480", "width_mm": 82, "height_mm": 156,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg34xx", "name": "Anbernic RG34XX", "status": "supported", "chip": "Allwinner H700", "screen": "3.4″, 720 × 480", "width_mm": 144.6, "height_mm": 81.8,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg40xxh", "name": "Anbernic RG40XX H", "status": "supported", "chip": "Allwinner H700", "screen": "4.0″, 640 × 480", "width_mm": 163, "height_mm": 80.8,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "r36s", "name": "R36S", "note": "V30 board", "status": "supported", "chip": "Rockchip RK3326", "screen": "3.5″, 640 × 480", "width_mm": 82, "height_mm": 130,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "a10mini-v4", "name": "A10 Mini", "note": "V4 only", "status": "supported", "chip": "Rockchip RK3326", "screen": "3.0″, 720 × 540", "width_mm": 65, "height_mm": 95.5,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg34xx-sp", "name": "Anbernic RG34XX SP", "status": "testing", "chip": "Allwinner H700", "screen": "3.4″, 720 × 480", "width_mm": 82, "height_mm": 157,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg35xx-sp", "name": "Anbernic RG35XX SP", "status": "testing", "chip": "Allwinner H700", "screen": "3.5″, 640 × 480", "width_mm": 89, "height_mm": 160,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg35xx-plus", "name": "Anbernic RG35XX Plus", "status": "testing", "chip": "Allwinner H700", "screen": "3.5″, 640 × 480", "width_mm": 81, "height_mm": 117,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg35xx-pro", "name": "Anbernic RG35XX Pro", "status": "testing", "chip": "Allwinner H700", "screen": "3.5″, 640 × 480", "width_mm": 81, "height_mm": 128,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg35xx-h", "name": "Anbernic RG35XX H", "status": "testing", "chip": "Allwinner H700", "screen": "3.5″, 640 × 480", "width_mm": 145, "height_mm": 71.4,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg40xxv", "name": "Anbernic RG40XX V", "status": "testing", "chip": "Allwinner H700", "screen": "4.0″, 640 × 480", "width_mm": 92, "height_mm": 139,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rg28xx", "name": "Anbernic RG28XX", "status": "testing", "chip": "Allwinner H700", "screen": "2.83″, 640 × 480", "width_mm": 125, "height_mm": 57.4,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "rgcubexx", "name": "Anbernic RG CubeXX", "status": "testing", "chip": "Allwinner H700", "screen": "3.95″, 720 × 720", "width_mm": 157.2, "height_mm": 92.6,
+      "download": { "url": null, "size": null, "sha256": null } },
+    { "id": "miyoo-flip", "name": "Miyoo Flip", "status": "testing", "chip": "Rockchip RK3566", "screen": "3.5″, 640 × 480", "width_mm": 81, "height_mm": 155,
+      "download": { "url": null, "size": null, "sha256": null } }
+  ]
+}

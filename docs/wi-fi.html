@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wi-Fi: PaperPlane Docs</title>
+<meta name="description" content="Wi-Fi is used for updates, file transfer, SSH, Tailscale, Syncthing and PortMaster. It is off until it is switched on in Settings &gt; Network &gt; Wi-Fi.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Wi-Fi: PaperPlane Docs">
+<meta property="og:description" content="Wi-Fi is used for updates, file transfer, SSH, Tailscale, Syncthing and PortMaster. It is off until it is switched on in Settings &gt; Network &gt; Wi-Fi.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Wi-Fi</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html" aria-current="page">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Wi-Fi</h1>
+<p class="lead">Wi-Fi is used for updates, file transfer, SSH, Tailscale, Syncthing and PortMaster. It is off until it is switched on
+in Settings &gt; Network &gt; Wi-Fi.</p>
+<h2 id="connect-to-a-network">Connect to a network</h2>
+<ol>
+<li>Open Settings &gt; Network &gt; Wi-Fi and set Wi-Fi to On. The networks in range are listed.</li>
+<li>Select a network and press A.</li>
+<li>Enter the password with the on-screen keyboard and press Start.</li>
+</ol>
+<p>When the connection is complete, the network is shown as “Connected” with the device’s address. PaperPlane remembers
+the network and reconnects to it automatically. Wi-Fi also stays on or off after a restart.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Wi-Fi screen with one connected network" src="../assets/screens/wifi.webp" /></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Connect to the selected network</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Scan again</td>
+</tr>
+<tr>
+<td>Y</td>
+<td>Forget a saved network</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Go back</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="on-screen-keyboard">On-screen keyboard</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D-pad and A</td>
+<td>Select and enter a character</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Delete a character</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Switch between lower and upper case</td>
+</tr>
+<tr>
+<td>Y</td>
+<td>Show or hide the password</td>
+</tr>
+<tr>
+<td>L1 / R1</td>
+<td>Move the text cursor</td>
+</tr>
+<tr>
+<td>Start</td>
+<td>Confirm</td>
+</tr>
+<tr>
+<td>Select</td>
+<td>Cancel</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="supported-networks">Supported networks</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Network</th>
+<th>Supported</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open, WPA2</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>WPA2 and WPA3 mixed mode</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>WPA3 only</td>
+<td>No</td>
+</tr>
+<tr>
+<td>WEP</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Enterprise (802.1X)</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Hidden networks</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p>Anbernic models connect to 2.4 GHz and 5 GHz networks. The A10 Mini V4 and the R36S connect to 2.4 GHz networks only.</p>
+<h2 id="sleep-and-games">Sleep and games</h2>
+<p>Wi-Fi is switched off during sleep and reconnects after the device wakes. It stays connected during games.</p>
+<p>Switch Wi-Fi off when it is not in use to save power.</p>
+<h2 id="security">Security</h2>
+<p>Wi-Fi passwords are stored on the card without encryption, in <code>PaperPlane/wifi</code>. Anyone with access to the card can
+read them. Delete this folder on a computer before giving the card to another person. To remove a single network, select
+it while it is in range and press Y.</p>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wrong password.</td>
+<td>Select the network and enter the password again.</td>
+</tr>
+<tr>
+<td>Network not found.</td>
+<td>The network is out of range or switched off.</td>
+</tr>
+<tr>
+<td>No address (DHCP).</td>
+<td>The router did not assign an address. Restart the router or try again.</td>
+</tr>
+<tr>
+<td>The network refused the connection.</td>
+<td>The router rejected the device. Check the router’s access settings.</td>
+</tr>
+<tr>
+<td>Could not connect: no answer in time.</td>
+<td>The signal may be weak. Move closer to the router.</td>
+</tr>
+<tr>
+<td>No networks found. X looks again.</td>
+<td>No networks are in range. Press X to scan again.</td>
+</tr>
+<tr>
+<td>Not supported</td>
+<td>The network uses a security type that PaperPlane does not support.</td>
+</tr>
+<tr>
+<td>Wi-Fi error. Restart to use Wi-Fi</td>
+<td>Wi-Fi could not be switched off correctly. Restart the device.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="portmaster.html"><small>Previous</small>PortMaster</a><a class="next" href="file-transfer.html"><small>Next</small>File transfer</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#connect-to-a-network">Connect to a network</a></li><li><a href="#on-screen-keyboard">On-screen keyboard</a></li><li><a href="#supported-networks">Supported networks</a></li><li><a href="#sleep-and-games">Sleep and games</a></li><li><a href="#security">Security</a></li><li><a href="#messages">Messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailscale: PaperPlane Docs</title>
+<meta name="description" content="Tailscale connects the device to your private network, called a tailnet. It makes SSH and the Syncthing web page available from any place. A Tailscale account is required.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Tailscale: PaperPlane Docs">
+<meta property="og:description" content="Tailscale connects the device to your private network, called a tailnet. It makes SSH and the Syncthing web page available from any place. A Tailscale account is required.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Tailscale</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html" aria-current="page">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Tailscale</h1>
+<p class="lead"><a href="https://tailscale.com/">Tailscale</a> connects the device to your private network, called a tailnet. It makes SSH and the
+Syncthing web page available from any place. A Tailscale account is required.</p>
+<h2 id="sign-in">Sign in</h2>
+<ol>
+<li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>.</li>
+<li>Open Settings &gt; Network &gt; Tailscale and set Tailscale to On.</li>
+<li>Scan the QR code with a phone, or open the link shown on the screen.</li>
+<li>Sign in to Tailscale and approve the device.</li>
+</ol>
+<p>When the device is connected, the screen shows its name and its address on the tailnet.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Tailscale screen, connected" src="../assets/screens/tailscale.webp" /></p>
+<p>If the tailnet requires approval for new devices, the screen shows “Waiting for approval” until an administrator
+approves it.</p>
+<h3 id="disable-key-expiry">Disable key expiry</h3>
+<p>By default, Tailscale asks each device to sign in again after a period of time. To prevent this, open the Tailscale
+admin console, find the device and choose “Disable key expiry”.</p>
+<h2 id="connect-to-the-device">Connect to the device</h2>
+<p>To use SSH over Tailscale, set Settings &gt; Network &gt; SSH to On and connect to the tailnet address:</p>
+<pre><code class="language-sh">ssh root@&lt;tailnet address&gt;
+</code></pre>
+<p>The Syncthing web page is available at the same address. File transfer is available only on the local network.</p>
+<h2 id="sign-in-with-an-auth-key">Sign in with an auth key</h2>
+<p>An auth key signs in without a QR code.</p>
+<ol>
+<li>Create an auth key in the Tailscale admin console.</li>
+<li>Insert the card into a computer and save the key in the file <code>PaperPlane/tailscale/authkey</code> on the <code>GAMES</code> drive. Create the
+   folder if it does not exist.</li>
+<li>Start the device and set Tailscale to On.</li>
+</ol>
+<p>PaperPlane deletes the file after signing in.</p>
+<h2 id="sign-out">Sign out</h2>
+<p>Open Settings &gt; Network &gt; Tailscale and press X. To disconnect without signing out, set Tailscale to Off.</p>
+<h2 id="availability">Availability</h2>
+<p>Tailscale runs while Wi-Fi is connected. It is paused during games and stops while the device sleeps. The sign-in is
+stored on the <code>GAMES</code> drive, in <code>PaperPlane/tailscale</code>.</p>
+<p>These Tailscale features are not used: MagicDNS, subnet routes and Tailscale SSH. PaperPlane’s own SSH server is used
+instead.</p>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Not signed in</td>
+<td>Scan the QR code to sign in.</td>
+</tr>
+<tr>
+<td>Waiting for approval</td>
+<td>An administrator must approve the device in the Tailscale admin console.</td>
+</tr>
+<tr>
+<td>Wi-Fi not connected</td>
+<td>Press A to open the Wi-Fi screen.</td>
+</tr>
+<tr>
+<td>Can’t start Tailscale</td>
+<td>Set Tailscale to Off and On again. If this does not help, restart the device.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="ssh.html"><small>Previous</small>SSH</a><a class="next" href="syncthing.html"><small>Next</small>Syncthing</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#sign-in">Sign in</a></li><li><a href="#connect-to-the-device">Connect to the device</a></li><li><a href="#sign-in-with-an-auth-key">Sign in with an auth key</a></li><li><a href="#sign-out">Sign out</a></li><li><a href="#availability">Availability</a></li><li><a href="#messages">Messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

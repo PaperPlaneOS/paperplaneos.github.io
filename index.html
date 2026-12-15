@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperPlane: Linux for retro handhelds</title>
+<meta name="description" content="A small Linux distribution for Allwinner H700 and Rockchip handhelds, tuned for a fast start and a responsive interface.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="PaperPlane: Linux for retro handhelds">
+<meta property="og:description" content="A small Linux distribution for Allwinner H700 and Rockchip handhelds, tuned for a fast start and a responsive interface.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="assets/site.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="./"><img class="on-dark" src="assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="./#features">Features</a>
+    <a href="download.html">Download</a>
+    <a href="docs/">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<main id="main">
+<section class="hero">
+  <svg class="facets" viewBox="0 0 181 108" aria-hidden="true"><path fill="#38BDF8" d="M0 54.29 180.57 12 97.71 74.29Z"/><path fill="#0284C7" d="M0 54.29 97.71 74.29 130.29 108Z"/><path fill="#075985" d="M97.71 74.29 112.57 82.86 130.29 108Z"/></svg>
+  <div class="say">
+    <h1>Linux for retro handhelds</h1>
+    <p>PaperPlane is a small Linux distribution for Allwinner H700 and Rockchip handhelds. It runs mainline Linux 7.2, boots straight into its own menu, and plays games through RetroArch, with PortMaster for native ports.</p>
+    <p>The boot loader, kernel and menu are all tuned for a fast start and a responsive interface.</p>
+    <p class="go"><a class="btn" href="download.html">Download</a> <a href="docs/">Quick start</a></p>
+  </div>
+  <div class="demo" data-state="menu">
+    <div class="unit">
+      <img class="back" src="assets/devices/rg34xx-photo.webp" alt="A clear blue Anbernic RG34XX running a game" width="1400" height="809">
+      <img src="assets/devices/rg35xx-sp-unlit.webp" alt="A beige Anbernic RG35XX SP running the PaperPlane menu" width="880" height="1557">
+      <i class="led" aria-hidden="true"></i>
+      <div class="lcd" aria-hidden="true"><img class="s-logo" src="assets/boot-logo.svg" alt=""><img class="s-menu" src="assets/screens/home-sand.webp" alt=""></div>
+      <button class="power" type="button">Power on*</button>
+    </div>
+    <p class="took">* Under 1.3&nbsp;s from power LED to menu, under 1.6&nbsp;s from boot&nbsp;ROM start. Measured on an RG&nbsp;SP.</p>
+  </div>
+</section>
+
+<section class="speed">
+  <div>
+    <h2>Game launch times</h2>
+    <p>Most systems open a game in half a second or less.* Your place is saved when you quit.</p>
+    <img src="assets/devices/a10mini-photo.webp" alt="A clear black A10 Mini running a game" width="973" height="1449" loading="lazy">
+  </div>
+  <div class="times">
+    <table aria-label="Time to open a game, by system">
+      <tbody>
+        <tr><th scope="row">Game Boy, NES, Mega Drive, GBA</th><td><i style="--v:0.2"></i>0.2 s</td></tr>
+        <tr><th scope="row">Super Nintendo</th><td><i style="--v:0.3"></i>0.3 s</td></tr>
+        <tr><th scope="row">PlayStation</th><td><i style="--v:0.45"></i>0.4 to 0.5 s</td></tr>
+        <tr><th scope="row">Dreamcast</th><td><i style="--v:0.75"></i>0.8 s</td></tr>
+        <tr><th scope="row">Nintendo 64</th><td><i style="--v:0.9"></i>0.9 s</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">* Measured on an Anbernic RG SP, for a system already used since power-on.</p>
+  </div>
+</section>
+
+<section class="about">
+  <h2>About PaperPlane</h2>
+  <div>
+    <article>
+      <h3>Mainline components</h3>
+      <p>PaperPlane is based on U-Boot 2026.01, mainline Linux 7.2 and Mesa 26.2 with the open-source Panfrost graphics driver. All supported devices use the same versions, and fewer than 25 patches are applied to the kernel.</p>
+    </article>
+    <article>
+      <h3>Lightweight design</h3>
+      <p>The short start-up time results from a minimal system, without a desktop environment, window system or service manager. Only the components required for the menu are loaded first; Wi-Fi and other services start afterwards. The menu is a native program of less than 1&nbsp;MB that draws directly to the screen.</p>
+    </article>
+    <article>
+      <h3>HDMI output</h3>
+      <p>On Anbernic models, picture and sound switch to a TV when an HDMI cable is connected. A running game continues on the TV from the same point. See <a href="docs/bluetooth-and-hdmi.html">Bluetooth and HDMI</a>.</p>
+    </article>
+    <article>
+      <h3>Networking</h3>
+      <p>Files are transferred over Wi-Fi with a <a href="docs/file-transfer.html">web browser, WebDAV</a> or <a href="docs/ssh.html">SSH</a>. <a href="docs/syncthing.html">Syncthing</a> synchronises saves between devices, and <a href="docs/tailscale.html">Tailscale</a> provides secure remote access. All network services are off until they are enabled.</p>
+    </article>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap">
+  <h2>Features</h2>
+  <ul class="menu">
+    <li class="on">
+      <button type="button" aria-expanded="true" aria-controls="f-switcher">Game switcher</button>
+      <div class="pane" id="f-switcher">
+        <img src="assets/screens/switcher.webp" alt="Recent games, with the Skyland game in the middle and its neighbours on each side" width="1440" height="960" loading="lazy">
+        <p>Press Menu to see the last 20 games played, each shown at the frame where you left it. A resumes the game and Y restarts it.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-resume">Sleep and resume</button>
+      <div class="pane" id="f-resume">
+        <img src="assets/screens/resume.webp" alt="The Resuming screen over the last frame of a game" width="1440" height="960" loading="lazy">
+        <p>Press Power or close the lid to sleep. Hold Power to shut down, even during a game. The game resumes at the next start.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-theme">Themes</button>
+      <div class="pane" id="f-theme">
+        <img src="assets/screens/theme.webp" alt="The Art Book Next theme showing Game Boy Advance" width="1440" height="960" loading="lazy">
+        <p>Art Book Next uses full-screen artwork, and Hangar shows a simple grid or list. Choose a theme at first start and change it later in Settings.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-look">Colours and fonts</button>
+      <div class="pane" id="f-look">
+        <img src="assets/screens/look.webp" alt="Appearance settings on the Sand background" width="1440" height="960" loading="lazy">
+        <p>Three dark and three light backgrounds, six accent colours, five fonts and a larger text size.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-games">Box art and video</button>
+      <div class="pane" id="f-games">
+        <img src="assets/screens/games.webp" alt="A list of Game Boy Advance games with box art beside it" width="1440" height="960" loading="lazy">
+        <p>The game list shows box art and plays a short video preview of the selected game.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-saver">Screensaver</button>
+      <div class="pane" id="f-saver">
+        <img src="assets/screens/saver.webp" alt="A game clip playing full screen with its name along the bottom" width="1440" height="960" loading="lazy">
+        <p>Plays your games’ video previews full screen after a set delay. Press A to start the game shown.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-sticks">Stick calibration</button>
+      <div class="pane" id="f-sticks">
+        <img src="assets/screens/sticks.webp" alt="The input test with both sticks moving" width="1440" height="960" loading="lazy">
+        <p>The centre and range of each analog stick are learned automatically during use. No manual calibration is needed.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-hotkeys">Hotkeys</button>
+      <div class="pane" id="f-hotkeys">
+        <img src="assets/screens/hotkeys.webp" alt="The Hotkeys settings tab" width="1440" height="960" loading="lazy">
+        <p>Assign save states, fast forward, screenshots and other functions to the buttons you choose. The same hotkeys work across all emulated systems.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-transfer">File transfer</button>
+      <div class="pane" id="f-transfer">
+        <img src="assets/screens/transfer.webp" alt="The file transfer screen with an address, a password and a QR code" width="1440" height="960" loading="lazy">
+        <p>Copy games to the SD card over Wi-Fi from a web browser or through WebDAV. SSH access is also available.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-syncthing">Syncthing</button>
+      <div class="pane" id="f-syncthing">
+        <img src="assets/screens/syncthing.webp" alt="The Syncthing screen, up to date with one device connected" width="1440" height="960" loading="lazy">
+        <p>Syncs saves, save states and screenshots with your computer or another handheld.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-tailscale">Tailscale</button>
+      <div class="pane" id="f-tailscale">
+        <img src="assets/screens/tailscale.webp" alt="The Tailscale screen, connected" width="1440" height="960" loading="lazy">
+        <p>Connects the handheld to your private Tailscale network for remote access. Sign in by scanning a QR code.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-ports">PortMaster</button>
+      <div class="pane" id="f-ports">
+        <img src="assets/screens/ports.webp" alt="A list of installed ports" width="1440" height="960" loading="lazy">
+        <p>Install PortMaster from Settings to play native Linux ports of games. Available on every supported device.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-bluetooth">Bluetooth and HDMI</button>
+      <div class="pane" id="f-bluetooth">
+        <img src="assets/screens/bluetooth.webp" alt="The Bluetooth screen with a controller connected" width="1440" height="960" loading="lazy">
+        <p>Anbernic models support Bluetooth controllers and HDMI output. Picture and sound switch to the TV when it is connected and return when it is unplugged.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-update">Updates</button>
+      <div class="pane" id="f-update">
+        <img src="assets/screens/update.webp" alt="The Update screen with an update file ready to install" width="1440" height="960" loading="lazy">
+        <p>Check for, download and install new versions from Settings.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-languages">Languages</button>
+      <div class="pane" id="f-languages">
+        <img src="assets/screens/languages.webp" alt="Settings in Spanish" width="1440" height="960" loading="lazy">
+        <p>The menu is available in English, Spanish, Brazilian Portuguese and Simplified Chinese.</p>
+      </div>
+    </li>
+  </ul>
+  <p class="keys" aria-hidden="true"><b>Up/Down</b> Move</p>
+  </div>
+</section>
+
+<section class="systems">
+  <div class="wrap">
+  <h2>Supported systems</h2>
+  <p>Games run in RetroArch, and PSP games run in PPSSPP. Copy games to the matching folder on the SD card. Only systems with games appear in the menu.</p>
+  <ul>
+    <li><img src="assets/icons/gb.png" alt="" width="192" height="192" loading="lazy">Game Boy</li>
+    <li><img src="assets/icons/gbc.png" alt="" width="192" height="192" loading="lazy">Game Boy Color</li>
+    <li><img src="assets/icons/gba.png" alt="" width="192" height="192" loading="lazy">Game Boy Advance</li>
+    <li><img src="assets/icons/sgb.png" alt="" width="192" height="192" loading="lazy">Super Game Boy</li>
+    <li><img src="assets/icons/nes.png" alt="" width="192" height="192" loading="lazy">NES</li>
+    <li><img src="assets/icons/snes.png" alt="" width="192" height="192" loading="lazy">Super Nintendo</li>
+    <li><img src="assets/icons/n64.png" alt="" width="192" height="192" loading="lazy">Nintendo 64</li>
+    <li><img src="assets/icons/pkm.png" alt="" width="192" height="192" loading="lazy">Pokémon Mini</li>
+    <li><img src="assets/icons/sms.png" alt="" width="192" height="192" loading="lazy">Master System</li>
+    <li><img src="assets/icons/gg.png" alt="" width="192" height="192" loading="lazy">Game Gear</li>
+    <li><img src="assets/icons/sg1000.png" alt="" width="192" height="192" loading="lazy">SG-1000</li>
+    <li><img src="assets/icons/md.png" alt="" width="192" height="192" loading="lazy">Mega Drive</li>
+    <li><img src="assets/icons/segacd.png" alt="" width="192" height="192" loading="lazy">Mega-CD</li>
+    <li><img src="assets/icons/32x.png" alt="" width="192" height="192" loading="lazy">32X</li>
+    <li><img src="assets/icons/dc.png" alt="" width="192" height="192" loading="lazy">Dreamcast</li>
+    <li><img src="assets/icons/ps.png" alt="" width="192" height="192" loading="lazy">PlayStation</li>
+    <li><img src="assets/icons/psp.png" alt="" width="192" height="192" loading="lazy">PSP</li>
+    <li><img src="assets/icons/pce.png" alt="" width="192" height="192" loading="lazy">PC Engine</li>
+    <li><img src="assets/icons/ngp.png" alt="" width="192" height="192" loading="lazy">Neo Geo Pocket</li>
+    <li><img src="assets/icons/ngpc.png" alt="" width="192" height="192" loading="lazy">Neo Geo Pocket Color</li>
+    <li><img src="assets/icons/wsc.png" alt="" width="192" height="192" loading="lazy">WonderSwan</li>
+    <li><img src="assets/icons/pico8.png" alt="" width="192" height="192" loading="lazy">PICO-8</li>
+    <li><img src="assets/icons/ports.png" alt="" width="192" height="192" loading="lazy">Ports</li>
+  </ul>
+  </div>
+</section>
+
+<section class="lineup">
+  <h2>Supported devices</h2>
+  <div class="row" data-devices="supported" data-simple></div>
+  <p><a href="docs/supported-devices.html">View all devices</a></p>
+</section>
+</main>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

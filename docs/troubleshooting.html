@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting: PaperPlane Docs</title>
+<meta name="description" content="This page lists common problems and their solutions. If a problem continues, see Report a problem.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Troubleshooting: PaperPlane Docs">
+<meta property="og:description" content="This page lists common problems and their solutions. If a problem continues, see Report a problem.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="678" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="678" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Troubleshooting</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html" aria-current="page">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Troubleshooting</h1>
+<p class="lead">This page lists common problems and their solutions. If a problem continues, see <a href="#report-a-problem">Report a problem</a>.</p>
+<h2 id="starting-the-device">Starting the device</h2>
+<h3 id="the-screen-is-blank-or-garbled">The screen is blank or garbled</h3>
+<p>Some Anbernic models are sold with different screen types. Hold Volume Down for a few seconds while powering on to
+switch to the other type. PaperPlane remembers the setting.</p>
+<p>On the R36S and the A10 Mini, check the board version. Only the versions listed in <a href="supported-devices.html">Supported devices</a> are
+supported.</p>
+<h3 id="the-device-does-not-start">The device does not start</h3>
+<ol>
+<li>Check that the image matches your model.</li>
+<li>Charge the battery.</li>
+<li>If the device has two card slots, use the one marked TF1 and leave the other empty.</li>
+<li>Write the image again. See <a href="install.html">Install</a>.</li>
+<li>If the problem continues, try another card.</li>
+</ol>
+<h3 id="the-menu-does-not-start-after-an-update">The menu does not start after an update</h3>
+<p>Restart the device. PaperPlane returns to the previous version if the new one does not start. See <a href="update.html">Update</a>.</p>
+<h3 id="checking-card-is-shown">“Checking card…” is shown</h3>
+<p>The device was not powered off correctly, and PaperPlane is repairing the <code>GAMES</code> drive. Wait until this is complete.
+To prevent it, power off by holding the Power button, and do not remove the card while the device is on.</p>
+<h3 id="paperplane-could-not-start-is-shown">“PaperPlane could not start” is shown</h3>
+<p>Power off, write the image again and try another card. The reason is recorded in the <code>logs</code> folder on the <code>BOOT</code>
+drive.</p>
+<h3 id="the-device-does-not-respond">The device does not respond</h3>
+<p>Hold Power until the device switches off, then power it on again. Progress that was not saved is lost.</p>
+<h2 id="games">Games</h2>
+<h3 id="a-system-is-missing-from-the-menu">A system is missing from the menu</h3>
+<p>A system appears when its folder contains a game. Check that the files are in the correct folder and have a supported
+file type. See <a href="add-games.html">Add games</a>.</p>
+<h3 id="a-game-does-not-start">A game does not start</h3>
+<ul>
+<li><strong>Mega-CD and PC Engine CD games</strong> require a BIOS file. See <a href="add-games.html#bios-files">BIOS files</a>.</li>
+<li><strong>Disc games</strong> require all their files in the same folder, for example a <code>.cue</code> file and its <code>.bin</code> files.</li>
+<li><strong>The file may be damaged.</strong> Copy the game again, or try another copy.</li>
+</ul>
+<p>If other games for the same system start, the problem is likely to be the file.</p>
+<h3 id="a-game-starts-with-an-error-after-settings-were-changed">A game starts with an error after settings were changed</h3>
+<p>Open Settings &gt; Apps &gt; Reset RetroArch. This restores the default emulator settings. Games and saves are kept.</p>
+<h3 id="a-game-continues-from-the-wrong-point">A game continues from the wrong point</h3>
+<p>Press Y on the game in the list to start it from its beginning. See <a href="saves-and-resume.html">Saves and resume</a>.</p>
+<h3 id="box-art-or-video-previews-do-not-appear">Box art or video previews do not appear</h3>
+<p>Check that the file name is the same as the name of the game, and that the files are in the <code>boxart</code> and <code>video</code>
+folders. For video previews, also check that Settings &gt; Appearance &gt; Show game video is set to On. See
+<a href="add-games.html#box-art-and-video-previews">Add games</a>.</p>
+<h2 id="network-and-controllers">Network and controllers</h2>
+<h3 id="the-device-does-not-connect-to-wi-fi">The device does not connect to Wi-Fi</h3>
+<p>Check that the network is supported. Networks that use only WPA3 and hidden networks are not supported. The A10 Mini V4
+and the R36S do not find 5 GHz networks. See <a href="wi-fi.html">Wi-Fi</a>.</p>
+<h3 id="a-bluetooth-controller-is-not-found">A Bluetooth controller is not found</h3>
+<p>Put the controller in pairing mode and press X to scan again. Disconnect it from other devices first. See
+<a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a>.</p>
+<h3 id="the-clock-is-wrong">The clock is wrong</h3>
+<p>Connect to Wi-Fi and set Settings &gt; General &gt; Set time automatically to On. Then select the correct time zone in
+Settings &gt; General &gt; Time zone.</p>
+<h2 id="card-messages">Card messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No games yet.</td>
+<td>Copy games to the folders in <code>Roms</code> on the <code>GAMES</code> drive.</td>
+</tr>
+<tr>
+<td>Cannot read the GAMES partition.</td>
+<td>The card may be damaged. Check it on a computer, and make a copy of your files.</td>
+</tr>
+<tr>
+<td>Card not ready</td>
+<td>The <code>GAMES</code> drive is not available. Restart the device.</td>
+</tr>
+<tr>
+<td>The game stopped with an error</td>
+<td>The emulator closed unexpectedly. Start the game again. If the error returns, see the sections above.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="reset-the-settings">Reset the settings</h2>
+<p>To restore the default settings of the menu, power off, insert the card into a computer and delete the file
+<code>PaperPlane/settings.txt</code> on the <code>GAMES</code> drive. Games, saves and Wi-Fi networks are kept.</p>
+<h2 id="return-to-the-previous-system">Return to the previous system</h2>
+<p>Power off and remove the PaperPlane card. If your previous system runs from a card, insert that card.</p>
+<h2 id="report-a-problem">Report a problem</h2>
+<p>Logs help to find the cause of a problem.</p>
+<ol>
+<li>Set Settings &gt; General &gt; Diagnostic logs to On.</li>
+<li>Repeat the steps that cause the problem, then power off.</li>
+<li>Insert the card into a computer and copy the folder <code>PaperPlane/logs</code> from the <code>GAMES</code> drive.</li>
+<li><a href="https://github.com/PaperPlaneOS/paperplane/issues">Open a report on GitHub</a>. Include the device model, the
+   PaperPlane version from Settings &gt; General &gt; About, and the steps that cause the problem. Attach the logs.</li>
+<li>Set Diagnostic logs to Off.</li>
+</ol>
+<p>Diagnostic logs are stored only on the card. PaperPlane does not send them. Network names and addresses are removed
+from the system logs. The names of games and files are included.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Reports on GitHub are public. Do not attach the folder <code>PaperPlane/wifi</code>, because it contains Wi-Fi passwords.</p>
+</div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="syncthing.html"><small>Previous</small>Syncthing</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#starting-the-device">Starting the device</a></li><li><a href="#games">Games</a></li><li><a href="#network-and-controllers">Network and controllers</a></li><li><a href="#card-messages">Card messages</a></li><li><a href="#reset-the-settings">Reset the settings</a></li><li><a href="#return-to-the-previous-system">Return to the previous system</a></li><li><a href="#report-a-problem">Report a problem</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

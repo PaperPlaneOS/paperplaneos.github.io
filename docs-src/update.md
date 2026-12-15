@@ -1,0 +1,61 @@
+# Update
+
+Updates are installed from Settings > General > Update. Games, saves and settings are kept.
+
+## Before updating
+
+Connect the charger, or make sure the battery is at 30 % or more. The installed version is shown in Settings > General >
+About.
+
+## Update over Wi-Fi
+
+1. Connect the device to [Wi-Fi](wi-fi.md).
+2. Open Settings > General > Update and press X to check for updates.
+3. If an update is available, press A to download it.
+4. When the download is complete, press A to install it.
+
+Press B to cancel a download. The next download continues from the same point.
+
+![The Update screen with an update file ready to install](../assets/screens/update.webp)
+
+## Update from a file
+
+1. Download the update file for your exact model from
+   [GitHub](https://github.com/PaperPlaneOS/paperplane/releases). The file name ends in `.update`.
+2. Copy the file to the `Update` folder on the `GAMES` drive.
+3. Open Settings > General > Update and press A to install it.
+
+## During and after the update
+
+Buttons are disabled while an update is installed. The device then restarts, and the menu shows “Updated to” and the new
+version. The update file is removed from the card.
+
+PaperPlane keeps the previous version on the card. If the new version does not start, the device returns to the previous
+version and the menu shows “Update not installed”.
+
+## Messages
+
+| Message | Meaning |
+| --- | --- |
+| Up to date | The latest version is installed. |
+| No update file | The `Update` folder contains no update file. Press X to check online. |
+| Wi-Fi is off | Switch on Wi-Fi to check for updates. |
+| Can’t connect | The device is not connected, or the update server cannot be reached. |
+| Battery low: connect the charger | The battery is below 30 %. |
+| Not enough space on GAMES | Free some space on the `GAMES` drive and download the update again. |
+| Not for this device | The update file was made for a different model. |
+| Update file not valid | The file is damaged or is not an official update. Download it again. |
+| Update not installed | The update failed. The previous version is still in use. |
+| Reflash needed | The update cannot be installed from the menu. Follow the steps below. |
+
+## Write a new image instead
+
+If the menu shows “Reflash needed”, install the new version by writing its image to the card.
+
+!!! warning
+    This erases the card, including games and saves. Copy the contents of the `GAMES` drive to your computer first.
+
+1. Copy the contents of the `GAMES` drive to your computer.
+2. Write the new image as described in [Install](install.md).
+3. Start the device once so that PaperPlane creates the `GAMES` drive.
+4. Copy the files back to the `GAMES` drive.

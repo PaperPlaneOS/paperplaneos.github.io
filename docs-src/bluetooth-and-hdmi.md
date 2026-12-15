@@ -1,0 +1,65 @@
+# Bluetooth and HDMI
+
+Anbernic models support Bluetooth controllers and HDMI output to a TV.
+
+## Pair a controller
+
+1. Open Settings > Network > Bluetooth and set Bluetooth to On.
+2. Put the controller in pairing mode. See the controller’s manual.
+3. Select the controller in the list and press A.
+
+When pairing is complete, the controller is shown as “Connected”. If it is not listed, press X to scan again.
+
+![The Bluetooth screen with a connected controller](../assets/screens/bluetooth.webp)
+
+Bluetooth is for game controllers only. Headphones and speakers are not supported, yet.
+
+## Use a controller
+
+A controller works in the menu and in games. In games, the first controller and the device’s own buttons both control
+player 1. A second controller is player 2.
+
+| Controller button | Function in games |
+| --- | --- |
+| Home | Opens RetroArch’s menu |
+| Home with Start | Returns to the PaperPlane menu |
+
+These combinations are not available on Xbox controllers.
+
+In a port, a controller that was connected before the port started replaces the device’s own buttons.
+
+## Reconnect or remove a controller
+
+To reconnect a paired controller, press its Home button, or select it in the list and press A. Bluetooth is switched off
+during sleep, so the controller must be reconnected after the device wakes.
+
+To remove a controller, select it and press Y.
+
+PaperPlane remembers whether Bluetooth was on when the device was powered off. Switch it off when it is not in use to
+save power.
+
+## Connect a TV
+
+Connect the device to the TV with an HDMI cable that fits its HDMI port. The picture and sound switch to the TV, and
+return to the device when the cable is disconnected.
+
+- The TV must support a resolution of 1280 × 720 or 640 × 480 pixels.
+- The menu uses the Hangar - List theme on the TV when Art Book Next is selected.
+- The volume and brightness buttons have no effect. Use the TV’s remote control.
+- Closing the lid has no effect, so the device can be used closed with a controller.
+
+### During a game
+
+A game can be moved to the TV while it is running. PaperPlane saves the game, then opens it again on the TV at the same
+point. The same happens when the cable is disconnected.
+
+A port closes when the cable is connected or disconnected. Save in the port first.
+
+## Bluetooth messages
+
+| Message | Meaning |
+| --- | --- |
+| Put the controller in pairing mode. | No devices were found. |
+| Could not pair. | The controller did not respond. Put it in pairing mode again. |
+| Could not connect. | The paired controller is off or out of range. |
+| Restart needed | Bluetooth could not be switched off completely. Restart the device. |
