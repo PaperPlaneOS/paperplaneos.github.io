@@ -18,6 +18,17 @@ Press B to cancel a download. The next download continues from the same point.
 
 ![The Update screen with an update file ready to install](../assets/screens/update.webp)
 
+## Update channel
+
+Settings > General > Update channel chooses what the check over Wi-Fi offers:
+
+- **Stable**: versions that have been tested. This is the default.
+- **Beta**: each new version as soon as it is published, before it becomes Stable. The Update screen's title shows
+  “Beta”.
+
+Going back from Beta to Stable never installs an older version: the device keeps its version until Stable has a newer
+one. Beta versions are marked “Pre-release” on [GitHub](https://github.com/PaperPlaneOS/paperplane/releases).
+
 ## Update from a file
 
 1. Download the update file for your exact model from
