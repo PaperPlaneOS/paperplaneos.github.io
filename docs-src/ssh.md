@@ -35,6 +35,9 @@ PaperPlane’s system files are read-only.
 
 ## Use an SSH key
 
+The password can’t be changed, because PaperPlane’s system files are read-only. An SSH key is the way to make access
+your own: it is kept on the `GAMES` drive and copied in each time SSH starts, so it stays after updates.
+
 1. Copy the contents of the computer’s public key file, for example `id_ed25519.pub`.
 2. Add it to the file `PaperPlane/ssh/authorized_keys` on the `GAMES` drive, with one key on each line. Create the file
    if it does not exist.
