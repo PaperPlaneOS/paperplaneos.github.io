@@ -1,18 +1,23 @@
 # Bluetooth and HDMI
 
-Anbernic models support Bluetooth controllers and HDMI output to a TV.
+Anbernic models support Bluetooth controllers, headphones and speakers, and HDMI output to a TV.
 
-## Pair a controller
+## Pair a device
 
 1. Open Settings > Network > Bluetooth and set Bluetooth to On.
-2. Put the controller in pairing mode. See the controller’s manual.
-3. Select the controller in the list and press A.
+2. Put the controller, headphones or speaker in pairing mode. See its manual.
+3. Select it in the list and press A.
 
-When pairing is complete, the controller is shown as “Connected”. If it is not listed, press X to scan again.
+When pairing is complete, the device is shown as “Connected”. If it is not listed, press X to scan again.
 
 ![The Bluetooth screen with a connected controller](../assets/screens/bluetooth.webp)
 
-Bluetooth is for game controllers only. Headphones and speakers are not supported, yet.
+## Headphones and speakers
+
+While Bluetooth headphones or a speaker are connected, all sound plays through them, and the device’s speaker is off.
+The volume buttons set a separate volume level for Bluetooth. If headphones are connected or disconnected during a
+game, the sound changes when the game ends. When both Bluetooth audio and a TV are connected, sound plays through
+Bluetooth.
 
 ## Use a controller
 
@@ -59,7 +64,7 @@ A port closes when the cable is connected or disconnected. Save in the port firs
 
 | Message | Meaning |
 | --- | --- |
-| Put the controller in pairing mode. | No devices were found. |
-| Could not pair. | The controller did not respond. Put it in pairing mode again. |
-| Could not connect. | The paired controller is off or out of range. |
+| Put the device in pairing mode. | No devices were found. |
+| Could not pair. | The device did not respond. Put it in pairing mode again. |
+| Could not connect. | The paired device is off or out of range. |
 | Restart needed | Bluetooth could not be switched off completely. Restart the device. |

@@ -33,7 +33,7 @@ shows only the options that the device supports.
 | Appearance | Theme, colours, font, text size, video previews |
 | Network | Wi-Fi, Bluetooth, SSH, Tailscale, Syncthing |
 | Hotkeys | Button combinations used in games |
-| Apps | Files, File transfer, PortMaster, RetroArch, Input test |
+| Apps | Files, File transfer, Scraper, PortMaster, RetroArch, Input test |
 
 ## Themes
 

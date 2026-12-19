@@ -16,7 +16,7 @@ About.
 
 Press B to cancel a download. The next download continues from the same point.
 
-![The Update screen with an update file ready to install](../assets/screens/update.webp)
+![The Update screen with version 0.2.0 available to download](../assets/screens/update-available.webp)
 
 ## Update channel
 
