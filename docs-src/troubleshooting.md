@@ -31,8 +31,8 @@ To prevent it, power off by holding the Power button, and do not remove the card
 
 ### “PaperPlane could not start” is shown
 
-Power off, write the image again and try another card. The reason is recorded in the `logs` folder on the `BOOT`
-drive.
+Power off, write the image again and try another card. The reason is recorded where the screen says: the folder
+`PaperPlane/logs` on the `GAMES` drive, or the folder `logs` on the `BOOT` drive.
 
 ### The device does not respond
 
