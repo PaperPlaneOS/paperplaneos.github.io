@@ -59,6 +59,90 @@ if (menu) {
   }, { rootMargin: '400px' }).observe(menu);
 }
 
+// Themes: the strip drifts left; a trackpad, a swipe, a drag or the arrows move it by hand, and the drift
+// waits 3 s after the last of these. It loops over three copies of the set, kept between half a set and 1.5 sets
+// from the start, so there is always room to scroll both ways. With reduced motion it only moves by hand.
+const reel = document.querySelector('.reel');
+if (reel) {
+  const strip = reel.parentElement;
+  const set = reel.querySelector('.track');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const speed = 32; // px a second
+  let x = 0, wait = 0, over = false, seen = false, running = false, then = 0, glide = null, drag = null;
+  // Moves x by one set when it leaves the middle; the copies look the same. Returns the shift.
+  const loop = () => {
+    const w = set.offsetWidth;
+    const d = x < w / 2 ? w : x > w * 1.5 ? -w : 0;
+    x += d;
+    return d;
+  };
+  const put = () => { reel.scrollLeft = x; };
+  const hold = () => { wait = performance.now() + 3000; };
+  const tick = (now) => {
+    const dt = Math.min(now - (then || now), 100) / 1000;
+    then = now;
+    if (glide) {
+      const k = Math.min((now - glide.t) / 450, 1);
+      x = glide.from + (glide.to - glide.from) * (1 - (1 - k) ** 3);
+      if (k === 1) { glide = null; loop(); hold(); }
+      put();
+    } else if (!drag && !over && !still && now > wait) {
+      x += speed * dt;
+      loop();
+      put();
+    }
+    running = seen;
+    if (running) requestAnimationFrame(tick);
+  };
+  const go = (dir) => {
+    if (glide) x = glide.to;
+    glide = null;
+    loop();
+    const to = x + dir * (set.firstElementChild.offsetWidth + parseFloat(getComputedStyle(set).columnGap));
+    if (still) { x = to; loop(); put(); hold(); } else glide = { from: x, to, t: performance.now() };
+  };
+  // A scroll we did not make (trackpad, swipe, Shift and wheel) moves x and holds the drift.
+  reel.addEventListener('scroll', () => {
+    if (Math.abs(reel.scrollLeft - x) < 2) return;
+    x = reel.scrollLeft;
+    glide = null;
+    hold();
+    if (loop()) put();
+  }, { passive: true });
+  reel.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    glide = null;
+    drag = { from: e.clientX, x };
+    reel.setPointerCapture(e.pointerId);
+    reel.classList.add('drag');
+  });
+  reel.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    x = drag.x - (e.clientX - drag.from);
+    drag.x += loop();
+    put();
+  });
+  const drop = () => {
+    if (!drag) return;
+    drag = null;
+    reel.classList.remove('drag');
+    hold();
+  };
+  reel.addEventListener('pointerup', drop);
+  reel.addEventListener('pointercancel', drop);
+  strip.addEventListener('pointerenter', (e) => { over = e.pointerType === 'mouse'; });
+  strip.addEventListener('pointerleave', () => { over = false; });
+  strip.querySelector('.prev').addEventListener('click', () => go(-1));
+  strip.querySelector('.next').addEventListener('click', () => go(1));
+  // Start at the second copy, and run only while the strip is on screen.
+  x = set.offsetWidth;
+  put();
+  new IntersectionObserver(([e]) => {
+    seen = e.isIntersecting;
+    if (seen && !running) { running = true; then = 0; requestAnimationFrame(tick); }
+  }).observe(reel);
+}
+
 // Devices: drawn from data/devices.json.
 const lists = document.querySelectorAll('[data-devices]');
 if (lists.length) {

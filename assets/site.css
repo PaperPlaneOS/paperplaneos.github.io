@@ -140,6 +140,28 @@ code { font: 700 .97em var(--mono); color: var(--link); overflow-wrap: anywhere;
 .about article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 .about p { margin-top: .6rem; max-width: 36rem; }
 
+/* ---- home: themes, a strip of menu screens; site.js drifts it left and loops it over three copies of the set ---- */
+
+.themes > header { max-width: calc(var(--wide) + 2 * var(--gutter)); margin: auto; padding: 0 var(--gutter); }
+.themes > header p { margin-top: .6rem; max-width: 36rem; }
+.strip { position: relative; margin: 2.4rem 0 clamp(3.5rem, 8vw, 6.5rem); }
+.reel { display: flex; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+.reel::-webkit-scrollbar { display: none; }
+.js .reel { cursor: grab; user-select: none; -webkit-user-select: none; }
+.js .reel.drag { cursor: grabbing; }
+.track { flex: none; display: flex; gap: 1.5rem; padding-right: 1.5rem; }
+.track img { flex: none; display: block; width: clamp(15rem, 30vw, 25rem); height: auto; border-radius: .5rem; box-shadow: 0 .4rem 1.6rem rgb(0 0 0 / .3); -webkit-user-drag: none; }
+.nav { display: none; position: absolute; top: 50%; translate: 0 -50%; width: 3rem; height: 3rem; border: 0; border-radius: 50%; padding: .7rem; background: rgb(10 14 20 / .72); color: #fff; cursor: pointer; opacity: 0; transition: opacity .2s; }
+.js .nav { display: block; }
+.nav.prev { left: var(--gutter); }
+.nav.next { right: var(--gutter); }
+.nav svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.strip:hover .nav, .nav:focus-visible { opacity: 1; }
+.nav:hover { background: rgb(10 14 20 / .9); }
+[data-theme=light] .nav { background: rgb(255 255 255 / .85); color: #12181f; box-shadow: 0 .2rem .8rem rgb(0 0 0 / .2); }
+[data-theme=light] .nav:hover { background: #fff; }
+@media (hover: none) { .nav { opacity: .9; width: 2.5rem; height: 2.5rem; padding: .55rem; } }
+
 /* ---- home: features, laid out as the menu is ---- */
 
 .wrap { max-width: calc(var(--wide) + 2 * var(--gutter)); margin: auto; padding: 0 var(--gutter); }
