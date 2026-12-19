@@ -38,7 +38,9 @@ A system appears in the menu when its folder contains a game. Games can be organ
 | PC Engine | `Roms/PCE` | .pce .cue .ccd .chd .toc .m3u .zip |
 | Neo Geo Pocket | `Roms/NGP` | .ngp .zip |
 | Neo Geo Pocket Color | `Roms/NGPC` | .ngc .ngpc .npc .ngp .zip |
-| WonderSwan | `Roms/WSC` | .ws .wsc .pc2 .zip |
+| WonderSwan and WonderSwan Color | `Roms/WSC` | .wsc .ws .pc2 .zip |
+| WonderSwan | `Roms/WS` | .ws .zip |
+| Watara Supervision | `Roms/SUPA` | .sv .bin .zip |
 | PICO-8 | `Roms/PICO8` | .p8 .png |
 | Ports | `Roms/PORTS` | .sh |
 
@@ -67,16 +69,26 @@ Other systems do not require a BIOS file.
 
 ## Box art and video previews
 
-Box art appears beside the game list. A video preview plays when a game stays selected. Both are optional. Use the same
-file name as the game and place the files in the `boxart` and `video` folders inside the game’s folder.
+Box art, labels and video previews are optional. Use the same file name as the game and place the files in the
+`boxart`, `labels` and `video` folders inside the game’s folder.
 
 For `Roms/GBA/Skyland.gba`:
 
-- **Box art:** `Roms/GBA/boxart/Skyland.png`. PNG or JPEG, up to about 1000 × 1000 pixels.
+- **Box art:** `Roms/GBA/boxart/Skyland.png`. PNG or JPEG, up to about 1000 × 1000 pixels. It appears beside the game
+  list, or as the game’s cover in the Pixel and Cart themes.
+- **Label:** `Roms/GBA/labels/Skyland.png`. PNG or JPEG. The Cart theme shows it on the game’s cartridge.
 - **Video preview:** `Roms/GBA/video/Skyland.mp4`. MP4 with H.264 video and AAC audio, up to 480 × 360 pixels and 30
-  frames per second.
+  frames per second. It plays when a game stays selected.
 
 A video size of 320 × 240 pixels is recommended. The screensaver uses the same video previews.
 
 The `.media` and `.videos` folders are also supported. They are used when `boxart` and `video` contain no file for the
 game.
+
+## Ratings and descriptions
+
+In the Hangar and Art Book Next themes, the game list shows the release year, a rating and a description below the box
+art. They are read from the file `gamelist.xml` in the system’s folder, for example `Roms/GBA/gamelist.xml`, in the
+format that the Scraper and other scraping tools write.
+
+The [Scraper](scraper.md) downloads box art, labels, video previews, ratings and descriptions over Wi-Fi.

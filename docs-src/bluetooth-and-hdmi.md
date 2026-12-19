@@ -33,12 +33,16 @@ These combinations are not available on Xbox controllers.
 
 In a port, a controller that was connected before the port started replaces the device’s own buttons.
 
-## Reconnect or remove a controller
+## Reconnect or forget a device
 
-To reconnect a paired controller, press its Home button, or select it in the list and press A. Bluetooth is switched off
-during sleep, so the controller must be reconnected after the device wakes.
+Bluetooth is switched off during sleep and switched on again when the device wakes.
 
-To remove a controller, select it and press Y.
+- **Controllers:** press the controller’s Home button, or select it in the list and press A.
+- **Headphones and speakers:** the headphones or speaker that played before sleep reconnect by themselves. When
+  PaperPlane starts with Bluetooth on, or when Bluetooth is switched on, the headphones or speaker used last are asked
+  to connect once. If they do not connect, select them in the list and press A.
+
+To forget a device, select it, press Y and confirm with A.
 
 PaperPlane remembers whether Bluetooth was on when the device was powered off. Switch it off when it is not in use to
 save power.
@@ -49,7 +53,7 @@ Connect the device to the TV with an HDMI cable that fits its HDMI port. The pic
 return to the device when the cable is disconnected.
 
 - The TV must support a resolution of 1280 × 720 or 640 × 480 pixels.
-- The menu uses the Hangar - List theme on the TV when Art Book Next is selected.
+- On the TV, the menu uses the Hangar - Grid theme, or Hangar - List when that theme is selected.
 - The volume and brightness buttons have no effect. Use the TV’s remote control.
 - Closing the lid has no effect, so the device can be used closed with a controller.
 
@@ -68,3 +72,5 @@ A port closes when the cable is connected or disconnected. Save in the port firs
 | Could not pair. | The device did not respond. Put it in pairing mode again. |
 | Could not connect. | The paired device is off or out of range. |
 | Restart needed | Bluetooth could not be switched off completely. Restart the device. |
+| *Name* connected | A controller, headphones or a speaker has connected. Shown in the menu only. |
+| *Name* disconnected | The device has disconnected or is out of range. |

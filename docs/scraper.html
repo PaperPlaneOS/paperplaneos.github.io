@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scraper: PaperPlane Docs</title>
+<meta name="description" content="The Scraper downloads box art, labels, screenshots, video previews, ratings and descriptions for the games on the card from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Scraper: PaperPlane Docs">
+<meta property="og:description" content="The Scraper downloads box art, labels, screenshots, video previews, ratings and descriptions for the games on the card from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="629" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="629" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+    <a href="https://discord.gg/HRFgGp22f">Discord</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Scraper</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="scraper.html" aria-current="page">Scraper</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Scraper</h1>
+<p class="lead">The Scraper downloads box art, labels, screenshots, video previews, ratings and descriptions for the games on the card
+from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.</p>
+<h2 id="sign-in">Sign in</h2>
+<ol>
+<li>Create an account at <a href="https://www.screenscraper.fr/">ScreenScraper.fr</a>.</li>
+<li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>.</li>
+<li>Open Settings &gt; Apps &gt; Scraper, select Account and press A.</li>
+<li>Enter the user name, then the password, with the on-screen keyboard. Press Start after each.</li>
+</ol>
+<p>When the sign-in is complete, Account shows the user name. With Account selected, the number of requests used today
+and the daily limit of the account are shown below the list. To sign out, select Account and press X.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Scraper screen with two systems selected" src="../assets/screens/scraper.webp" /></p>
+<h2 id="choose-what-to-download">Choose what to download</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Function</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Systems</td>
+<td>All systems with games, or the selected ones</td>
+<td>All</td>
+</tr>
+<tr>
+<td>Box art</td>
+<td>The front of the box</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Screenshot</td>
+<td>A picture of the game</td>
+<td>Off</td>
+</tr>
+<tr>
+<td>Label</td>
+<td>The label of the cartridge or disc</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Video</td>
+<td>A short video preview, about 3 MB for each game</td>
+<td>Off</td>
+</tr>
+<tr>
+<td>Rating</td>
+<td>The game’s rating</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Synopsis</td>
+<td>A description of the game</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Overwrite</td>
+<td>Off: only missing items are downloaded. On: existing items are replaced.</td>
+<td>Off</td>
+</tr>
+<tr>
+<td>Region</td>
+<td>The region whose box art and names are preferred: Auto, USA, Europe, Japan or World</td>
+<td>Auto</td>
+</tr>
+</tbody>
+</table></div>
+<p>To choose the systems, select Systems and press A. Press A to select or deselect a system, and X to select or deselect
+all of them.</p>
+<p>With Region set to Auto, the region in the game’s file name is used, for example “(Europe)”.</p>
+<h2 id="start-scraping">Start scraping</h2>
+<p>Select Start and press A. The screen shows the progress and the number of games found, not found and failed.</p>
+<ul>
+<li>Press B to leave the screen. Scraping continues in the background, and the number of games done is shown at the top
+  of the screen. “Scraping done” is shown when it is complete.</li>
+<li>Press X and confirm with A to stop.</li>
+<li>Scraping pauses during games, during sleep and when the battery is below 15 %. It continues after the game, after the
+  device wakes, and when the battery is at 20 % or the charger is connected.</li>
+<li>While scraping runs, the device does not go to sleep by itself. Power and the lid still put it to sleep. See
+  <a href="power-management.html">Power management</a>.</li>
+<li>If the device is powered off, Start becomes Resume. Resume continues with the remaining games.</li>
+</ul>
+<h2 id="where-files-are-saved">Where files are saved</h2>
+<p>Files are saved in the game’s folder on the <code>GAMES</code> drive, with the same name as the game. For
+<code>Roms/GBA/Skyland.gba</code>:</p>
+<ul>
+<li><strong>Box art:</strong> <code>Roms/GBA/boxart/Skyland.png</code></li>
+<li><strong>Screenshot:</strong> <code>Roms/GBA/screenshots/Skyland.png</code></li>
+<li><strong>Label:</strong> <code>Roms/GBA/labels/Skyland.png</code></li>
+<li><strong>Video:</strong> <code>Roms/GBA/video/Skyland.mp4</code></li>
+<li><strong>Ratings and descriptions:</strong> <code>Roms/GBA/gamelist.xml</code></li>
+</ul>
+<p>Information that other tools have written to <code>gamelist.xml</code> is kept. See
+<a href="add-games.html#box-art-and-video-previews">Add games</a>.</p>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sign in first</td>
+<td>Sign in to ScreenScraper before starting.</td>
+</tr>
+<tr>
+<td>Wrong user name or password</td>
+<td>Select Account and sign in again.</td>
+</tr>
+<tr>
+<td>Waiting for Wi-Fi</td>
+<td>Wi-Fi is not connected. Scraping continues when it is connected.</td>
+</tr>
+<tr>
+<td>No connection</td>
+<td>ScreenScraper cannot be reached. The Scraper tries again later.</td>
+</tr>
+<tr>
+<td>Clock not set</td>
+<td>Set Settings &gt; General &gt; Set time automatically to On.</td>
+</tr>
+<tr>
+<td>ScreenScraper is busy</td>
+<td>The site has too many requests. The Scraper tries again later.</td>
+</tr>
+<tr>
+<td>ScreenScraper is down</td>
+<td>The site is not available. The Scraper tries again later.</td>
+</tr>
+<tr>
+<td>Daily limit reached</td>
+<td>The account has used all its requests for today. Scraping continues shortly after midnight, Paris time.</td>
+</tr>
+<tr>
+<td>Paused (low battery)</td>
+<td>Connect the charger. Scraping continues at 20 % or on the charger.</td>
+</tr>
+<tr>
+<td>Card full</td>
+<td>Less than 256 MB is free on the <code>GAMES</code> drive. Free some space, then select Resume.</td>
+</tr>
+<tr>
+<td>Card not ready</td>
+<td>The Scraper could not use the card. Restart the device.</td>
+</tr>
+<tr>
+<td>Update PaperPlane</td>
+<td>ScreenScraper no longer accepts this version. <a href="update.html">Update</a> PaperPlane.</td>
+</tr>
+<tr>
+<td>Scraper unavailable</td>
+<td>ScreenScraper does not accept requests from this version of PaperPlane.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The downloaded information comes from the ScreenScraper community and stays on the card. Game descriptions are
+licensed under CC BY-NC-SA 4.0. Box art and other pictures remain the property of their owners.</p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="menu-and-themes.html"><small>Previous</small>Menu and themes</a><a class="next" href="saves-and-resume.html"><small>Next</small>Saves and resume</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#sign-in">Sign in</a></li><li><a href="#choose-what-to-download">Choose what to download</a></li><li><a href="#start-scraping">Start scraping</a></li><li><a href="#where-files-are-saved">Where files are saved</a></li><li><a href="#messages">Messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

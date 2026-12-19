@@ -63,6 +63,8 @@ Syncthing’s web page provides all settings, such as adding other folders.
 !!! warning
     Change the password after the first sign-in. On the web page, choose Actions > Settings > GUI.
 
+The Web page screen shows the password until it is changed.
+
 The page is also available through [Tailscale](tailscale.md).
 
 ## Messages

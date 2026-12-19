@@ -1,7 +1,7 @@
 # Wi-Fi
 
-Wi-Fi is used for updates, file transfer, SSH, Tailscale, Syncthing and PortMaster. It is off until it is switched on
-in Settings > Network > Wi-Fi.
+Wi-Fi is used for updates, file transfer, SSH, Tailscale, Syncthing, PortMaster and the Scraper. It is off until it is
+switched on in Settings > Network > Wi-Fi.
 
 ## Connect to a network
 

@@ -49,6 +49,7 @@
 <h2>Using PaperPlane</h2>
 <ul>
 <li><a href="menu-and-themes.html" aria-current="page">Menu and themes</a></li>
+<li><a href="scraper.html">Scraper</a></li>
 <li><a href="saves-and-resume.html">Saves and resume</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="power-management.html">Power management</a></li>
@@ -126,7 +127,8 @@ Appearance.</p>
 </tbody>
 </table></div>
 <p>The hotkey button is Menu on Anbernic models, and F on the A10 Mini V4 and the R36S.</p>
-<p>In the Art Book Next theme, Left, Right, L1 and R1 move between systems.</p>
+<p>In the Art Book Next, Pixel and Cart themes, Left, Right, L1 and R1 move between systems. In the Pixel and Cart game
+lists, Left and Right move between games, and Up, Down, L1 and R1 move by a page.</p>
 <h2 id="settings">Settings</h2>
 <p>Press Start to open Settings. L1 and R1 switch between the tabs. Left and Right change the selected setting. Settings
 shows only the options that the device supports.</p>
@@ -140,11 +142,11 @@ shows only the options that the device supports.</p>
 <tbody>
 <tr>
 <td>General</td>
-<td>Sound, brightness, timers, power, clock, language, updates</td>
+<td>Sound, brightness, screensaver, timers, power button, resume, Recent games, Focus mode, PSP emulator, clock, language, diagnostic logs, updates</td>
 </tr>
 <tr>
 <td>Appearance</td>
-<td>Theme, colours, font, text size, video previews</td>
+<td>Theme, game list, colours, font, text size, video previews</td>
 </tr>
 <tr>
 <td>Network</td>
@@ -161,15 +163,61 @@ shows only the options that the device supports.</p>
 </tbody>
 </table></div>
 <h2 id="themes">Themes</h2>
-<p>The theme sets the appearance of the main screen. Change it in Settings &gt; Appearance &gt; Theme.</p>
-<ul>
-<li><strong>Hangar - List:</strong> the systems as a list.</li>
-<li><strong>Hangar - Grid:</strong> the systems as a grid of icons.</li>
-<li><strong>Art Book Next:</strong> a carousel with artwork for each system.</li>
-</ul>
+<p>The theme sets the appearance of the menu: the main screen, the game lists, and the colours, fonts and backgrounds of
+every screen. Change it in Settings &gt; Appearance &gt; Theme.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Theme</th>
+<th>Main screen</th>
+<th>Game lists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hangar - List</td>
+<td>The systems as a list</td>
+<td>Names, with box art beside them</td>
+</tr>
+<tr>
+<td>Hangar - Grid</td>
+<td>The systems as a grid of icons</td>
+<td>Names, with box art beside them</td>
+</tr>
+<tr>
+<td>Art Book Next</td>
+<td>A carousel with artwork for each system</td>
+<td>Names, with box art beside them</td>
+</tr>
+<tr>
+<td>Pixel</td>
+<td>A row of pixel-art icons</td>
+<td>A row of covers</td>
+</tr>
+<tr>
+<td>Cart</td>
+<td>A row of cartridges</td>
+<td>The games’ cartridges, with their labels</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the Hangar and Art Book Next themes, the game list also shows the release year, a rating and a description when
+they are available. See <a href="add-games.html#ratings-and-descriptions">Add games</a>.</p>
 <p class="pair"><img width="1440" height="960" loading="lazy" alt="The systems as a grid of icons in the Hangar Grid theme" src="../assets/screens/home-sand.webp" />
 <img width="1440" height="960" loading="lazy" alt="The Game Boy Advance artwork in the Art Book Next theme" src="../assets/screens/theme.webp" /></p>
-<p>Game lists and Settings look the same in every theme.</p>
+<p class="pair"><img width="1440" height="960" loading="lazy" alt="The systems as a row of cartridges in the Cart theme" src="../assets/screens/theme-cart.webp" />
+<img width="1440" height="960" loading="lazy" alt="The systems as a row of pixel-art icons in the Pixel theme" src="../assets/screens/theme-pixel.webp" /></p>
+<h3 id="game-list">Game list</h3>
+<p>In the Cart theme, Settings &gt; Appearance &gt; Game list chooses how game lists are shown:</p>
+<ul>
+<li><strong>Flip:</strong> the selected cartridge faces the front, and the others are stacked on both sides. This is the default.</li>
+<li><strong>Shelf:</strong> the cartridges stand in a row.</li>
+</ul>
+<p>Choosing a theme returns Game list to that theme’s default.</p>
+<h3 id="labels-and-box-art">Labels and box art</h3>
+<p>Cart shows the label of each game, or its box art when there is no label. When Cart is selected in Settings &gt;
+Appearance &gt; Theme, the menu shows “This theme works best with labels. Use the Scraper to download them.” Press A or B
+to close the message. The <a href="scraper.html">Scraper</a> downloads labels and box art.</p>
 <h2 id="appearance-settings">Appearance settings</h2>
 <div class="scroll"><table>
 <thead>
@@ -181,19 +229,29 @@ shows only the options that the device supports.</p>
 </thead>
 <tbody>
 <tr>
+<td>Theme</td>
+<td>Hangar - List, Hangar - Grid, Art Book Next, Pixel, Cart</td>
+<td>Chosen at the first start</td>
+</tr>
+<tr>
+<td>Game list</td>
+<td>Shelf, Flip. Shown for the Cart theme only.</td>
+<td>Flip</td>
+</tr>
+<tr>
 <td>Background</td>
-<td>Charcoal, Black, Slate, White, Beige, Sand</td>
-<td>Charcoal</td>
+<td>Theme, Charcoal, Black, Slate, White, Beige, Sand</td>
+<td>Theme</td>
 </tr>
 <tr>
 <td>Accent colour</td>
-<td>Blue, Teal, Green, Amber, Rose, Violet</td>
-<td>Green</td>
+<td>Theme, Blue, Teal, Green, Amber, Rose, Violet</td>
+<td>Theme</td>
 </tr>
 <tr>
 <td>Font</td>
-<td>Ubuntu, Classic, Rounded, Recursive, Departure</td>
-<td>Ubuntu</td>
+<td>Theme, Classic, Rounded, Recursive, Ubuntu, Departure</td>
+<td>Theme</td>
 </tr>
 <tr>
 <td>Text size</td>
@@ -212,8 +270,22 @@ shows only the options that the device supports.</p>
 </tr>
 </tbody>
 </table></div>
-<p>Art Book Next keeps its own colours and fonts on the main screen. The other screens use the selected ones.</p>
-<p><img width="1440" height="960" loading="lazy" alt="The Appearance settings with the Sand background" src="../assets/screens/look.webp" /></p>
+<p>With Theme, Background, Accent colour and Font use the theme’s own colours and font. For Hangar, these are Charcoal,
+Green and Ubuntu. Another value applies to every screen, and the theme’s background pictures are then not shown. The
+Art Book Next carousel always keeps its own colours and fonts. Choosing a theme sets these three settings back to
+Theme.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The Appearance settings with the Sand background" src="../assets/screens/look-2.webp" /></p>
+<h2 id="focus-mode">Focus mode</h2>
+<p>Focus mode starts the menu in the game list of one system, without the main screen. Set Settings &gt; General &gt; Focus
+mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A change applies
+when Settings is closed.</p>
+<p>In Focus mode:</p>
+<ul>
+<li>B does not leave the system’s game list. Start opens Settings.</li>
+<li>The hotkey button opens Recent games with this system’s games only.</li>
+<li>The screensaver plays only this system’s video previews.</li>
+</ul>
+<p>If the system has no games yet, its game list shows “No games yet.”</p>
 <h2 id="language">Language</h2>
 <p>Change the language in Settings &gt; General &gt; Language. The menu is available in English, Español, Português and 简体中文.
 Names of games, files and systems are not translated.</p>
@@ -243,9 +315,9 @@ Names of games, files and systems are not translated.</p>
 <h2 id="button-sounds">Button sounds</h2>
 <p>Button sounds are on by default. Switch them off in Settings &gt; General &gt; Button sounds.</p>
 </article>
-<nav class="pager" aria-label="Previous and next page"><a class="previous" href="supported-devices.html"><small>Previous</small>Supported devices</a><a class="next" href="saves-and-resume.html"><small>Next</small>Saves and resume</a></nav>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="supported-devices.html"><small>Previous</small>Supported devices</a><a class="next" href="scraper.html"><small>Next</small>Scraper</a></nav>
 </main>
-<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#navigate-the-menu">Navigate the menu</a></li><li><a href="#settings">Settings</a></li><li><a href="#themes">Themes</a></li><li><a href="#appearance-settings">Appearance settings</a></li><li><a href="#language">Language</a></li><li><a href="#clock">Clock</a></li><li><a href="#button-sounds">Button sounds</a></li></ul></nav>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#navigate-the-menu">Navigate the menu</a></li><li><a href="#settings">Settings</a></li><li><a href="#themes">Themes</a></li><li><a href="#appearance-settings">Appearance settings</a></li><li><a href="#focus-mode">Focus mode</a></li><li><a href="#language">Language</a></li><li><a href="#clock">Clock</a></li><li><a href="#button-sounds">Button sounds</a></li></ul></nav>
 </div>
 <footer class="foot">
   <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>

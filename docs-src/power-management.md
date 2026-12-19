@@ -25,6 +25,9 @@ restart. During a game, holding Power always powers off without asking.
 
 The timers run in the menu when no button is pressed. They do not run during a game.
 
+While the [Scraper](scraper.md) is downloading, the device does not go to sleep by itself. The screensaver and the
+screen off delay still apply, and Power and the lid still put the device to sleep.
+
 | Setting | Counted from | Options | Default |
 | --- | --- | --- | --- |
 | Screensaver delay | The last button press | Off, 1, 2, 5 or 10 minutes | 2 minutes |

@@ -45,6 +45,8 @@ Hold Power until the device switches off, then power it on again. Progress that 
 A system appears when its folder contains a game. Check that the files are in the correct folder and have a supported
 file type. See [Add games](add-games.md).
 
+If the menu shows only one system, Focus mode is on. Set Settings > General > Focus mode to Off.
+
 ### A game does not start
 
 - **Mega-CD and PC Engine CD games** require a BIOS file. See [BIOS files](add-games.md#bios-files).
@@ -66,6 +68,9 @@ Press Y on the game in the list to start it from its beginning. See [Saves and r
 Check that the file name is the same as the name of the game, and that the files are in the `boxart` and `video`
 folders. For video previews, also check that Settings > Appearance > Show game video is set to On. See
 [Add games](add-games.md#box-art-and-video-previews).
+
+The Cart theme shows labels from the `labels` folder first. The [Scraper](scraper.md) can download box art, labels and
+video previews.
 
 ## Network and controllers
 
@@ -113,8 +118,11 @@ Logs help to find the cause of a problem.
    PaperPlane version from Settings > General > About, and the steps that cause the problem. Attach the logs.
 5. Set Diagnostic logs to Off.
 
-Diagnostic logs are stored only on the card. PaperPlane does not send them. Network names and addresses are removed
-from the system logs. The names of games and files are included.
+With the Beta update channel, Diagnostic logs are on until they are switched off in Settings.
+
+Diagnostic logs are stored only on the card. PaperPlane does not send them. Network names and addresses, the names of
+Bluetooth and USB devices, and ScreenScraper account details are removed from the logs. The names of games and files
+are included.
 
 !!! warning
     Reports on GitHub are public. Do not attach the folder `PaperPlane/wifi`, because it contains Wi-Fi passwords.

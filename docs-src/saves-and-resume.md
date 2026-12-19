@@ -25,6 +25,9 @@ or F on the A10 Mini V4 and the R36S) on the main screen or in a game list.
 | X | Remove the game from the list. Its saves are kept. |
 | B | Go back |
 
+In Focus mode, Recent games shows only the games of the chosen system. See
+[Menu and themes](menu-and-themes.md#focus-mode).
+
 ![Recent games with a picture of the selected game](../assets/screens/switcher.webp)
 
 To disable the button, set Settings > General > Game switcher to Off. Games continue to be saved when they are closed.

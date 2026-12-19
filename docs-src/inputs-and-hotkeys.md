@@ -11,6 +11,7 @@ Hold it, then press the second button.
 
 | Setting | Button | Function |
 | --- | --- | --- |
+| Hotkey button | Menu or F | The button held for every combination |
 | Fast forward (hold) | R1 | Runs the game faster while held |
 | Fast forward (toggle) | L1 | Switches fast forward on or off |
 | Save state | L2 | Saves the game’s state to the current slot |
@@ -43,7 +44,8 @@ To run PSP games in RetroArch instead, change Settings > General > PSP emulator 
 ## RetroArch settings
 
 Press the hotkey button and X during a game to open RetroArch’s menu. Use it to change controls, video settings and
-core options. Press the same combination again to return to the game.
+core options. Press the same combination again to return to the game. In RetroArch’s menu, A confirms and B goes back,
+as in the PaperPlane menu.
 
 To change settings for all games, open Settings > Apps > Open RetroArch.
 
@@ -52,6 +54,9 @@ Configuration.
 
 Settings > Apps > Reset RetroArch restores the default settings. It also removes saved overrides and button remaps.
 Games and saves are not affected.
+
+Games in RetroArch are shown with sharp pixels of equal size at every scale, also on a TV. A shader preset saved in
+RetroArch’s menu replaces this. Ports and the Standalone PPSSPP emulator are not affected.
 
 ## Volume and brightness
 

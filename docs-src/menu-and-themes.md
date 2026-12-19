@@ -20,7 +20,8 @@ Appearance.
 
 The hotkey button is Menu on Anbernic models, and F on the A10 Mini V4 and the R36S.
 
-In the Art Book Next theme, Left, Right, L1 and R1 move between systems.
+In the Art Book Next, Pixel and Cart themes, Left, Right, L1 and R1 move between systems. In the Pixel and Cart game
+lists, Left and Right move between games, and Up, Down, L1 and R1 move by a page.
 
 ## Settings
 
@@ -29,40 +30,84 @@ shows only the options that the device supports.
 
 | Tab | Contents |
 | --- | --- |
-| General | Sound, brightness, timers, power, clock, language, updates |
-| Appearance | Theme, colours, font, text size, video previews |
+| General | Sound, brightness, screensaver, timers, power button, resume, Recent games, Focus mode, PSP emulator, clock, language, diagnostic logs, updates |
+| Appearance | Theme, game list, colours, font, text size, video previews |
 | Network | Wi-Fi, Bluetooth, SSH, Tailscale, Syncthing |
 | Hotkeys | Button combinations used in games |
 | Apps | Files, File transfer, Scraper, PortMaster, RetroArch, Input test |
 
 ## Themes
 
-The theme sets the appearance of the main screen. Change it in Settings > Appearance > Theme.
+The theme sets the appearance of the menu: the main screen, the game lists, and the colours, fonts and backgrounds of
+every screen. Change it in Settings > Appearance > Theme.
 
-- **Hangar - List:** the systems as a list.
-- **Hangar - Grid:** the systems as a grid of icons.
-- **Art Book Next:** a carousel with artwork for each system.
+| Theme | Main screen | Game lists |
+| --- | --- | --- |
+| Hangar - List | The systems as a list | Names, with box art beside them |
+| Hangar - Grid | The systems as a grid of icons | Names, with box art beside them |
+| Art Book Next | A carousel with artwork for each system | Names, with box art beside them |
+| Pixel | A row of pixel-art icons | A row of covers |
+| Cart | A row of cartridges | The games’ cartridges, with their labels |
+
+In the Hangar and Art Book Next themes, the game list also shows the release year, a rating and a description when
+they are available. See [Add games](add-games.md#ratings-and-descriptions).
 
 ![The systems as a grid of icons in the Hangar Grid theme](../assets/screens/home-sand.webp)
 ![The Game Boy Advance artwork in the Art Book Next theme](../assets/screens/theme.webp)
 {: .pair }
 
-Game lists and Settings look the same in every theme.
+![The systems as a row of cartridges in the Cart theme](../assets/screens/theme-cart.webp)
+![The systems as a row of pixel-art icons in the Pixel theme](../assets/screens/theme-pixel.webp)
+{: .pair }
+
+### Game list
+
+In the Cart theme, Settings > Appearance > Game list chooses how game lists are shown:
+
+- **Flip:** the selected cartridge faces the front, and the others are stacked on both sides. This is the default.
+- **Shelf:** the cartridges stand in a row.
+
+Choosing a theme returns Game list to that theme’s default.
+
+### Labels and box art
+
+Cart shows the label of each game, or its box art when there is no label. When Cart is selected in Settings >
+Appearance > Theme, the menu shows “This theme works best with labels. Use the Scraper to download them.” Press A or B
+to close the message. The [Scraper](scraper.md) downloads labels and box art.
 
 ## Appearance settings
 
 | Setting | Options | Default |
 | --- | --- | --- |
-| Background | Charcoal, Black, Slate, White, Beige, Sand | Charcoal |
-| Accent colour | Blue, Teal, Green, Amber, Rose, Violet | Green |
-| Font | Ubuntu, Classic, Rounded, Recursive, Departure | Ubuntu |
+| Theme | Hangar - List, Hangar - Grid, Art Book Next, Pixel, Cart | Chosen at the first start |
+| Game list | Shelf, Flip. Shown for the Cart theme only. | Flip |
+| Background | Theme, Charcoal, Black, Slate, White, Beige, Sand | Theme |
+| Accent colour | Theme, Blue, Teal, Green, Amber, Rose, Violet | Theme |
+| Font | Theme, Classic, Rounded, Recursive, Ubuntu, Departure | Theme |
 | Text size | Normal, Large | Normal |
 | Show game video | On, Off | On |
 | Game video audio | On, Off | On |
 
-Art Book Next keeps its own colours and fonts on the main screen. The other screens use the selected ones.
+With Theme, Background, Accent colour and Font use the theme’s own colours and font. For Hangar, these are Charcoal,
+Green and Ubuntu. Another value applies to every screen, and the theme’s background pictures are then not shown. The
+Art Book Next carousel always keeps its own colours and fonts. Choosing a theme sets these three settings back to
+Theme.
 
-![The Appearance settings with the Sand background](../assets/screens/look.webp)
+![The Appearance settings with the Sand background](../assets/screens/look-2.webp)
+
+## Focus mode
+
+Focus mode starts the menu in the game list of one system, without the main screen. Set Settings > General > Focus
+mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A change applies
+when Settings is closed.
+
+In Focus mode:
+
+- B does not leave the system’s game list. Start opens Settings.
+- The hotkey button opens Recent games with this system’s games only.
+- The screensaver plays only this system’s video previews.
+
+If the system has no games yet, its game list shows “No games yet.”
 
 ## Language
 

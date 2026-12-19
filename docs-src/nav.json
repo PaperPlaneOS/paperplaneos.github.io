@@ -1,6 +1,6 @@
 [
   { "title": "Getting started", "pages": ["Quick start", "Install", "Add games", "Update", "Supported devices"] },
-  { "title": "Using PaperPlane", "pages": ["Menu and themes", "Saves and resume", "Inputs and hotkeys", "Power management", "Bluetooth and HDMI", "PortMaster"] },
+  { "title": "Using PaperPlane", "pages": ["Menu and themes", "Scraper", "Saves and resume", "Inputs and hotkeys", "Power management", "Bluetooth and HDMI", "PortMaster"] },
   { "title": "Network", "pages": ["Wi-Fi", "File transfer", "SSH", "Tailscale", "Syncthing"] },
   { "title": "Help", "pages": ["Troubleshooting"] }
 ]

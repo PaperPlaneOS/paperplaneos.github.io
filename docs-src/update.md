@@ -23,8 +23,8 @@ Press B to cancel a download. The next download continues from the same point.
 Settings > General > Update channel chooses what the check over Wi-Fi offers:
 
 - **Stable**: versions that have been tested. This is the default.
-- **Beta**: each new version as soon as it is published, before it becomes Stable. The Update screen's title shows
-  “Beta”.
+- **Beta**: each new version as soon as it is published, before it becomes Stable. The Update screen’s title shows
+  “Beta”. Diagnostic logs are on by default on this channel. See [Troubleshooting](troubleshooting.md#report-a-problem).
 
 Going back from Beta to Stable never installs an older version: the device keeps its version until Stable has a newer
 one. Beta versions are marked “Pre-release” on [GitHub](https://github.com/PaperPlaneOS/paperplane/releases).

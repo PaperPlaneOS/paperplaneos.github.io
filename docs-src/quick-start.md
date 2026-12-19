@@ -25,12 +25,13 @@ Open the image in [balenaEtcher](https://etcher.balena.io/), or choose “Use cu
 If the device has two card slots, use the one marked TF1 and leave the other empty. The first start shows “Preparing
 card…” and takes longer than usual.
 
-## Choose a language and a theme
+## Choose a language, a theme and Focus mode
 
-Select with the D-pad and press A to confirm. Both can be changed later in Settings.
+Select with the D-pad and press A to confirm. The last question is Focus mode: choose Off to show every system, or a
+system to start directly in its game list. All three can be changed later in Settings.
 
 ![The language list: English, Español, Português, Chinese](../assets/screens/first-language.webp)
-![The theme picker: Art Book Next, Hangar Grid, Hangar List](../assets/screens/first-theme.webp)
+![The theme picker: Cart, Art Book Next, Pixel, Hangar - Grid, Hangar - List](../assets/screens/first-theme-2.webp)
 {: .pair }
 
 ## Add games
@@ -40,7 +41,8 @@ Select with the D-pad and press A to confirm. Both can be changed later in Setti
 3. Copy each game to the folder for its system, for example `Roms/GBA` for Game Boy Advance.
 4. Eject the card safely, return it to the device and power on.
 
-The menu shows every system that has games. Press A to open a system, then A again to start a game.
+The menu shows every system that has games. Press A to open a system, then A again to start a game. With Focus mode,
+the menu opens directly in the chosen system’s game list.
 
 Box art and video previews are optional. Place them in the `boxart` and `video` folders inside the system’s folder, with
 the same file name as the game. For `Roms/GBA/Skyland.gba`, use `Roms/GBA/boxart/Skyland.png` and
