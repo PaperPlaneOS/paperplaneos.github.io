@@ -145,6 +145,12 @@ code { font: 700 .97em var(--mono); color: var(--link); overflow-wrap: anywhere;
 
 .themes > header { max-width: calc(var(--wide) + 2 * var(--gutter)); margin: auto; padding: 0 var(--gutter); }
 .themes > header p { margin-top: .6rem; max-width: 36rem; }
+/* Not a link yet: it becomes one to the theme docs when they are published. */
+.themes > header .lead { max-width: 46rem; }
+.themes > header .soon { margin-top: 1.8rem; }
+.make { position: relative; display: inline-block; padding: .8em 1.7em; border-radius: 999px; background: #fff; color: #12181f; font-weight: 800; text-decoration: none; cursor: default; box-shadow: 0 .3rem 1.2rem rgb(0 0 0 / .35); }
+[data-theme=light] .make { background: #12181f; color: #fff; box-shadow: 0 .3rem 1rem rgb(0 0 0 / .18); }
+.make span { position: absolute; top: -.7rem; right: -.6rem; padding: .2rem .55rem; border-radius: 999px; background: var(--mark); color: var(--btn-ink); font-size: .72rem; font-weight: 800; white-space: nowrap; }
 .strip { position: relative; margin: 2.4rem 0 clamp(3.5rem, 8vw, 6.5rem); }
 .reel { display: flex; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
 .reel::-webkit-scrollbar { display: none; }
@@ -173,9 +179,16 @@ code { font: 700 .97em var(--mono); color: var(--link); overflow-wrap: anywhere;
 .menu button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: .58rem 1rem; font: 700 1.25rem/1.2 var(--mono); }
 .menu button:hover { background: var(--bar); }
 .menu .on button { background: var(--pick); color: #fff; }
+/* While the features step on by themselves, a line under the open one fills in the 4 s until the next. */
+.menu.auto .on button { position: relative; }
+.menu.auto .on button::after { content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: rgb(255 255 255 / .75); transform-origin: left; animation: fill 4s linear; }
+@keyframes fill { from { transform: scaleX(0); } }
 .menu button:focus-visible { outline-offset: -3px; }
 .pane p { font-size: 1.08rem; max-width: 37rem; }
 .pane img { width: 100%; aspect-ratio: 3 / 2; background: #000; border: 1px solid #2b333d; }
+/* Themes: four screens in place of one, two by two in the same space. */
+.quad { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.quad img { display: block; height: auto; }
 .js .menu li:not(.on) .pane { display: none; }
 .keys { font: 400 1.1rem/1 var(--mono); color: #98a2ad; background: var(--bar); margin: 0 calc(50% - 50vw); padding: .85rem max(var(--gutter), calc(50vw - var(--wide) / 2)); }
 .keys b { color: #79a3e6; }
@@ -336,7 +349,7 @@ code { font: 700 .97em var(--mono); color: var(--link); overflow-wrap: anywhere;
 }
 @media (max-width: 40rem) {
   .logo img { width: 9.74rem; }
-  .top nav { gap: 1.3rem; font-size: 1rem; order: 3; width: 100%; margin: 0; }
+  .top nav { gap: .4rem .5rem; flex-wrap: wrap; justify-content: space-between; font-size: 1rem; order: 3; width: 100%; margin: 0; }
   .steps li { grid-template-columns: 3rem minmax(0, 1fr); }
   .steps li::before { font-size: 2.3rem; }
   .two { grid-column: 1 / -1; width: auto; }

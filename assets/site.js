@@ -40,12 +40,35 @@ if (menu) {
     o.parentElement.classList.toggle('on', o === b);
     o.setAttribute('aria-expanded', o === b);
   });
+  // In the two-column layout the features step on by themselves every 4 s while the list is in view, as a demo.
+  // The pointer over the list pauses it; a click or Up/Down stops it for good. Not with reduced motion.
+  const wide = matchMedia('(min-width: 60rem)');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let timer = 0, seen = false, over = false, stopped = false;
+  const auto = () => {
+    clearInterval(timer);
+    menu.classList.remove('auto');
+    if (stopped || !seen || over || !wide.matches || calm.matches) return;
+    void menu.offsetWidth; // restarts the progress line
+    menu.classList.add('auto');
+    timer = setInterval(() => {
+      const i = buttons.findIndex((o) => o.getAttribute('aria-expanded') === 'true');
+      open(buttons[(i + 1) % buttons.length]);
+    }, 4000);
+  };
+  const stop = () => { stopped = true; auto(); };
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; auto(); }, { threshold: 0.4 }).observe(menu);
+  menu.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { over = true; auto(); } });
+  menu.addEventListener('pointerleave', () => { over = false; auto(); });
+  wide.addEventListener('change', auto);
+  calm.addEventListener('change', auto);
   buttons.forEach((b, i) => {
-    b.addEventListener('click', () => open(b));
+    b.addEventListener('click', () => { stop(); open(b); });
     b.addEventListener('keydown', (e) => {
       const step = { ArrowDown: 1, ArrowUp: -1 }[e.key];
       if (!step) return;
       e.preventDefault();
+      stop();
       const next = buttons[(i + step + buttons.length) % buttons.length];
       next.focus({ preventScroll: innerWidth >= 960 });
       open(next);

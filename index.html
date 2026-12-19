@@ -27,6 +27,7 @@
     <a href="download.html">Download</a>
     <a href="docs/">Docs</a>
     <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+    <a href="https://discord.gg/HRFgGp22f">Discord</a>
   </nav>
   <button class="theme" type="button" aria-label="Switch to light mode">
     <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
@@ -99,7 +100,8 @@
 <section class="themes" aria-labelledby="themes">
   <header>
     <h2 id="themes">Themes</h2>
-    <p>The theme sets the look of the main screen. Change it in Settings&nbsp;&gt; Appearance&nbsp;&gt; Theme. See <a href="docs/menu-and-themes.html#themes">Menu and themes</a>.</p>
+    <p class="lead">Make your handheld your own.<br>Change it in Settings&nbsp;&gt; Appearance&nbsp;&gt; Theme. See <a href="docs/menu-and-themes.html#themes">Menu and themes</a>.</p>
+    <p class="soon"><a class="make" aria-disabled="true">Create your own theme <span>Coming soon</span></a></p>
   </header>
   <div class="strip">
     <div class="reel">
@@ -154,8 +156,20 @@
     <li>
       <button type="button" aria-expanded="false" aria-controls="f-theme">Themes</button>
       <div class="pane" id="f-theme">
-        <img src="assets/screens/theme.webp" alt="The Art Book Next theme showing Game Boy Advance" width="1440" height="960" loading="lazy">
-        <p>Art Book Next uses full-screen artwork, and Hangar shows a simple grid or list. Choose a theme at first start and change it later in Settings.</p>
+        <div class="quad">
+          <img src="assets/screens/theme.webp" alt="The Art Book Next theme showing Game Boy Advance" width="1440" height="960" loading="lazy">
+          <img src="assets/screens/strip-cart-home.webp" alt="Game Boy Color in the Cart theme, with a cartridge for each system" width="720" height="480" loading="lazy">
+          <img src="assets/screens/strip-pixel-home.webp" alt="Game Boy Color in the Pixel theme, with pixel-art cats above the system name" width="720" height="480" loading="lazy">
+          <img src="assets/screens/strip-hangar-grid-home.webp" alt="The systems as a grid of icons in the Hangar - Grid theme" width="720" height="480" loading="lazy">
+        </div>
+        <p>Hangar shows the systems as a grid or a list, Art Book Next uses full-screen artwork, Cart shows a cartridge for each system, and Pixel uses pixel art. Choose a theme at first start and change it later in Settings.</p>
+      </div>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-controls="f-focus">Focus mode</button>
+      <div class="pane" id="f-focus">
+        <img src="assets/screens/focus-mode.webp" alt="NES games as a row of cartridges in the Cart theme" width="1440" height="960" loading="lazy">
+        <p>The menu opens straight on one system’s game list, with no home screen. Choose the system at first start or in Settings&nbsp;&gt; General&nbsp;&gt; Focus mode, and set it to Off to show all systems again.</p>
       </div>
     </li>
     <li>
