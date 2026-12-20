@@ -23,7 +23,7 @@
       "download": { "url": null, "size": null, "sha256": null } },
     { "id": "rg40xxv", "name": "Anbernic RG40XX V", "status": "testing", "chip": "Allwinner H700", "screen": "4.0″, 640 × 480", "width_mm": 92, "height_mm": 139,
       "download": { "url": null, "size": null, "sha256": null } },
-    { "id": "rg28xx", "name": "Anbernic RG28XX", "status": "testing", "chip": "Allwinner H700", "screen": "2.83″, 640 × 480", "width_mm": 125, "height_mm": 57.4,
+    { "id": "rg28xx", "name": "Anbernic RG28XX", "status": "supported", "chip": "Allwinner H700", "screen": "2.83″, 640 × 480", "width_mm": 125, "height_mm": 57.4,
       "download": { "url": null, "size": null, "sha256": null } },
     { "id": "rgcubexx", "name": "Anbernic RG CubeXX", "status": "testing", "chip": "Allwinner H700", "screen": "3.95″, 720 × 720", "width_mm": 157.2, "height_mm": 92.6,
       "download": { "url": null, "size": null, "sha256": null } },
