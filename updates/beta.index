@@ -1,0 +1,24 @@
+PPINDEX 2
+format=2
+version=0.1.0
+sequence=1000
+layout=1
+loader=ppslot
+base=https://github.com/PaperPlaneOS/paperplane/releases/download/v0.1.0
+file=a10mini-v4 paperplane-a10mini-v4-0.1.0.update 152888764 41805f657c276f6d686a34c6d16a05f75c282bfc5e308c5bbdf2510a7db96047
+file=r36h-promax paperplane-r36h-promax-0.1.0.update 152899403 4275b3c38dfe9fb5087ddbc7df42697836e8217101db3625285a471588cc476a
+file=r36s paperplane-r36s-0.1.0.update 152877398 01301cb6b096d65369f0cc310c477756414134a5cc8a955c70d9f3d43ed8358d
+file=r36s-universal paperplane-r36s-universal-0.1.0.update 152877266 e4d77201882ea22f05e49840b7d9a81426fd5e9aabe6c44dbf14a2580997fd49
+file=rg-sp paperplane-rg-sp-0.1.0.update 163506593 c1b0534b9ebc6591c2ffd4bb7d988b417b53167f184b20ade198ccb88149be29
+file=rg28xx paperplane-rg28xx-0.1.0.update 120900802 9df38c28bbefbf057f71d7f6377c5f961c118a4e36b3a59e76ea0bc7eec1b898
+file=rg34xx paperplane-rg34xx-0.1.0.update 163531794 794bdc406537f434294b219c3e4e4bb4301a09942b46e57b575697d87b3ad532
+file=rg34xx-sp paperplane-rg34xx-sp-0.1.0.update 163531944 1441343b419683ec9ebf1b5e140e2dbf539da73d5664609a7db790584b62c459
+file=rg35xx-h paperplane-rg35xx-h-0.1.0.update 163524255 6f02ca8ad14e627af6a233ae43d1851e29bd7c363f86fe1766c44a6a682c4beb
+file=rg35xx-plus paperplane-rg35xx-plus-0.1.0.update 163524302 69a28307d778edc1b3b3973c948f15741acd5cb308b7ae8bae963d0d0820b628
+file=rg35xx-pro paperplane-rg35xx-pro-0.1.0.update 163524178 3337dc44dfb4c37462114635164250607cab7554a2d3950602f35bc3226fa0e8
+file=rg35xx-sp paperplane-rg35xx-sp-0.1.0.update 163524297 eac680e7918f755c2139f4c9a93eb4f4cb9f1e8d13a7cd1063bd77a1958c105a
+file=rg40xxh paperplane-rg40xxh-0.1.0.update 163524141 b1137c84904eb2e7da9a83d63ae4dbe6cd66fd94c81de4cb6c085000c152e671
+file=rg40xxv paperplane-rg40xxv-0.1.0.update 163524269 8144510175aba8d919441b187eb55acbfb0f01d21db08a1bda4b7eb6f7804441
+file=rgcubexx paperplane-rgcubexx-0.1.0.update 163540764 7d09b0cdd8123aee445b25934e38c0f42ffec961b0d73cff7f87b5152bf130a2
+sig=41e60850238c84d39066763b2c7b074ab8926bf44de20e8fdfb1d90b6ba8fea7 b1757d1becf330cabcfce939d534b6907d507fd0d62e23127f559ca83129757a84a992ac0231175c122f272b874d621bb6ee6321f5f5ba601289a20a03cfcf03
+
