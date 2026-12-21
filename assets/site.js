@@ -182,11 +182,17 @@ if (lists.length) {
   const card = (d) => {
     const name = el('h3', {}, d.name);
     if (d.note) name.append(' ', el('small', {}, d.note));
+    if (d.warning) {
+      // Shown on hover or focus; a tap focuses the button on a phone.
+      const tip = el('span', { className: 'tip', id: `${d.id}-tip`, role: 'tooltip' }, d.warning);
+      const info = el('button', { className: 'info', type: 'button', ariaLabel: `About the ${d.name} image` }, 'i');
+      info.setAttribute('aria-describedby', tip.id);
+      name.append(' ', el('span', { className: 'infobox' }, info, tip));
+    }
     const get = el('div', { className: 'get' });
-    const { url, size, sha256 } = d.download;
+    const { url, sha256 } = d.download;
     if (url) {
       get.append(el('a', { className: 'btn', href: url, ariaLabel: `Download for ${d.name}` }, 'Download'));
-      if (size) get.append(size);
       if (sha256) get.append(el('a', { href: sha256, ariaLabel: `Checksum for ${d.name}` }, 'Checksum'));
     } else if (d.status === 'supported') {
       get.append(el('span', { className: 'wait' }, 'Coming soon'));

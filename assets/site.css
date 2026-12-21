@@ -221,7 +221,17 @@ code { font: 700 .97em var(--mono); color: var(--link); overflow-wrap: anywhere;
 .dev figure { margin: 0 0 1.1rem; background: var(--well); height: 14.5rem; display: flex; align-items: center; }
 .dev h3 small { font: inherit; font-weight: 400; color: var(--soft); }
 .dev p { color: var(--soft); font-size: .98rem; line-height: 1.5; margin: .35rem 0 1rem; }
-.dev .get { margin: auto 0 0; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; }
+.dev .get { margin: auto 0 0; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; }
+.dev .get .btn { padding-left: 1.05em; padding-right: 1.05em; }
+.dev .infobox { position: relative; display: inline-block; vertical-align: .15em; }
+.dev .info { width: 1.15rem; height: 1.15rem; padding: 0; border: 1.5px solid var(--soft); border-radius: 50%; background: none;
+  color: var(--soft); font: 800 .72rem/1 Mulish, sans-serif; cursor: help; }
+.dev .info:hover, .dev .info:focus-visible { color: var(--ink); border-color: var(--ink); }
+.dev .tip { display: none; position: absolute; z-index: 5; left: -.5rem; bottom: calc(100% + .45rem); width: 17rem;
+  max-width: calc(100vw - 2rem); padding: .6rem .75rem; background: var(--page); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 4px; font: 400 .85rem/1.45 Mulish, sans-serif;
+  box-shadow: 0 6px 18px rgb(0 0 0 / .35); }
+.dev .infobox:hover .tip, .dev .infobox:focus-within .tip { display: block; }
 .dev .wait { font-weight: 700; color: var(--soft); border: 1px solid var(--line); border-radius: 4px; padding: .6em 1.1em; }
 
 /* ---- install ---- */
