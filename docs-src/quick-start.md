@@ -44,6 +44,7 @@ system to start directly in its game list. All three can be changed later in Set
 The menu shows every system that has games. Press A to open a system, then A again to start a game. With Focus mode,
 the menu opens directly in the chosen system’s game list.
 
-Box art and video previews are optional. Place them in the `boxart` and `video` folders inside the system’s folder, with
-the same file name as the game. For `Roms/GBA/Skyland.gba`, use `Roms/GBA/boxart/Skyland.png` and
-`Roms/GBA/video/Skyland.mp4`. For folders, file types and BIOS files, see [Add games](add-games.md).
+Box art, labels and video previews are optional. Place them in the `boxart`, `labels` and `video` folders inside the
+system’s folder, with the same file name as the game. For `Roms/GBA/Skyland.gba`, use `Roms/GBA/boxart/Skyland.png`,
+`Roms/GBA/labels/Skyland.png` and `Roms/GBA/video/Skyland.mp4`. For folders, file types and BIOS files, see
+[Add games](add-games.md).
