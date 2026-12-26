@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetroAchievements: PaperPlane Docs</title>
+<meta name="description" content="RetroAchievements adds achievements to games. Sign in with a RetroAchievements account to earn them on the device. It requires Wi-Fi.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="RetroAchievements: PaperPlane Docs">
+<meta property="og:description" content="RetroAchievements adds achievements to games. Sign in with a RetroAchievements account to earn them on the device. It requires Wi-Fi.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="629" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="629" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+    <a href="https://discord.gg/HRFgGp22f">Discord</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: RetroAchievements</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="scraper.html">Scraper</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html" aria-current="page">RetroAchievements</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>RetroAchievements</h1>
+<p class="lead">RetroAchievements adds achievements to games. Sign in with a RetroAchievements account to earn them on the device. It
+requires Wi-Fi.</p>
+<h2 id="sign-in">Sign in</h2>
+<ol>
+<li>Create an account at <a href="https://retroachievements.org/">RetroAchievements.org</a>.</li>
+<li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>.</li>
+<li>Open Settings &gt; Apps &gt; RetroAchievements.</li>
+<li>Select Username and press A, and enter the username with the on-screen keyboard. Do the same for Password. Press
+   Start after each.</li>
+<li>Select Sign in and press A.</li>
+</ol>
+<p>When the sign-in is complete, the screen shows “Signed in as” and the username. The password is not stored. To sign
+out, select Sign out and press A.</p>
+<p><img width="1440" height="960" loading="lazy" alt="The RetroAchievements screen, signed in" src="../assets/screens/cheevos.webp" /></p>
+<h2 id="settings">Settings</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Function</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RetroAchievements</td>
+<td>Achievements in all games</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Offline achievements</td>
+<td>Achievements can be earned without Wi-Fi</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Hardcore mode</td>
+<td>Achievements without save states, resume or cheats</td>
+<td>Off</td>
+</tr>
+</tbody>
+</table></div>
+<p>Left and Right change the selected setting. Offline achievements and Hardcore mode cannot be on at the same time.</p>
+<h2 id="offline-achievements">Offline achievements</h2>
+<p>Start each game once with Wi-Fi connected. After that, achievements earned without Wi-Fi are stored on the device and
+sent when Wi-Fi is connected: at start-up, after a game, and when Wi-Fi reconnects. Achievements not yet sent are kept
+after signing out, and sent at the next sign-in with the same account.</p>
+<p>When Offline achievements is switched on, the menu asks “Enable Offline achievements?” with “Turns off Hardcore mode.
+Start each game online once first.” Press A for Yes.</p>
+<h2 id="hardcore-mode">Hardcore mode</h2>
+<p>When Hardcore mode is switched on, the menu asks “Enable Hardcore mode?” with “Turns off Offline achievements, save
+states, resume and cheats.” Press A for Yes.</p>
+<p>In Hardcore mode, games always start from their beginning, and in-game saves are kept. See
+<a href="saves-and-resume.html">Saves and resume</a>.</p>
+<h2 id="systems">Systems</h2>
+<p>Achievements are available for every system except PICO-8 and Ports.</p>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wrong username or password</td>
+<td>Select Username and Password and sign in again.</td>
+</tr>
+<tr>
+<td>No connection</td>
+<td>RetroAchievements cannot be reached. Check the Wi-Fi connection.</td>
+</tr>
+<tr>
+<td>Clock not set</td>
+<td>Set Settings &gt; General &gt; Set time automatically to On.</td>
+</tr>
+<tr>
+<td>RetroAchievements is busy</td>
+<td>The site has too many requests. Try again later.</td>
+</tr>
+<tr>
+<td>RetroAchievements is down</td>
+<td>The site is not available. Try again later.</td>
+</tr>
+<tr>
+<td>Card not ready</td>
+<td>RetroAchievements could not use the card. Restart the device.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="saves-and-resume.html"><small>Previous</small>Saves and resume</a><a class="next" href="inputs-and-hotkeys.html"><small>Next</small>Inputs and hotkeys</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#sign-in">Sign in</a></li><li><a href="#settings">Settings</a></li><li><a href="#offline-achievements">Offline achievements</a></li><li><a href="#hardcore-mode">Hardcore mode</a></li><li><a href="#systems">Systems</a></li><li><a href="#messages">Messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

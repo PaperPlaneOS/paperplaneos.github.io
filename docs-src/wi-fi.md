@@ -62,11 +62,11 @@ it while it is in range and press Y.
 
 | Message | Meaning |
 | --- | --- |
-| Wrong password. | Select the network and enter the password again. |
-| Network not found. | The network is out of range or switched off. |
-| No address (DHCP). | The router did not assign an address. Restart the router or try again. |
+| Wrong password | Select the network and enter the password again. |
+| Network not found | The network is out of range or switched off. |
+| No address (DHCP) | The router did not assign an address. Restart the router or try again. |
 | The network refused the connection. | The router rejected the device. Check the router’s access settings. |
-| Could not connect: no answer in time. | The signal may be weak. Move closer to the router. |
-| No networks found. X looks again. | No networks are in range. Press X to scan again. |
+| Failed to connect: no answer in time | The signal may be weak. Move closer to the router. |
+| No networks found. X scans again. | No networks are in range. Press X to scan again. |
 | Not supported | The network uses a security type that PaperPlane does not support. |
 | Wi-Fi error. Restart to use Wi-Fi | Wi-Fi could not be switched off correctly. Restart the device. |

@@ -43,6 +43,7 @@
 <li><a href="./">Quick start</a></li>
 <li><a href="install.html">Install</a></li>
 <li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
 <li><a href="update.html">Update</a></li>
 <li><a href="supported-devices.html">Supported devices</a></li>
 </ul>
@@ -51,6 +52,7 @@
 <li><a href="menu-and-themes.html">Menu and themes</a></li>
 <li><a href="scraper.html">Scraper</a></li>
 <li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
@@ -77,7 +79,7 @@
 by default.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>The user name and password are the same on every PaperPlane device. Switch SSH on only in a network that you trust,
+<p>The username and password are the same on every PaperPlane device. Switch SSH on only in a network that you trust,
 and switch it off when it is not in use.</p>
 </div>
 <h2 id="connect">Connect</h2>
@@ -97,7 +99,7 @@ and switch it off when it is not in use.</p>
 </thead>
 <tbody>
 <tr>
-<td>User</td>
+<td>Username</td>
 <td><code>root</code></td>
 </tr>
 <tr>
@@ -112,7 +114,7 @@ and switch it off when it is not in use.</p>
 </table></div>
 <h2 id="copy-files">Copy files</h2>
 <p>The <code>GAMES</code> drive is at <code>/mnt/games</code>. Files can be copied with <code>scp</code> or any SFTP client:</p>
-<pre><code class="language-sh">scp Skyland.gba root@&lt;address&gt;:/mnt/games/Roms/GBA/
+<pre><code class="language-sh">scp Skyland.gba root@&lt;address&gt;:/mnt/games/Roms/gba/
 </code></pre>
 <p>PaperPlane’s system files are read-only.</p>
 <h2 id="use-an-ssh-key">Use an SSH key</h2>

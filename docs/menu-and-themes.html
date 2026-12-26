@@ -43,6 +43,7 @@
 <li><a href="./">Quick start</a></li>
 <li><a href="install.html">Install</a></li>
 <li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
 <li><a href="update.html">Update</a></li>
 <li><a href="supported-devices.html">Supported devices</a></li>
 </ul>
@@ -51,6 +52,7 @@
 <li><a href="menu-and-themes.html" aria-current="page">Menu and themes</a></li>
 <li><a href="scraper.html">Scraper</a></li>
 <li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
@@ -127,11 +129,12 @@ Appearance.</p>
 </tbody>
 </table></div>
 <p>The hotkey button is Menu on Anbernic models, and F on the A10 Mini V4 and the R36S.</p>
-<p>In the Art Book Next, Pixel and Cart themes, Left, Right, L1 and R1 move between systems. In the Pixel and Cart game
-lists, Left and Right move between games, and Up, Down, L1 and R1 move by a page.</p>
+<p>In the Art Book Next, Pixel and Cart themes, Left, Right, L1 and R1 move between systems. In other game lists, Left and
+Right open the previous or next system. In the Pixel and Cart game lists, Left and Right move between games, and Up,
+Down, L1 and R1 move by a page.</p>
 <h2 id="settings">Settings</h2>
-<p>Press Start to open Settings. L1 and R1 switch between the tabs. Left and Right change the selected setting. Settings
-shows only the options that the device supports.</p>
+<p>Press Start to open Settings. L1 and R1 switch between the tabs. Left and Right change the selected setting, and A opens
+a list of its options. On Theme, A opens the theme picker. Settings shows only the options that the device supports.</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -142,7 +145,7 @@ shows only the options that the device supports.</p>
 <tbody>
 <tr>
 <td>General</td>
-<td>Sound, brightness, screensaver, timers, power button, resume, Recent games, Focus mode, PSP emulator, clock, language, diagnostic logs, updates</td>
+<td>Sound, brightness, screensaver, timers, power button, resume, Recent games, One-console mode, PSP emulator, SD card 2, clock, language, diagnostic logs, updates</td>
 </tr>
 <tr>
 <td>Appearance</td>
@@ -158,7 +161,7 @@ shows only the options that the device supports.</p>
 </tr>
 <tr>
 <td>Apps</td>
-<td>Files, File transfer, Scraper, PortMaster, RetroArch, Input test</td>
+<td>Files, File transfer, Scraper, RetroAchievements, PortMaster, RetroArch, Input test</td>
 </tr>
 </tbody>
 </table></div>
@@ -259,12 +262,17 @@ to close the message. The <a href="scraper.html">Scraper</a> downloads labels an
 <td>Normal</td>
 </tr>
 <tr>
-<td>Show game video</td>
+<td>Show preview video</td>
 <td>On, Off</td>
 <td>On</td>
 </tr>
 <tr>
-<td>Game video audio</td>
+<td>Play preview audio</td>
+<td>On, Off</td>
+<td>On</td>
+</tr>
+<tr>
+<td>Show menu controls</td>
 <td>On, Off</td>
 <td>On</td>
 </tr>
@@ -274,12 +282,14 @@ to close the message. The <a href="scraper.html">Scraper</a> downloads labels an
 Green and Ubuntu. Another value applies to every screen, and the theme’s background pictures are then not shown. The
 Art Book Next carousel always keeps its own colours and fonts. Choosing a theme sets these three settings back to
 Theme.</p>
+<p>With Show menu controls set to Off, the button hints at the bottom of the screen are hidden, except in Recent games and
+Input test.</p>
 <p><img width="1440" height="960" loading="lazy" alt="The Appearance settings with the Sand background" src="../assets/screens/look-2.webp" /></p>
-<h2 id="focus-mode">Focus mode</h2>
-<p>Focus mode starts the menu in the game list of one system, without the main screen. Set Settings &gt; General &gt; Focus
-mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A change applies
-when Settings is closed.</p>
-<p>In Focus mode:</p>
+<h2 id="one-console-mode">One-console mode</h2>
+<p>One-console mode starts the menu in the game list of one system, without the main screen. Set Settings &gt; General &gt;
+One-console mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A
+change applies when Settings is closed.</p>
+<p>In One-console mode:</p>
 <ul>
 <li>B does not leave the system’s game list. Start opens Settings.</li>
 <li>The hotkey button opens Recent games with this system’s games only.</li>
@@ -317,7 +327,7 @@ Names of games, files and systems are not translated.</p>
 </article>
 <nav class="pager" aria-label="Previous and next page"><a class="previous" href="supported-devices.html"><small>Previous</small>Supported devices</a><a class="next" href="scraper.html"><small>Next</small>Scraper</a></nav>
 </main>
-<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#navigate-the-menu">Navigate the menu</a></li><li><a href="#settings">Settings</a></li><li><a href="#themes">Themes</a></li><li><a href="#appearance-settings">Appearance settings</a></li><li><a href="#focus-mode">Focus mode</a></li><li><a href="#language">Language</a></li><li><a href="#clock">Clock</a></li><li><a href="#button-sounds">Button sounds</a></li></ul></nav>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#navigate-the-menu">Navigate the menu</a></li><li><a href="#settings">Settings</a></li><li><a href="#themes">Themes</a></li><li><a href="#appearance-settings">Appearance settings</a></li><li><a href="#one-console-mode">One-console mode</a></li><li><a href="#language">Language</a></li><li><a href="#clock">Clock</a></li><li><a href="#button-sounds">Button sounds</a></li></ul></nav>
 </div>
 <footer class="foot">
   <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>

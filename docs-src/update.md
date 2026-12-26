@@ -44,6 +44,11 @@ version. The update file is removed from the card.
 PaperPlane keeps the previous version on the card. If the new version does not start, the device returns to the previous
 version and the menu shows “Update not installed”.
 
+### Folders from version 0.1.0
+
+After an update from version 0.1.0, the earlier folders, for example `Roms/GBA`, are renamed once. With Syncthing,
+switch it off on every device, restart each device, then switch Syncthing on again.
+
 ## Messages
 
 | Message | Meaning |

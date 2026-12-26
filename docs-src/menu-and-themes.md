@@ -20,21 +20,22 @@ Appearance.
 
 The hotkey button is Menu on Anbernic models, and F on the A10 Mini V4 and the R36S.
 
-In the Art Book Next, Pixel and Cart themes, Left, Right, L1 and R1 move between systems. In the Pixel and Cart game
-lists, Left and Right move between games, and Up, Down, L1 and R1 move by a page.
+In the Art Book Next, Pixel and Cart themes, Left, Right, L1 and R1 move between systems. In other game lists, Left and
+Right open the previous or next system. In the Pixel and Cart game lists, Left and Right move between games, and Up,
+Down, L1 and R1 move by a page.
 
 ## Settings
 
-Press Start to open Settings. L1 and R1 switch between the tabs. Left and Right change the selected setting. Settings
-shows only the options that the device supports.
+Press Start to open Settings. L1 and R1 switch between the tabs. Left and Right change the selected setting, and A opens
+a list of its options. On Theme, A opens the theme picker. Settings shows only the options that the device supports.
 
 | Tab | Contents |
 | --- | --- |
-| General | Sound, brightness, screensaver, timers, power button, resume, Recent games, Focus mode, PSP emulator, clock, language, diagnostic logs, updates |
+| General | Sound, brightness, screensaver, timers, power button, resume, Recent games, One-console mode, PSP emulator, SD card 2, clock, language, diagnostic logs, updates |
 | Appearance | Theme, game list, colours, font, text size, video previews |
 | Network | Wi-Fi, Bluetooth, SSH, Tailscale, Syncthing |
 | Hotkeys | Button combinations used in games |
-| Apps | Files, File transfer, Scraper, PortMaster, RetroArch, Input test |
+| Apps | Files, File transfer, Scraper, RetroAchievements, PortMaster, RetroArch, Input test |
 
 ## Themes
 
@@ -85,23 +86,27 @@ to close the message. The [Scraper](scraper.md) downloads labels and box art.
 | Accent colour | Theme, Blue, Teal, Green, Amber, Rose, Violet | Theme |
 | Font | Theme, Classic, Rounded, Recursive, Ubuntu, Departure | Theme |
 | Text size | Normal, Large | Normal |
-| Show game video | On, Off | On |
-| Game video audio | On, Off | On |
+| Show preview video | On, Off | On |
+| Play preview audio | On, Off | On |
+| Show menu controls | On, Off | On |
 
 With Theme, Background, Accent colour and Font use the theme’s own colours and font. For Hangar, these are Charcoal,
 Green and Ubuntu. Another value applies to every screen, and the theme’s background pictures are then not shown. The
 Art Book Next carousel always keeps its own colours and fonts. Choosing a theme sets these three settings back to
 Theme.
 
+With Show menu controls set to Off, the button hints at the bottom of the screen are hidden, except in Recent games and
+Input test.
+
 ![The Appearance settings with the Sand background](../assets/screens/look-2.webp)
 
-## Focus mode
+## One-console mode
 
-Focus mode starts the menu in the game list of one system, without the main screen. Set Settings > General > Focus
-mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A change applies
-when Settings is closed.
+One-console mode starts the menu in the game list of one system, without the main screen. Set Settings > General >
+One-console mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A
+change applies when Settings is closed.
 
-In Focus mode:
+In One-console mode:
 
 - B does not leave the system’s game list. Start opens Settings.
 - The hotkey button opens Recent games with this system’s games only.

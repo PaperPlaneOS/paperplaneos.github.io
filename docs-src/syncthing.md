@@ -58,7 +58,7 @@ Syncthing’s web page provides all settings, such as adding other folders.
 1. On the handheld, open Web page to show the address and a QR code.
 2. Open the address in a browser on the same network. The browser shows a warning, because the device uses its own
    certificate. Continue to the page.
-3. Sign in with the user `paperplane` and the password `paperplane`.
+3. Sign in with the username `paperplane` and the password `paperplane`.
 
 !!! warning
     Change the password after the first sign-in. On the web page, choose Actions > Settings > GUI.

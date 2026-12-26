@@ -38,13 +38,13 @@ Ports differ from other games:
 
 1. Download `PortMaster.zip` from
    [PortMaster’s releases](https://github.com/PortsMaster/PortMaster-GUI/releases/latest) and unpack it.
-2. Copy the `PortMaster` folder to `Roms/PORTS` on the `GAMES` drive.
-3. Copy `PortMaster.sh` from inside that folder to `Roms/PORTS`.
+2. Copy the `PortMaster` folder to `Roms/ports` on the `GAMES` drive.
+3. Copy `PortMaster.sh` from inside that folder to `Roms/ports`.
 
 ## Files
 
-- **Ports:** `Roms/PORTS`
-- **Settings and saves:** `Saves/PORTS`, or the port’s own folder in `Roms/PORTS`
+- **Ports:** `Roms/ports`
+- **Settings and saves:** `Saves/ports`, or the port’s own folder in `Roms/ports`
 - **Logs:** `PaperPlane/logs/ports`, one file for each port
 
 ## Messages

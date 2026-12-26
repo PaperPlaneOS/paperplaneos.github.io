@@ -43,6 +43,7 @@
 <li><a href="./">Quick start</a></li>
 <li><a href="install.html">Install</a></li>
 <li><a href="add-games.html" aria-current="page">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
 <li><a href="update.html">Update</a></li>
 <li><a href="supported-devices.html">Supported devices</a></li>
 </ul>
@@ -51,6 +52,7 @@
 <li><a href="menu-and-themes.html">Menu and themes</a></li>
 <li><a href="scraper.html">Scraper</a></li>
 <li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
@@ -84,6 +86,7 @@ games or BIOS files.</p>
 </ol>
 <p>Games can also be copied over Wi-Fi. See <a href="file-transfer.html">File transfer</a>.</p>
 <p>A system appears in the menu when its folder contains a game. Games can be organised in subfolders.</p>
+<p>Folders with the names that ES-DE, knulli, muOS, NextUI and MinUI use are also read.</p>
 <h2 id="game-folders">Game folders</h2>
 <div class="scroll"><table>
 <thead>
@@ -96,131 +99,152 @@ games or BIOS files.</p>
 <tbody>
 <tr>
 <td>Game Boy</td>
-<td><code>Roms/GB</code></td>
+<td><code>Roms/gb</code></td>
 <td>.gb .gbc .dmg .zip</td>
 </tr>
 <tr>
 <td>Game Boy Color</td>
-<td><code>Roms/GBC</code></td>
+<td><code>Roms/gbc</code></td>
 <td>.gbc .gb .dmg .zip</td>
 </tr>
 <tr>
 <td>Game Boy Advance</td>
-<td><code>Roms/GBA</code></td>
+<td><code>Roms/gba</code></td>
 <td>.gba .bin .agb .zip</td>
 </tr>
 <tr>
 <td>Super Game Boy</td>
-<td><code>Roms/SGB</code></td>
+<td><code>Roms/sgb</code></td>
 <td>.gb .gbc .sgb .zip</td>
 </tr>
 <tr>
 <td>NES</td>
-<td><code>Roms/NES</code></td>
+<td><code>Roms/nes</code></td>
 <td>.nes .fds .unf .unif .zip</td>
 </tr>
 <tr>
 <td>Super Nintendo</td>
-<td><code>Roms/SNES</code></td>
+<td><code>Roms/snes</code></td>
 <td>.sfc .smc .swc .fig .bs .st .zip</td>
 </tr>
 <tr>
 <td>Nintendo 64</td>
-<td><code>Roms/N64</code></td>
+<td><code>Roms/n64</code></td>
 <td>.z64 .n64 .v64 .zip</td>
 </tr>
 <tr>
 <td>Pokémon Mini</td>
-<td><code>Roms/PKM</code></td>
+<td><code>Roms/pokemini</code></td>
 <td>.min .zip</td>
 </tr>
 <tr>
 <td>Master System</td>
-<td><code>Roms/SMS</code></td>
+<td><code>Roms/mastersystem</code></td>
 <td>.sms .zip</td>
 </tr>
 <tr>
 <td>Game Gear</td>
-<td><code>Roms/GG</code></td>
+<td><code>Roms/gamegear</code></td>
 <td>.gg .zip</td>
 </tr>
 <tr>
 <td>SG-1000</td>
-<td><code>Roms/SG1000</code></td>
+<td><code>Roms/sg-1000</code></td>
 <td>.sg .sc .zip</td>
 </tr>
 <tr>
 <td>Mega Drive / Genesis</td>
-<td><code>Roms/MD</code></td>
+<td><code>Roms/megadrive</code></td>
 <td>.md .gen .smd .bin .68k .sgd .zip</td>
 </tr>
 <tr>
 <td>Mega-CD / Sega CD</td>
-<td><code>Roms/SEGACD</code></td>
+<td><code>Roms/segacd</code></td>
 <td>.cue .chd .iso .m3u</td>
 </tr>
 <tr>
 <td>32X</td>
-<td><code>Roms/32X</code></td>
+<td><code>Roms/sega32x</code></td>
 <td>.32x .zip</td>
 </tr>
 <tr>
 <td>Dreamcast</td>
-<td><code>Roms/DC</code></td>
+<td><code>Roms/dreamcast</code></td>
 <td>.chd .cdi .gdi .cue .m3u</td>
 </tr>
 <tr>
 <td>PlayStation</td>
-<td><code>Roms/PS</code></td>
+<td><code>Roms/psx</code></td>
 <td>.cue .chd .pbp .m3u .img .mdf .toc .cbn .iso .exe</td>
 </tr>
 <tr>
 <td>PSP</td>
-<td><code>Roms/PSP</code></td>
+<td><code>Roms/psp</code></td>
 <td>.iso .cso .chd .pbp</td>
 </tr>
 <tr>
 <td>PC Engine</td>
-<td><code>Roms/PCE</code></td>
+<td><code>Roms/pcengine</code></td>
 <td>.pce .cue .ccd .chd .toc .m3u .zip</td>
 </tr>
 <tr>
+<td>Arcade</td>
+<td><code>Roms/arcade</code></td>
+<td>.zip .7z</td>
+</tr>
+<tr>
+<td>Neo Geo</td>
+<td><code>Roms/neogeo</code></td>
+<td>.zip .7z</td>
+</tr>
+<tr>
 <td>Neo Geo Pocket</td>
-<td><code>Roms/NGP</code></td>
+<td><code>Roms/ngp</code></td>
 <td>.ngp .zip</td>
 </tr>
 <tr>
 <td>Neo Geo Pocket Color</td>
-<td><code>Roms/NGPC</code></td>
+<td><code>Roms/ngpc</code></td>
 <td>.ngc .ngpc .npc .ngp .zip</td>
 </tr>
 <tr>
 <td>WonderSwan and WonderSwan Color</td>
-<td><code>Roms/WSC</code></td>
+<td><code>Roms/wonderswancolor</code></td>
 <td>.wsc .ws .pc2 .zip</td>
 </tr>
 <tr>
 <td>WonderSwan</td>
-<td><code>Roms/WS</code></td>
+<td><code>Roms/wonderswan</code></td>
 <td>.ws .zip</td>
 </tr>
 <tr>
 <td>Watara Supervision</td>
-<td><code>Roms/SUPA</code></td>
+<td><code>Roms/supervision</code></td>
 <td>.sv .bin .zip</td>
 </tr>
 <tr>
+<td>Atari 2600</td>
+<td><code>Roms/atari2600</code></td>
+<td>.a26 .bin .zip</td>
+</tr>
+<tr>
+<td>Atari Lynx</td>
+<td><code>Roms/atarilynx</code></td>
+<td>.lnx .zip</td>
+</tr>
+<tr>
 <td>PICO-8</td>
-<td><code>Roms/PICO8</code></td>
+<td><code>Roms/pico8</code></td>
 <td>.p8 .png</td>
 </tr>
 <tr>
 <td>Ports</td>
-<td><code>Roms/PORTS</code></td>
+<td><code>Roms/ports</code></td>
 <td>.sh</td>
 </tr>
 </tbody>
 </table></div>
+<p>After an update from version 0.1.0, the earlier folders are renamed once. See <a href="update.html#folders-from-version-010">Update</a>.</p>
 <p>Zipped games are supported but take slightly longer to open.</p>
 <h2 id="disc-games">Disc games</h2>
 <ul>
@@ -229,9 +253,12 @@ games or BIOS files.</p>
 <li>For a game with several discs, an <code>.m3u</code> file can list the discs. It is a text file with one disc file name on each
   line.</li>
 </ul>
+<h2 id="arcade-and-neo-geo-games">Arcade and Neo Geo games</h2>
+<p>Arcade and Neo Geo games must be FinalBurn Neo 1.0.0.03 ROM sets. Keep each game zipped and do not rename it. The
+menu shows each game by its full name and leaves out files that FinalBurn Neo does not recognise. Neo Geo games also
+require the BIOS file <code>neogeo.zip</code>.</p>
 <h2 id="bios-files">BIOS files</h2>
-<p>Place BIOS files in the <code>Bios</code> folder. A folder named after the system, for example <code>Bios/PS</code>, is used instead when it
-exists.</p>
+<p>Place BIOS files directly in the <code>Bios</code> folder.</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -247,6 +274,16 @@ exists.</p>
 <td>Yes</td>
 </tr>
 <tr>
+<td>Neo Geo</td>
+<td><code>neogeo.zip</code></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>NES</td>
+<td><code>disksys.rom</code></td>
+<td>For Famicom Disk System games (<code>.fds</code>) only</td>
+</tr>
+<tr>
 <td>PC Engine</td>
 <td><code>syscard3.pce</code></td>
 <td>For CD games only</td>
@@ -258,7 +295,12 @@ exists.</p>
 </tr>
 <tr>
 <td>Dreamcast</td>
-<td><code>dc_boot.bin</code> and <code>dc_flash.bin</code>, in <code>Bios/DC/dc</code></td>
+<td><code>dc_boot.bin</code> and <code>dc_flash.bin</code>, in <code>Bios</code> or <code>Bios/dc</code></td>
+<td>No</td>
+</tr>
+<tr>
+<td>Atari Lynx</td>
+<td><code>lynxboot.img</code></td>
 <td>No</td>
 </tr>
 </tbody>
@@ -267,12 +309,12 @@ exists.</p>
 <h2 id="box-art-and-video-previews">Box art and video previews</h2>
 <p>Box art, labels and video previews are optional. Use the same file name as the game and place the files in the
 <code>boxart</code>, <code>labels</code> and <code>video</code> folders inside the game’s folder.</p>
-<p>For <code>Roms/GBA/Skyland.gba</code>:</p>
+<p>For <code>Roms/gba/Skyland.gba</code>:</p>
 <ul>
-<li><strong>Box art:</strong> <code>Roms/GBA/boxart/Skyland.png</code>. PNG or JPEG, up to about 1000 × 1000 pixels. It appears beside the game
+<li><strong>Box art:</strong> <code>Roms/gba/boxart/Skyland.png</code>. PNG or JPEG, up to about 1000 × 1000 pixels. It appears beside the game
   list, or as the game’s cover in the Pixel and Cart themes.</li>
-<li><strong>Label:</strong> <code>Roms/GBA/labels/Skyland.png</code>. PNG or JPEG. The Cart theme shows it on the game’s cartridge.</li>
-<li><strong>Video preview:</strong> <code>Roms/GBA/video/Skyland.mp4</code>. MP4 with H.264 video and AAC audio, up to 480 × 360 pixels and 30
+<li><strong>Label:</strong> <code>Roms/gba/labels/Skyland.png</code>. PNG or JPEG. The Cart theme shows it on the game’s cartridge.</li>
+<li><strong>Video preview:</strong> <code>Roms/gba/video/Skyland.mp4</code>. MP4 with H.264 video and AAC audio, up to 480 × 360 pixels and 30
   frames per second. It plays when a game stays selected.</li>
 </ul>
 <p>A video size of 320 × 240 pixels is recommended. The screensaver uses the same video previews.</p>
@@ -280,13 +322,16 @@ exists.</p>
 game.</p>
 <h2 id="ratings-and-descriptions">Ratings and descriptions</h2>
 <p>In the Hangar and Art Book Next themes, the game list shows the release year, a rating and a description below the box
-art. They are read from the file <code>gamelist.xml</code> in the system’s folder, for example <code>Roms/GBA/gamelist.xml</code>, in the
+art. They are read from the file <code>gamelist.xml</code> in the system’s folder, for example <code>Roms/gba/gamelist.xml</code>, in the
 format that the Scraper and other scraping tools write.</p>
+<p>The game lists, Recent games and the Resuming screen show a game by its name in <code>gamelist.xml</code>, and the lists are sorted
+by that name. Games without a name there keep their file names. Box art, labels, video previews, saves and states still
+use the file name.</p>
 <p>The <a href="scraper.html">Scraper</a> downloads box art, labels, video previews, ratings and descriptions over Wi-Fi.</p>
 </article>
-<nav class="pager" aria-label="Previous and next page"><a class="previous" href="install.html"><small>Previous</small>Install</a><a class="next" href="update.html"><small>Next</small>Update</a></nav>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="install.html"><small>Previous</small>Install</a><a class="next" href="sd-card-2.html"><small>Next</small>SD card 2</a></nav>
 </main>
-<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#copy-games-from-a-computer">Copy games from a computer</a></li><li><a href="#game-folders">Game folders</a></li><li><a href="#disc-games">Disc games</a></li><li><a href="#bios-files">BIOS files</a></li><li><a href="#box-art-and-video-previews">Box art and video previews</a></li><li><a href="#ratings-and-descriptions">Ratings and descriptions</a></li></ul></nav>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#copy-games-from-a-computer">Copy games from a computer</a></li><li><a href="#game-folders">Game folders</a></li><li><a href="#disc-games">Disc games</a></li><li><a href="#arcade-and-neo-geo-games">Arcade and Neo Geo games</a></li><li><a href="#bios-files">BIOS files</a></li><li><a href="#box-art-and-video-previews">Box art and video previews</a></li><li><a href="#ratings-and-descriptions">Ratings and descriptions</a></li></ul></nav>
 </div>
 <footer class="foot">
   <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>

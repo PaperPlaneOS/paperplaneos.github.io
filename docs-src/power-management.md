@@ -21,6 +21,11 @@ When a TV is connected, closing the lid has no effect.
 Set Settings > General > Power button (hold) to “Ask first” to show a confirmation in the menu. It also offers a
 restart. During a game, holding Power always powers off without asking.
 
+### Tap to power
+
+On Anbernic models, a short press of Power starts the device. To start it only after holding Power for one second,
+set Settings > General > Tap to power to Off.
+
 ## Timers
 
 The timers run in the menu when no button is pressed. They do not run during a game.

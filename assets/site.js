@@ -18,10 +18,10 @@ const pages = document.querySelector('.side button');
 if (pages) pages.addEventListener('click', () => pages.setAttribute('aria-expanded', pages.getAttribute('aria-expanded') !== 'true'));
 
 // The home page's demo, at real speed. Times are in ms from the press; the power LED lights at 250,
-// and the menu follows 1.28 s later, as filmed on an RG SP.
+// and the menu follows 0.9 s later, as on an RG SP.
 const demo = document.querySelector('.demo');
 if (demo) {
-  const states = [[0, 'off'], [250, 'start'], [1280, 'logo'], [1530, 'menu']];
+  const states = [[0, 'off'], [250, 'start'], [1150, 'menu']];
   let timers = [];
   const powerOn = () => {
     timers.forEach(clearTimeout);

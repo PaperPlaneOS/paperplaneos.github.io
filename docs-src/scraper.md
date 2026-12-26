@@ -8,9 +8,9 @@ from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.
 1. Create an account at [ScreenScraper.fr](https://www.screenscraper.fr/).
 2. Connect the device to [Wi-Fi](wi-fi.md).
 3. Open Settings > Apps > Scraper, select Account and press A.
-4. Enter the user name, then the password, with the on-screen keyboard. Press Start after each.
+4. Enter the username, then the password, with the on-screen keyboard. Press Start after each.
 
-When the sign-in is complete, Account shows the user name. With Account selected, the number of requests used today
+When the sign-in is complete, Account shows the username. With Account selected, the number of requests used today
 and the daily limit of the account are shown below the list. To sign out, select Account and press X.
 
 ![The Scraper screen with two systems selected](../assets/screens/scraper.webp)
@@ -50,23 +50,23 @@ Select Start and press A. The screen shows the progress and the number of games 
 ## Where files are saved
 
 Files are saved in the game’s folder on the `GAMES` drive, with the same name as the game. For
-`Roms/GBA/Skyland.gba`:
+`Roms/gba/Skyland.gba`:
 
-- **Box art:** `Roms/GBA/boxart/Skyland.png`
-- **Screenshot:** `Roms/GBA/screenshots/Skyland.png`
-- **Label:** `Roms/GBA/labels/Skyland.png`
-- **Video:** `Roms/GBA/video/Skyland.mp4`
-- **Ratings and descriptions:** `Roms/GBA/gamelist.xml`
+- **Box art:** `Roms/gba/boxart/Skyland.png`
+- **Screenshot:** `Roms/gba/screenshots/Skyland.png`
+- **Label:** `Roms/gba/labels/Skyland.png`
+- **Video:** `Roms/gba/video/Skyland.mp4`
+- **Ratings and descriptions:** `Roms/gba/gamelist.xml`
 
-Information that other tools have written to `gamelist.xml` is kept. See
-[Add games](add-games.md#box-art-and-video-previews).
+Information that other tools have written to `gamelist.xml` is kept. After scraping, the game lists show each game by
+its scraped name. The files keep their names. See [Add games](add-games.md#box-art-and-video-previews).
 
 ## Messages
 
 | Message | Meaning |
 | --- | --- |
 | Sign in first | Sign in to ScreenScraper before starting. |
-| Wrong user name or password | Select Account and sign in again. |
+| Wrong username or password | Select Account and sign in again. |
 | Waiting for Wi-Fi | Wi-Fi is not connected. Scraping continues when it is connected. |
 | No connection | ScreenScraper cannot be reached. The Scraper tries again later. |
 | Clock not set | Set Settings > General > Set time automatically to On. |
@@ -74,7 +74,7 @@ Information that other tools have written to `gamelist.xml` is kept. See
 | ScreenScraper is down | The site is not available. The Scraper tries again later. |
 | Daily limit reached | The account has used all its requests for today. Scraping continues shortly after midnight, Paris time. |
 | Paused (low battery) | Connect the charger. Scraping continues at 20 % or on the charger. |
-| Card full | Less than 256 MB is free on the `GAMES` drive. Free some space, then select Resume. |
+| Not enough space | Less than 256 MB is free on the card that holds the games. Free some space, then select Resume. |
 | Card not ready | The Scraper could not use the card. Restart the device. |
 | Update PaperPlane | ScreenScraper no longer accepts this version. [Update](update.md) PaperPlane. |
 | Scraper unavailable | ScreenScraper does not accept requests from this version of PaperPlane. |

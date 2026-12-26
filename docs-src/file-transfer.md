@@ -8,7 +8,7 @@ browser on a computer or phone.
 1. Connect the device to [Wi-Fi](wi-fi.md). The computer or phone must be on the same network.
 2. Open Settings > Apps > File transfer.
 3. Scan the QR code with a phone, or enter the address shown on the screen in a web browser.
-4. If asked, enter the user and password shown on the screen.
+4. If asked, enter the username and password shown on the screen.
 
 The QR code signs in without a password. A new password is created each time File transfer is opened.
 
@@ -19,7 +19,7 @@ this time, but pressing Power stops the transfer.
 
 ## Use the browser page
 
-The page shows the contents of the `GAMES` drive. Open the folder for a system, for example `Roms/GBA`, then add the
+The page shows the contents of the `GAMES` drive. Open the folder for a system, for example `Roms/gba`, then add the
 games.
 
 - **Upload:** select files, or drag files and folders onto the page.
@@ -32,8 +32,7 @@ incomplete file.
 
 ## Connect with WebDAV
 
-File transfer also supports WebDAV, which opens the `GAMES` drive in a file manager. Use the same address, user and
-password.
+File transfer also supports WebDAV, which opens the `GAMES` drive in a file manager. Use the same address, username and password.
 
 - **macOS:** in Finder, choose Go > Connect to Server and enter the address.
 - **Windows:** in File Explorer, choose Map network drive and enter the address.

@@ -14,35 +14,43 @@ Games can also be copied over Wi-Fi. See [File transfer](file-transfer.md).
 
 A system appears in the menu when its folder contains a game. Games can be organised in subfolders.
 
+Folders with the names that ES-DE, knulli, muOS, NextUI and MinUI use are also read.
+
 ## Game folders
 
 | System | Folder | Files |
 | --- | --- | --- |
-| Game Boy | `Roms/GB` | .gb .gbc .dmg .zip |
-| Game Boy Color | `Roms/GBC` | .gbc .gb .dmg .zip |
-| Game Boy Advance | `Roms/GBA` | .gba .bin .agb .zip |
-| Super Game Boy | `Roms/SGB` | .gb .gbc .sgb .zip |
-| NES | `Roms/NES` | .nes .fds .unf .unif .zip |
-| Super Nintendo | `Roms/SNES` | .sfc .smc .swc .fig .bs .st .zip |
-| Nintendo 64 | `Roms/N64` | .z64 .n64 .v64 .zip |
-| Pokémon Mini | `Roms/PKM` | .min .zip |
-| Master System | `Roms/SMS` | .sms .zip |
-| Game Gear | `Roms/GG` | .gg .zip |
-| SG-1000 | `Roms/SG1000` | .sg .sc .zip |
-| Mega Drive / Genesis | `Roms/MD` | .md .gen .smd .bin .68k .sgd .zip |
-| Mega-CD / Sega CD | `Roms/SEGACD` | .cue .chd .iso .m3u |
-| 32X | `Roms/32X` | .32x .zip |
-| Dreamcast | `Roms/DC` | .chd .cdi .gdi .cue .m3u |
-| PlayStation | `Roms/PS` | .cue .chd .pbp .m3u .img .mdf .toc .cbn .iso .exe |
-| PSP | `Roms/PSP` | .iso .cso .chd .pbp |
-| PC Engine | `Roms/PCE` | .pce .cue .ccd .chd .toc .m3u .zip |
-| Neo Geo Pocket | `Roms/NGP` | .ngp .zip |
-| Neo Geo Pocket Color | `Roms/NGPC` | .ngc .ngpc .npc .ngp .zip |
-| WonderSwan and WonderSwan Color | `Roms/WSC` | .wsc .ws .pc2 .zip |
-| WonderSwan | `Roms/WS` | .ws .zip |
-| Watara Supervision | `Roms/SUPA` | .sv .bin .zip |
-| PICO-8 | `Roms/PICO8` | .p8 .png |
-| Ports | `Roms/PORTS` | .sh |
+| Game Boy | `Roms/gb` | .gb .gbc .dmg .zip |
+| Game Boy Color | `Roms/gbc` | .gbc .gb .dmg .zip |
+| Game Boy Advance | `Roms/gba` | .gba .bin .agb .zip |
+| Super Game Boy | `Roms/sgb` | .gb .gbc .sgb .zip |
+| NES | `Roms/nes` | .nes .fds .unf .unif .zip |
+| Super Nintendo | `Roms/snes` | .sfc .smc .swc .fig .bs .st .zip |
+| Nintendo 64 | `Roms/n64` | .z64 .n64 .v64 .zip |
+| Pokémon Mini | `Roms/pokemini` | .min .zip |
+| Master System | `Roms/mastersystem` | .sms .zip |
+| Game Gear | `Roms/gamegear` | .gg .zip |
+| SG-1000 | `Roms/sg-1000` | .sg .sc .zip |
+| Mega Drive / Genesis | `Roms/megadrive` | .md .gen .smd .bin .68k .sgd .zip |
+| Mega-CD / Sega CD | `Roms/segacd` | .cue .chd .iso .m3u |
+| 32X | `Roms/sega32x` | .32x .zip |
+| Dreamcast | `Roms/dreamcast` | .chd .cdi .gdi .cue .m3u |
+| PlayStation | `Roms/psx` | .cue .chd .pbp .m3u .img .mdf .toc .cbn .iso .exe |
+| PSP | `Roms/psp` | .iso .cso .chd .pbp |
+| PC Engine | `Roms/pcengine` | .pce .cue .ccd .chd .toc .m3u .zip |
+| Arcade | `Roms/arcade` | .zip .7z |
+| Neo Geo | `Roms/neogeo` | .zip .7z |
+| Neo Geo Pocket | `Roms/ngp` | .ngp .zip |
+| Neo Geo Pocket Color | `Roms/ngpc` | .ngc .ngpc .npc .ngp .zip |
+| WonderSwan and WonderSwan Color | `Roms/wonderswancolor` | .wsc .ws .pc2 .zip |
+| WonderSwan | `Roms/wonderswan` | .ws .zip |
+| Watara Supervision | `Roms/supervision` | .sv .bin .zip |
+| Atari 2600 | `Roms/atari2600` | .a26 .bin .zip |
+| Atari Lynx | `Roms/atarilynx` | .lnx .zip |
+| PICO-8 | `Roms/pico8` | .p8 .png |
+| Ports | `Roms/ports` | .sh |
+
+After an update from version 0.1.0, the earlier folders are renamed once. See [Update](update.md#folders-from-version-010).
 
 Zipped games are supported but take slightly longer to open.
 
@@ -53,17 +61,25 @@ Zipped games are supported but take slightly longer to open.
 - For a game with several discs, an `.m3u` file can list the discs. It is a text file with one disc file name on each
   line.
 
+## Arcade and Neo Geo games
+
+Arcade and Neo Geo games must be FinalBurn Neo 1.0.0.03 ROM sets. Keep each game zipped and do not rename it. The
+menu shows each game by its full name and leaves out files that FinalBurn Neo does not recognise. Neo Geo games also
+require the BIOS file `neogeo.zip`.
+
 ## BIOS files
 
-Place BIOS files in the `Bios` folder. A folder named after the system, for example `Bios/PS`, is used instead when it
-exists.
+Place BIOS files directly in the `Bios` folder.
 
 | System | Files | Required |
 | --- | --- | --- |
 | Mega-CD / Sega CD | `bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` | Yes |
+| Neo Geo | `neogeo.zip` | Yes |
+| NES | `disksys.rom` | For Famicom Disk System games (`.fds`) only |
 | PC Engine | `syscard3.pce` | For CD games only |
 | PlayStation | `scph1001.bin`, `scph5501.bin`, `scph7001.bin` and others | No |
-| Dreamcast | `dc_boot.bin` and `dc_flash.bin`, in `Bios/DC/dc` | No |
+| Dreamcast | `dc_boot.bin` and `dc_flash.bin`, in `Bios` or `Bios/dc` | No |
+| Atari Lynx | `lynxboot.img` | No |
 
 Other systems do not require a BIOS file.
 
@@ -72,12 +88,12 @@ Other systems do not require a BIOS file.
 Box art, labels and video previews are optional. Use the same file name as the game and place the files in the
 `boxart`, `labels` and `video` folders inside the game’s folder.
 
-For `Roms/GBA/Skyland.gba`:
+For `Roms/gba/Skyland.gba`:
 
-- **Box art:** `Roms/GBA/boxart/Skyland.png`. PNG or JPEG, up to about 1000 × 1000 pixels. It appears beside the game
+- **Box art:** `Roms/gba/boxart/Skyland.png`. PNG or JPEG, up to about 1000 × 1000 pixels. It appears beside the game
   list, or as the game’s cover in the Pixel and Cart themes.
-- **Label:** `Roms/GBA/labels/Skyland.png`. PNG or JPEG. The Cart theme shows it on the game’s cartridge.
-- **Video preview:** `Roms/GBA/video/Skyland.mp4`. MP4 with H.264 video and AAC audio, up to 480 × 360 pixels and 30
+- **Label:** `Roms/gba/labels/Skyland.png`. PNG or JPEG. The Cart theme shows it on the game’s cartridge.
+- **Video preview:** `Roms/gba/video/Skyland.mp4`. MP4 with H.264 video and AAC audio, up to 480 × 360 pixels and 30
   frames per second. It plays when a game stays selected.
 
 A video size of 320 × 240 pixels is recommended. The screensaver uses the same video previews.
@@ -88,7 +104,11 @@ game.
 ## Ratings and descriptions
 
 In the Hangar and Art Book Next themes, the game list shows the release year, a rating and a description below the box
-art. They are read from the file `gamelist.xml` in the system’s folder, for example `Roms/GBA/gamelist.xml`, in the
+art. They are read from the file `gamelist.xml` in the system’s folder, for example `Roms/gba/gamelist.xml`, in the
 format that the Scraper and other scraping tools write.
+
+The game lists, Recent games and the Resuming screen show a game by its name in `gamelist.xml`, and the lists are sorted
+by that name. Games without a name there keep their file names. Box art, labels, video previews, saves and states still
+use the file name.
 
 The [Scraper](scraper.md) downloads box art, labels, video previews, ratings and descriptions over Wi-Fi.

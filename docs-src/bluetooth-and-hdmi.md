@@ -69,8 +69,8 @@ A port closes when the cable is connected or disconnected. Save in the port firs
 | Message | Meaning |
 | --- | --- |
 | Put the device in pairing mode. | No devices were found. |
-| Could not pair. | The device did not respond. Put it in pairing mode again. |
-| Could not connect. | The paired device is off or out of range. |
+| Failed to pair | The device did not respond. Put it in pairing mode again. |
+| Failed to connect | The paired device is off or out of range. |
 | Restart needed | Bluetooth could not be switched off completely. Restart the device. |
 | *Name* connected | A controller, headphones or a speaker has connected. Shown in the menu only. |
 | *Name* disconnected | The device has disconnected or is out of range. |

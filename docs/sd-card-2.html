@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SD card 2: PaperPlane Docs</title>
+<meta name="description" content="On a device with two card slots, games can be stored on a second microSD card. PaperPlane stays on the card in the first slot.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="SD card 2: PaperPlane Docs">
+<meta property="og:description" content="On a device with two card slots, games can be stored on a second microSD card. PaperPlane stays on the card in the first slot.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="629" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="629" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+    <a href="https://discord.gg/HRFgGp22f">Discord</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: SD card 2</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html" aria-current="page">SD card 2</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="scraper.html">Scraper</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>SD card 2</h1>
+<p class="lead">On a device with two card slots, games can be stored on a second microSD card. PaperPlane stays on the card in the
+first slot.</p>
+<h2 id="use-an-empty-card">Use an empty card</h2>
+<ol>
+<li>Insert an empty microSD card in the second slot. It must use the FAT32 or exFAT format.</li>
+<li>When the menu asks “Use SD card 2 for games?”, press A for Yes.</li>
+<li>Copy games to the folders in <code>Roms</code> on that card. The menu creates a folder for each system. See
+   <a href="add-games.html">Add games</a>.</li>
+</ol>
+<p>Press B to keep the games on the <code>GAMES</code> drive. The question is asked once for each card.</p>
+<h2 id="use-a-card-from-another-system">Use a card from another system</h2>
+<p>If you use muOS, knulli, BaseOS, NextUI, ArkOS, dArkOS, dArkOSRE or ArkOS4Clone with two cards, insert your games
+card in the second slot. PaperPlane uses it as it is: your games and in-game saves carry over. Saves of Arcade, Neo
+Geo, PICO-8, Dreamcast and PSP games are not copied, and save states are not carried over.</p>
+<h2 id="settings">Settings</h2>
+<p>Settings &gt; General &gt; SD card 2 for games is shown while a card is in the second slot.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>On</td>
+<td>Games, saves, save states and screenshots are on SD card 2.</td>
+</tr>
+<tr>
+<td>Off</td>
+<td>The <code>GAMES</code> drive is used. The card can be removed.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The setting is kept for each card. Settings, accounts and logs stay on the <code>GAMES</code> drive. BIOS files on SD card 2 are
+used when its <code>Bios</code> folder contains them; otherwise the <code>GAMES</code> drive’s are used.</p>
+<p>To remove the card while the device is on, set SD card 2 for games to Off first.</p>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SD card 2 removed</td>
+<td>The card was taken out. The games on the <code>GAMES</code> drive are shown.</td>
+</tr>
+<tr>
+<td>Failed to read SD card 2</td>
+<td>The card cannot be read. Check that it uses the FAT32 or exFAT format.</td>
+</tr>
+<tr>
+<td>SD card 2 is read-only</td>
+<td>The card cannot be written to. Check it on a computer.</td>
+</tr>
+<tr>
+<td>Restart to use SD card 2</td>
+<td>The card was inserted while the device was on. Restart the device to use it.</td>
+</tr>
+<tr>
+<td>Checking card…</td>
+<td>PaperPlane is repairing the card. Wait until this is complete.</td>
+</tr>
+<tr>
+<td>Failed to copy save</td>
+<td>The save from the other system could not be copied. With “(Not enough space)”, free some space on the card.</td>
+</tr>
+<tr>
+<td>Can't move between cards</td>
+<td>Files cannot move files from one card to the other.</td>
+</tr>
+</tbody>
+</table></div>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="add-games.html"><small>Previous</small>Add games</a><a class="next" href="update.html"><small>Next</small>Update</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#use-an-empty-card">Use an empty card</a></li><li><a href="#use-a-card-from-another-system">Use a card from another system</a></li><li><a href="#settings">Settings</a></li><li><a href="#messages">Messages</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

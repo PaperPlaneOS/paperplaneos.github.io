@@ -43,6 +43,7 @@
 <li><a href="./">Quick start</a></li>
 <li><a href="install.html">Install</a></li>
 <li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
 <li><a href="update.html">Update</a></li>
 <li><a href="supported-devices.html">Supported devices</a></li>
 </ul>
@@ -51,6 +52,7 @@
 <li><a href="menu-and-themes.html">Menu and themes</a></li>
 <li><a href="scraper.html">Scraper</a></li>
 <li><a href="saves-and-resume.html" aria-current="page">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
@@ -80,8 +82,8 @@
 <li>Press A to continue from that point. A game without a stored state starts normally.</li>
 <li>Press Y to start the game from its beginning. In-game saves are kept.</li>
 </ul>
-<p>Ports do not support this feature. They keep their own saves. It is also not available in RetroAchievements hardcore
-mode, which does not allow save states.</p>
+<p>Ports do not support this feature. They keep their own saves. It is also not available in
+<a href="retroachievements.html">RetroAchievements</a> Hardcore mode, which does not allow save states.</p>
 <h2 id="recent-games">Recent games</h2>
 <p>Recent games shows the last 20 games played, with a picture of where each one was left. Press the hotkey button (Menu,
 or F on the A10 Mini V4 and the R36S) on the main screen or in a game list.</p>
@@ -115,10 +117,23 @@ or F on the A10 Mini V4 and the R36S) on the main screen or in a game list.</p>
 </tr>
 </tbody>
 </table></div>
-<p>In Focus mode, Recent games shows only the games of the chosen system. See
-<a href="menu-and-themes.html#focus-mode">Menu and themes</a>.</p>
+<p>In One-console mode, Recent games shows only the games of the chosen system. See
+<a href="menu-and-themes.html#one-console-mode">Menu and themes</a>.</p>
 <p><img width="1440" height="960" loading="lazy" alt="Recent games with a picture of the selected game" src="../assets/screens/switcher.webp" /></p>
-<p>To disable the button, set Settings &gt; General &gt; Game switcher to Off. Games continue to be saved when they are closed.</p>
+<h3 id="during-a-game">During a game</h3>
+<p>Hold the hotkey button and press Select during a game to pause it and open Recent games over it, with the current
+game first.</p>
+<ul>
+<li>Press A or B to continue the game.</li>
+<li>Select another game and press A to save and quit the current game, then start the selected one. Press Y to start
+  it from its beginning.</li>
+</ul>
+<p>If the current game cannot be saved, for example in RetroAchievements Hardcore mode, the menu asks “Quit this game?”
+with “Unsaved progress will be lost.” Press A to quit the game, or B to stay in it.</p>
+<p>This is not available in Ports or in RetroArch’s menu. The buttons are set in Settings &gt; Hotkeys &gt; Switch game. See
+<a href="inputs-and-hotkeys.html">Inputs and hotkeys</a>.</p>
+<p>To disable Recent games, set Settings &gt; General &gt; Recent games to Off. Games continue to be saved when they are
+closed.</p>
 <h2 id="resume-after-power-off">Resume after power-off</h2>
 <p>Hold Power for one second during a game to save it and power off. At the next start, the device returns directly to the
 game. This also applies when the device powers off by itself while asleep.</p>
@@ -168,12 +183,12 @@ game. This also applies when the device powers off by itself while asleep.</p>
 <tr>
 <td>In-game saves</td>
 <td><code>Saves</code></td>
-<td><code>Saves/GBA</code></td>
+<td><code>Saves/gba</code></td>
 </tr>
 <tr>
 <td>Save states</td>
 <td><code>States</code></td>
-<td><code>States/GBA</code></td>
+<td><code>States/gba</code></td>
 </tr>
 <tr>
 <td>Screenshots</td>
@@ -182,12 +197,13 @@ game. This also applies when the device powers off by itself while asleep.</p>
 </tr>
 </tbody>
 </table></div>
-<p>Ports store their data in <code>Saves/PORTS</code> or in their own folder.</p>
+<p>Ports store their data in <code>Saves/ports</code> or in their own folder.</p>
+<p>When <a href="sd-card-2.html">SD card 2</a> is used for games, these folders are on that card.</p>
 <h2 id="back-up-saves">Back up saves</h2>
 <p>Copy the <code>Saves</code> and <code>States</code> folders to a computer. Always make a copy before writing a new image to the card, because
 this erases it.</p>
 </article>
-<nav class="pager" aria-label="Previous and next page"><a class="previous" href="scraper.html"><small>Previous</small>Scraper</a><a class="next" href="inputs-and-hotkeys.html"><small>Next</small>Inputs and hotkeys</a></nav>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="scraper.html"><small>Previous</small>Scraper</a><a class="next" href="retroachievements.html"><small>Next</small>RetroAchievements</a></nav>
 </main>
 <nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#continue-a-game">Continue a game</a></li><li><a href="#recent-games">Recent games</a></li><li><a href="#resume-after-power-off">Resume after power-off</a></li><li><a href="#save-states">Save states</a></li><li><a href="#where-saves-are-stored">Where saves are stored</a></li><li><a href="#back-up-saves">Back up saves</a></li></ul></nav>
 </div>

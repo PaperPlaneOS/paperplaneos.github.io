@@ -9,8 +9,8 @@ When a game is closed, PaperPlane stores its exact state. In the game list:
 - Press A to continue from that point. A game without a stored state starts normally.
 - Press Y to start the game from its beginning. In-game saves are kept.
 
-Ports do not support this feature. They keep their own saves. It is also not available in RetroAchievements hardcore
-mode, which does not allow save states.
+Ports do not support this feature. They keep their own saves. It is also not available in
+[RetroAchievements](retroachievements.md) Hardcore mode, which does not allow save states.
 
 ## Recent games
 
@@ -25,12 +25,28 @@ or F on the A10 Mini V4 and the R36S) on the main screen or in a game list.
 | X | Remove the game from the list. Its saves are kept. |
 | B | Go back |
 
-In Focus mode, Recent games shows only the games of the chosen system. See
-[Menu and themes](menu-and-themes.md#focus-mode).
+In One-console mode, Recent games shows only the games of the chosen system. See
+[Menu and themes](menu-and-themes.md#one-console-mode).
 
 ![Recent games with a picture of the selected game](../assets/screens/switcher.webp)
 
-To disable the button, set Settings > General > Game switcher to Off. Games continue to be saved when they are closed.
+### During a game
+
+Hold the hotkey button and press Select during a game to pause it and open Recent games over it, with the current
+game first.
+
+- Press A or B to continue the game.
+- Select another game and press A to save and quit the current game, then start the selected one. Press Y to start
+  it from its beginning.
+
+If the current game cannot be saved, for example in RetroAchievements Hardcore mode, the menu asks “Quit this game?”
+with “Unsaved progress will be lost.” Press A to quit the game, or B to stay in it.
+
+This is not available in Ports or in RetroArch’s menu. The buttons are set in Settings > Hotkeys > Switch game. See
+[Inputs and hotkeys](inputs-and-hotkeys.md).
+
+To disable Recent games, set Settings > General > Recent games to Off. Games continue to be saved when they are
+closed.
 
 ## Resume after power-off
 
@@ -64,11 +80,13 @@ All saves are on the `GAMES` drive, in one folder for each system.
 
 | Content | Folder | Example |
 | --- | --- | --- |
-| In-game saves | `Saves` | `Saves/GBA` |
-| Save states | `States` | `States/GBA` |
+| In-game saves | `Saves` | `Saves/gba` |
+| Save states | `States` | `States/gba` |
 | Screenshots | `Screenshots` | |
 
-Ports store their data in `Saves/PORTS` or in their own folder.
+Ports store their data in `Saves/ports` or in their own folder.
+
+When [SD card 2](sd-card-2.md) is used for games, these folders are on that card.
 
 ## Back up saves
 

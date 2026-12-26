@@ -43,6 +43,7 @@
 <li><a href="./">Quick start</a></li>
 <li><a href="install.html">Install</a></li>
 <li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
 <li><a href="update.html">Update</a></li>
 <li><a href="supported-devices.html">Supported devices</a></li>
 </ul>
@@ -51,6 +52,7 @@
 <li><a href="menu-and-themes.html">Menu and themes</a></li>
 <li><a href="scraper.html" aria-current="page">Scraper</a></li>
 <li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
@@ -80,9 +82,9 @@ from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.</p>
 <li>Create an account at <a href="https://www.screenscraper.fr/">ScreenScraper.fr</a>.</li>
 <li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>.</li>
 <li>Open Settings &gt; Apps &gt; Scraper, select Account and press A.</li>
-<li>Enter the user name, then the password, with the on-screen keyboard. Press Start after each.</li>
+<li>Enter the username, then the password, with the on-screen keyboard. Press Start after each.</li>
 </ol>
-<p>When the sign-in is complete, Account shows the user name. With Account selected, the number of requests used today
+<p>When the sign-in is complete, Account shows the username. With Account selected, the number of requests used today
 and the daily limit of the account are shown below the list. To sign out, select Account and press X.</p>
 <p><img width="1440" height="960" loading="lazy" alt="The Scraper screen with two systems selected" src="../assets/screens/scraper.webp" /></p>
 <h2 id="choose-what-to-download">Choose what to download</h2>
@@ -159,16 +161,16 @@ all of them.</p>
 </ul>
 <h2 id="where-files-are-saved">Where files are saved</h2>
 <p>Files are saved in the game’s folder on the <code>GAMES</code> drive, with the same name as the game. For
-<code>Roms/GBA/Skyland.gba</code>:</p>
+<code>Roms/gba/Skyland.gba</code>:</p>
 <ul>
-<li><strong>Box art:</strong> <code>Roms/GBA/boxart/Skyland.png</code></li>
-<li><strong>Screenshot:</strong> <code>Roms/GBA/screenshots/Skyland.png</code></li>
-<li><strong>Label:</strong> <code>Roms/GBA/labels/Skyland.png</code></li>
-<li><strong>Video:</strong> <code>Roms/GBA/video/Skyland.mp4</code></li>
-<li><strong>Ratings and descriptions:</strong> <code>Roms/GBA/gamelist.xml</code></li>
+<li><strong>Box art:</strong> <code>Roms/gba/boxart/Skyland.png</code></li>
+<li><strong>Screenshot:</strong> <code>Roms/gba/screenshots/Skyland.png</code></li>
+<li><strong>Label:</strong> <code>Roms/gba/labels/Skyland.png</code></li>
+<li><strong>Video:</strong> <code>Roms/gba/video/Skyland.mp4</code></li>
+<li><strong>Ratings and descriptions:</strong> <code>Roms/gba/gamelist.xml</code></li>
 </ul>
-<p>Information that other tools have written to <code>gamelist.xml</code> is kept. See
-<a href="add-games.html#box-art-and-video-previews">Add games</a>.</p>
+<p>Information that other tools have written to <code>gamelist.xml</code> is kept. After scraping, the game lists show each game by
+its scraped name. The files keep their names. See <a href="add-games.html#box-art-and-video-previews">Add games</a>.</p>
 <h2 id="messages">Messages</h2>
 <div class="scroll"><table>
 <thead>
@@ -183,7 +185,7 @@ all of them.</p>
 <td>Sign in to ScreenScraper before starting.</td>
 </tr>
 <tr>
-<td>Wrong user name or password</td>
+<td>Wrong username or password</td>
 <td>Select Account and sign in again.</td>
 </tr>
 <tr>
@@ -215,8 +217,8 @@ all of them.</p>
 <td>Connect the charger. Scraping continues at 20 % or on the charger.</td>
 </tr>
 <tr>
-<td>Card full</td>
-<td>Less than 256 MB is free on the <code>GAMES</code> drive. Free some space, then select Resume.</td>
+<td>Not enough space</td>
+<td>Less than 256 MB is free on the card that holds the games. Free some space, then select Resume.</td>
 </tr>
 <tr>
 <td>Card not ready</td>

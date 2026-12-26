@@ -59,11 +59,11 @@ xz -dc <image>.img.xz | sudo dd of=/dev/sdX bs=4M conv=fsync status=progress
 
 ## Start the device
 
-1. Insert the card into the device. If there are two card slots, use the one marked TF1 and leave the other empty.
+1. Insert the card into the device. If there are two card slots, use the one marked TF1.
 2. Power on.
 
 The first start shows “Preparing card…” while PaperPlane creates the `GAMES` partition in the remaining space on the
-card. Do not power off during this step. The language, theme and Focus mode questions follow. See
+card. Do not power off during this step. The language, theme and One-console mode questions follow. See
 [Quick start](quick-start.md).
 
 After the first start, a computer shows two drives:

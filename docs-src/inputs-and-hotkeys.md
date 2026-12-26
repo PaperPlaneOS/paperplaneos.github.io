@@ -22,6 +22,11 @@ Hold it, then press the second button.
 | Screenshot | Not set | Saves a picture to the `Screenshots` folder |
 | RetroArch menu | X | Opens the emulator’s menu |
 | Quit game | Start | Returns to the PaperPlane menu |
+| Switch game | Select | Pauses the game and opens Recent games. See [Saves and resume](saves-and-resume.md#during-a-game). |
+| D-pad as stick | A | Uses the D-pad as the left analog stick |
+
+D-pad as stick works in PlayStation, Nintendo 64, Dreamcast and PSP games and in Ports. On a device without analog
+sticks, it is on from the start in Nintendo 64 games. It switches off when the game is closed.
 
 ## Change a hotkey
 

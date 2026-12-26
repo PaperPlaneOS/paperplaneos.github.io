@@ -16,7 +16,8 @@ supported.
 
 1. Check that the image matches your model.
 2. Charge the battery.
-3. If the device has two card slots, use the one marked TF1 and leave the other empty.
+3. If the device has two card slots, use the one marked TF1 for PaperPlane. If a card is in the other slot, remove it and
+   try again.
 4. Write the image again. See [Install](install.md).
 5. If the problem continues, try another card.
 
@@ -45,11 +46,11 @@ Hold Power until the device switches off, then power it on again. Progress that 
 A system appears when its folder contains a game. Check that the files are in the correct folder and have a supported
 file type. See [Add games](add-games.md).
 
-If the menu shows only one system, Focus mode is on. Set Settings > General > Focus mode to Off.
+If the menu shows only one system, One-console mode is on. Set Settings > General > One-console mode to Off.
 
 ### A game does not start
 
-- **Mega-CD and PC Engine CD games** require a BIOS file. See [BIOS files](add-games.md#bios-files).
+- **Mega-CD, Neo Geo and PC Engine CD games** require a BIOS file. See [BIOS files](add-games.md#bios-files).
 - **Disc games** require all their files in the same folder, for example a `.cue` file and its `.bin` files.
 - **The file may be damaged.** Copy the game again, or try another copy.
 
@@ -65,9 +66,9 @@ Press Y on the game in the list to start it from its beginning. See [Saves and r
 
 ### Box art or video previews do not appear
 
-Check that the file name is the same as the name of the game, and that the files are in the `boxart` and `video`
-folders. For video previews, also check that Settings > Appearance > Show game video is set to On. See
-[Add games](add-games.md#box-art-and-video-previews).
+Check that the picture or video has the same file name as the game, and that the files are in the `boxart` and `video`
+folders. For video previews, also check that Settings > Appearance > Show preview video is set to On. See [Add
+games](add-games.md#box-art-and-video-previews).
 
 The Cart theme shows labels from the `labels` folder first. The [Scraper](scraper.md) can download box art, labels and
 video previews.

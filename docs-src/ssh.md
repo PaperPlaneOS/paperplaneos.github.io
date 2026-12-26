@@ -4,7 +4,7 @@ SSH provides access to the PaperPlane command line from another computer. It is 
 by default.
 
 !!! warning
-    The user name and password are the same on every PaperPlane device. Switch SSH on only in a network that you trust,
+    The username and password are the same on every PaperPlane device. Switch SSH on only in a network that you trust,
     and switch it off when it is not in use.
 
 ## Connect
@@ -19,7 +19,7 @@ ssh root@<address>
 
 | | |
 | --- | --- |
-| User | `root` |
+| Username | `root` |
 | Password | `paperplane` |
 | Port | 22 |
 
@@ -28,7 +28,7 @@ ssh root@<address>
 The `GAMES` drive is at `/mnt/games`. Files can be copied with `scp` or any SFTP client:
 
 ```sh
-scp Skyland.gba root@<address>:/mnt/games/Roms/GBA/
+scp Skyland.gba root@<address>:/mnt/games/Roms/gba/
 ```
 
 PaperPlane’s system files are read-only.
