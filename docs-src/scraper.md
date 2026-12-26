@@ -36,7 +36,8 @@ With Region set to Auto, the region in the game’s file name is used, for examp
 
 ## Start scraping
 
-Select Start and press A. The screen shows the progress and the number of games found, not found and failed.
+Select Start and press A. The screen shows the progress, the name of the current game, and the number of games found, not
+found and failed.
 
 - Press B to leave the screen. Scraping continues in the background, and the number of games done is shown at the top
   of the screen. “Scraping done” is shown when it is complete.
@@ -45,7 +46,7 @@ Select Start and press A. The screen shows the progress and the number of games 
   device wakes, and when the battery is at 20 % or the charger is connected.
 - While scraping runs, the device does not go to sleep by itself. Power and the lid still put it to sleep. See
   [Power management](power-management.md).
-- If the device is powered off, Start becomes Resume. Resume continues with the remaining games.
+- If scraping stops early or the device is powered off, Start becomes Resume. Resume continues with the remaining games.
 
 ## Where files are saved
 
@@ -67,12 +68,12 @@ its scraped name. The files keep their names. See [Add games](add-games.md#box-a
 | --- | --- |
 | Sign in first | Sign in to ScreenScraper before starting. |
 | Wrong username or password | Select Account and sign in again. |
-| Waiting for Wi-Fi | Wi-Fi is not connected. Scraping continues when it is connected. |
-| No connection | ScreenScraper cannot be reached. The Scraper tries again later. |
+| Waiting for Wi-Fi | Wi-Fi is not connected. Scraping continues when it is connected. After 5 minutes it stops. |
+| No connection | ScreenScraper cannot be reached. The Scraper tries again for 5 minutes, then stops. Select Resume to continue. |
 | Clock not set | Set Settings > General > Set time automatically to On. |
-| ScreenScraper is busy | The site has too many requests. The Scraper tries again later. |
-| ScreenScraper is down | The site is not available. The Scraper tries again later. |
-| Daily limit reached | The account has used all its requests for today. Scraping continues shortly after midnight, Paris time. |
+| ScreenScraper is busy | The site has too many requests. The Scraper tries again for 5 minutes, then stops. Select Resume to continue. |
+| ScreenScraper is down | The site is not available. The Scraper tries again for 5 minutes, then stops. Select Resume to continue. |
+| Daily limit reached | The account has used all its requests for today. Scraping stops. Select Resume after midnight, Paris time. |
 | Paused (low battery) | Connect the charger. Scraping continues at 20 % or on the charger. |
 | Not enough space | Less than 256 MB is free on the card that holds the games. Free some space, then select Resume. |
 | Card not ready | The Scraper could not use the card. Restart the device. |

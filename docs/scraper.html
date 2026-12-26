@@ -148,7 +148,8 @@ and the daily limit of the account are shown below the list. To sign out, select
 all of them.</p>
 <p>With Region set to Auto, the region in the game’s file name is used, for example “(Europe)”.</p>
 <h2 id="start-scraping">Start scraping</h2>
-<p>Select Start and press A. The screen shows the progress and the number of games found, not found and failed.</p>
+<p>Select Start and press A. The screen shows the progress, the name of the current game, and the number of games found, not
+found and failed.</p>
 <ul>
 <li>Press B to leave the screen. Scraping continues in the background, and the number of games done is shown at the top
   of the screen. “Scraping done” is shown when it is complete.</li>
@@ -157,7 +158,7 @@ all of them.</p>
   device wakes, and when the battery is at 20 % or the charger is connected.</li>
 <li>While scraping runs, the device does not go to sleep by itself. Power and the lid still put it to sleep. See
   <a href="power-management.html">Power management</a>.</li>
-<li>If the device is powered off, Start becomes Resume. Resume continues with the remaining games.</li>
+<li>If scraping stops early or the device is powered off, Start becomes Resume. Resume continues with the remaining games.</li>
 </ul>
 <h2 id="where-files-are-saved">Where files are saved</h2>
 <p>Files are saved in the game’s folder on the <code>GAMES</code> drive, with the same name as the game. For
@@ -190,11 +191,11 @@ its scraped name. The files keep their names. See <a href="add-games.html#box-ar
 </tr>
 <tr>
 <td>Waiting for Wi-Fi</td>
-<td>Wi-Fi is not connected. Scraping continues when it is connected.</td>
+<td>Wi-Fi is not connected. Scraping continues when it is connected. After 5 minutes it stops.</td>
 </tr>
 <tr>
 <td>No connection</td>
-<td>ScreenScraper cannot be reached. The Scraper tries again later.</td>
+<td>ScreenScraper cannot be reached. The Scraper tries again for 5 minutes, then stops. Select Resume to continue.</td>
 </tr>
 <tr>
 <td>Clock not set</td>
@@ -202,15 +203,15 @@ its scraped name. The files keep their names. See <a href="add-games.html#box-ar
 </tr>
 <tr>
 <td>ScreenScraper is busy</td>
-<td>The site has too many requests. The Scraper tries again later.</td>
+<td>The site has too many requests. The Scraper tries again for 5 minutes, then stops. Select Resume to continue.</td>
 </tr>
 <tr>
 <td>ScreenScraper is down</td>
-<td>The site is not available. The Scraper tries again later.</td>
+<td>The site is not available. The Scraper tries again for 5 minutes, then stops. Select Resume to continue.</td>
 </tr>
 <tr>
 <td>Daily limit reached</td>
-<td>The account has used all its requests for today. Scraping continues shortly after midnight, Paris time.</td>
+<td>The account has used all its requests for today. Scraping stops. Select Resume after midnight, Paris time.</td>
 </tr>
 <tr>
 <td>Paused (low battery)</td>
