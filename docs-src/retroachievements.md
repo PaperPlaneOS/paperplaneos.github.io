@@ -46,7 +46,10 @@ In Hardcore mode, games always start from their beginning, and in-game saves are
 
 ## Systems
 
-Achievements are available for every system except PICO-8 and Ports.
+Achievements are available for every system except Amiga, PICO-8 and Ports.
+
+Hardcore mode is not available in the arqGBA, Supafaust, arqSNES, DSperate and arqNDS emulators. Their games always use
+the normal mode.
 
 ## Messages
 

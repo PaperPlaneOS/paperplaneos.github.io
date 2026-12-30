@@ -54,6 +54,7 @@
 <li><a href="saves-and-resume.html">Saves and resume</a></li>
 <li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="amiga-and-nintendo-ds.html">Amiga and Nintendo DS</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
 <li><a href="portmaster.html">PortMaster</a></li>
@@ -188,6 +189,16 @@ games or BIOS files.</p>
 <td>.pce .cue .ccd .chd .toc .m3u .zip</td>
 </tr>
 <tr>
+<td>Amiga</td>
+<td><code>Roms/amiga</code></td>
+<td>.adf .adz .dms .ipf .fdi .hdf .hdz .lha .cue .ccd .chd .iso .mds .nrg .m3u .zip .7z</td>
+</tr>
+<tr>
+<td>Nintendo DS</td>
+<td><code>Roms/nds</code></td>
+<td>.nds .zip</td>
+</tr>
+<tr>
 <td>Arcade</td>
 <td><code>Roms/arcade</code></td>
 <td>.zip .7z</td>
@@ -250,15 +261,15 @@ games or BIOS files.</p>
 <ul>
 <li>Keep a <code>.cue</code> file and its <code>.bin</code> files in the same folder. The menu lists only the <code>.cue</code> file.</li>
 <li>Keep a Dreamcast <code>.gdi</code> file and its track files in the same folder.</li>
-<li>For a game with several discs, an <code>.m3u</code> file can list the discs. It is a text file with one disc file name on each
-  line.</li>
+<li>For a game with several discs or floppy disks, an <code>.m3u</code> file can list them. It is a text file with one file name on
+  each line. The menu then shows the <code>.m3u</code> file and hides the files it names.</li>
 </ul>
 <h2 id="arcade-and-neo-geo-games">Arcade and Neo Geo games</h2>
 <p>Arcade and Neo Geo games must be FinalBurn Neo 1.0.0.03 ROM sets. Keep each game zipped and do not rename it. The
 menu shows each game by its full name and leaves out files that FinalBurn Neo does not recognise. Neo Geo games also
 require the BIOS file <code>neogeo.zip</code>.</p>
 <h2 id="bios-files">BIOS files</h2>
-<p>Place BIOS files directly in the <code>Bios</code> folder.</p>
+<p>Place BIOS files directly in the <code>Bios</code> folder, and the Amiga’s in <code>Bios/amiga</code>.</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -282,6 +293,11 @@ require the BIOS file <code>neogeo.zip</code>.</p>
 <td>NES</td>
 <td><code>disksys.rom</code></td>
 <td>For Famicom Disk System games (<code>.fds</code>) only</td>
+</tr>
+<tr>
+<td>Amiga</td>
+<td>Kickstart files. See <a href="amiga-and-nintendo-ds.html#kickstart-files">Amiga and Nintendo DS</a>.</td>
+<td>Yes</td>
 </tr>
 <tr>
 <td>PC Engine</td>

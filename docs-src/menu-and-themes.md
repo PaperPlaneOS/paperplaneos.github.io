@@ -31,7 +31,7 @@ a list of its options. On Theme, A opens the theme picker. Settings shows only t
 
 | Tab | Contents |
 | --- | --- |
-| General | Sound, brightness, screensaver, timers, power button, resume, Recent games, One-console mode, PSP emulator, SD card 2, clock, language, diagnostic logs, updates |
+| General | Sound, brightness, screensaver, timers, power button, resume, Recent games, One-console mode, Emulators, SD card 2, clock, language, diagnostic logs, updates |
 | Appearance | Theme, game list, colours, font, text size, video previews |
 | Network | Wi-Fi, Bluetooth, SSH, Tailscale, Syncthing |
 | Hotkeys | Button combinations used in games |

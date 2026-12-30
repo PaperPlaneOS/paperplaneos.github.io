@@ -38,6 +38,8 @@ Folders with the names that ES-DE, knulli, muOS, NextUI and MinUI use are also r
 | PlayStation | `Roms/psx` | .cue .chd .pbp .m3u .img .mdf .toc .cbn .iso .exe |
 | PSP | `Roms/psp` | .iso .cso .chd .pbp |
 | PC Engine | `Roms/pcengine` | .pce .cue .ccd .chd .toc .m3u .zip |
+| Amiga | `Roms/amiga` | .adf .adz .dms .ipf .fdi .hdf .hdz .lha .cue .ccd .chd .iso .mds .nrg .m3u .zip .7z |
+| Nintendo DS | `Roms/nds` | .nds .zip |
 | Arcade | `Roms/arcade` | .zip .7z |
 | Neo Geo | `Roms/neogeo` | .zip .7z |
 | Neo Geo Pocket | `Roms/ngp` | .ngp .zip |
@@ -58,8 +60,8 @@ Zipped games are supported but take slightly longer to open.
 
 - Keep a `.cue` file and its `.bin` files in the same folder. The menu lists only the `.cue` file.
 - Keep a Dreamcast `.gdi` file and its track files in the same folder.
-- For a game with several discs, an `.m3u` file can list the discs. It is a text file with one disc file name on each
-  line.
+- For a game with several discs or floppy disks, an `.m3u` file can list them. It is a text file with one file name on
+  each line. The menu then shows the `.m3u` file and hides the files it names.
 
 ## Arcade and Neo Geo games
 
@@ -69,13 +71,14 @@ require the BIOS file `neogeo.zip`.
 
 ## BIOS files
 
-Place BIOS files directly in the `Bios` folder.
+Place BIOS files directly in the `Bios` folder, and the Amiga’s in `Bios/amiga`.
 
 | System | Files | Required |
 | --- | --- | --- |
 | Mega-CD / Sega CD | `bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin` | Yes |
 | Neo Geo | `neogeo.zip` | Yes |
 | NES | `disksys.rom` | For Famicom Disk System games (`.fds`) only |
+| Amiga | Kickstart files. See [Amiga and Nintendo DS](amiga-and-nintendo-ds.md#kickstart-files). | Yes |
 | PC Engine | `syscard3.pce` | For CD games only |
 | PlayStation | `scph1001.bin`, `scph5501.bin`, `scph7001.bin` and others | No |
 | Dreamcast | `dc_boot.bin` and `dc_flash.bin`, in `Bios` or `Bios/dc` | No |

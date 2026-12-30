@@ -25,8 +25,13 @@ Hold it, then press the second button.
 | Switch game | Select | Pauses the game and opens Recent games. See [Saves and resume](saves-and-resume.md#during-a-game). |
 | D-pad as stick | A | Uses the D-pad as the left analog stick |
 
-D-pad as stick works in PlayStation, Nintendo 64, Dreamcast and PSP games and in Ports. On a device without analog
+D-pad as stick works in PlayStation, Nintendo 64, Dreamcast, PSP, Amiga and Nintendo DS games and in Ports. On a device without analog
 sticks, it is on from the start in Nintendo 64 games. It switches off when the game is closed.
+
+## Amiga and Nintendo DS
+
+These systems use a mouse, a keyboard or a touch screen. See [Amiga and Nintendo DS](amiga-and-nintendo-ds.md) for
+their controls.
 
 ## Change a hotkey
 
@@ -44,7 +49,7 @@ restores all hotkeys.
 PSP games run by default in the Standalone PPSSPP emulator. They use the same hotkeys, with two differences: the
 RetroArch menu hotkey opens PPSSPP’s own menu, and Show FPS is not available.
 
-To run PSP games in RetroArch instead, change Settings > General > PSP emulator from Standalone to RetroArch.
+To run PSP games in RetroArch instead, choose PPSSPP (RetroArch) for PSP in Settings > General > Emulators.
 
 ## RetroArch settings
 
