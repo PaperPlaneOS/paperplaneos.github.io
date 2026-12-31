@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PICO-8: PaperPlane Docs</title>
+<meta name="description" content="PICO-8 games work without any setup: place them in Roms/pico8, and they run in the fake-08 emulator. If you own PICO-8, you can install it to play them in the original program and to use Splore, its browser for finding new games.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="PICO-8: PaperPlane Docs">
+<meta property="og:description" content="PICO-8 games work without any setup: place them in Roms/pico8, and they run in the fake-08 emulator. If you own PICO-8, you can install it to play them in the original program and to use Splore, its browser for finding new games.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="629" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="629" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+    <a href="https://discord.gg/HRFgGp22f">Discord</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: PICO-8</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="scraper.html">Scraper</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="amiga-and-nintendo-ds.html">Amiga and Nintendo DS</a></li>
+<li><a href="pico-8.html" aria-current="page">PICO-8</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>PICO-8</h1>
+<p class="lead">PICO-8 games work without any setup: place them in <code>Roms/pico8</code>, and they run in the fake-08 emulator. If you own PICO-8,
+you can install it to play them in the original program and to use Splore, its browser for finding new games.</p>
+<p>PICO-8 is sold by <a href="https://www.lexaloffle.com/pico-8.php">Lexaloffle</a>. PaperPlane does not include or download it.</p>
+<h2 id="install-pico-8">Install PICO-8</h2>
+<ol>
+<li>Download the Raspberry Pi version of PICO-8 from your Lexaloffle account.</li>
+<li>Copy the <code>.zip</code> file to <code>Roms/pico8</code>. Do not unpack it.</li>
+<li>Open Settings &gt; Apps &gt; Install PICO-8 and press A.</li>
+</ol>
+<p>When “PICO-8 installed” is shown, all PICO-8 games run in PICO-8.</p>
+<h2 id="use-splore">Use Splore</h2>
+<p>Open PICO-8 in the menu. Splore is the first entry in the list. Finding and downloading games requires
+<a href="wi-fi.html">Wi-Fi</a>.</p>
+<h2 id="differences-from-other-systems">Differences from other systems</h2>
+<ul>
+<li>Games start from the beginning. PICO-8 has no save states, and its games are not shown in Recent games.</li>
+<li>The Quit game hotkey returns to the menu: hold Menu, or F on the A10 Mini V4 and the R36S, and press Start.</li>
+<li>Saves, settings and games downloaded with Splore are in <code>Saves/pico8/pico-8</code>.</li>
+</ul>
+<h2 id="messages">Messages</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zip file not found</td>
+<td><code>Roms/pico8</code> contains no <code>.zip</code> file.</td>
+</tr>
+<tr>
+<td>Install failed (No zip file)</td>
+<td><code>Roms/pico8</code> contains no <code>.zip</code> file.</td>
+</tr>
+<tr>
+<td>Install failed (Wrong zip file)</td>
+<td>The file is damaged, or it is not the Raspberry Pi version.</td>
+</tr>
+<tr>
+<td>Install failed (No space)</td>
+<td>Free some space on the card that holds the games.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="return-to-fake-08">Return to fake-08</h2>
+<p>Delete the files <code>pico8_64</code> and <code>pico8.dat</code> from <code>Roms/pico8</code>. The games then run in fake-08 again.</p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="amiga-and-nintendo-ds.html"><small>Previous</small>Amiga and Nintendo DS</a><a class="next" href="power-management.html"><small>Next</small>Power management</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#install-pico-8">Install PICO-8</a></li><li><a href="#use-splore">Use Splore</a></li><li><a href="#differences-from-other-systems">Differences from other systems</a></li><li><a href="#messages">Messages</a></li><li><a href="#return-to-fake-08">Return to fake-08</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

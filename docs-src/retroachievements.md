@@ -57,7 +57,7 @@ the normal mode.
 | --- | --- |
 | Wrong username or password | Select Username and Password and sign in again. |
 | No connection | RetroAchievements cannot be reached. Check the Wi-Fi connection. |
-| Clock not set | Set Settings > General > Set time automatically to On. |
+| Clock not set | Set Settings > General > Time & language > Set time automatically to On. |
 | RetroAchievements is busy | The site has too many requests. Try again later. |
 | RetroAchievements is down | The site is not available. Try again later. |
 | Card not ready | RetroAchievements could not use the card. Restart the device. |

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scraper: PaperPlane Docs</title>
-<meta name="description" content="The Scraper downloads box art, labels, screenshots, video previews, ratings and descriptions for the games on the card from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.">
+<meta name="description" content="The Scraper downloads box art, cartridge labels and other pictures, video previews, ratings and descriptions for the games on the card from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.">
 <meta name="theme-color" content="#12181f">
 <meta name="color-scheme" content="dark light">
 <meta property="og:title" content="Scraper: PaperPlane Docs">
-<meta property="og:description" content="The Scraper downloads box art, labels, screenshots, video previews, ratings and descriptions for the games on the card from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.">
+<meta property="og:description" content="The Scraper downloads box art, cartridge labels and other pictures, video previews, ratings and descriptions for the games on the card from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -55,6 +55,7 @@
 <li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="amiga-and-nintendo-ds.html">Amiga and Nintendo DS</a></li>
+<li><a href="pico-8.html">PICO-8</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
 <li><a href="portmaster.html">PortMaster</a></li>
@@ -76,18 +77,20 @@
 <main id="main">
 <article class="doc">
 <h1>Scraper</h1>
-<p class="lead">The Scraper downloads box art, labels, screenshots, video previews, ratings and descriptions for the games on the card
+<p class="lead">The Scraper downloads box art, cartridge labels and other pictures, video previews, ratings and descriptions for the games on the card
 from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.</p>
 <h2 id="sign-in">Sign in</h2>
 <ol>
 <li>Create an account at <a href="https://www.screenscraper.fr/">ScreenScraper.fr</a>.</li>
 <li>Connect the device to <a href="wi-fi.html">Wi-Fi</a>.</li>
 <li>Open Settings &gt; Apps &gt; Scraper, select Account and press A.</li>
-<li>Enter the username, then the password, with the on-screen keyboard. Press Start after each.</li>
+<li>Select Username, press A and enter it with the on-screen keyboard. Press Start when done, then do the same for
+   Password.</li>
+<li>Select Sign in and press A.</li>
 </ol>
 <p>When the sign-in is complete, Account shows the username. With Account selected, the number of requests used today
 and the daily limit of the account are shown below the list. To sign out, select Account and press X.</p>
-<p><img width="1440" height="960" loading="lazy" alt="The Scraper screen with two systems selected" src="../assets/screens/scraper.webp" /></p>
+<p><img width="1440" height="960" loading="lazy" alt="The Scraper screen with the items to download" src="../assets/screens/scraper.webp" /></p>
 <h2 id="choose-what-to-download">Choose what to download</h2>
 <div class="scroll"><table>
 <thead>
@@ -109,12 +112,27 @@ and the daily limit of the account are shown below the list. To sign out, select
 <td>On</td>
 </tr>
 <tr>
+<td>3D box</td>
+<td>The box, seen from an angle</td>
+<td>Off</td>
+</tr>
+<tr>
 <td>Screenshot</td>
 <td>A picture of the game</td>
 <td>Off</td>
 </tr>
 <tr>
-<td>Label</td>
+<td>Title screen</td>
+<td>The game’s title screen</td>
+<td>Off</td>
+</tr>
+<tr>
+<td>Logo</td>
+<td>The game’s logo</td>
+<td>Off</td>
+</tr>
+<tr>
+<td>Cartridge label</td>
 <td>The label of the cartridge or disc</td>
 <td>On</td>
 </tr>
@@ -145,6 +163,8 @@ and the daily limit of the account are shown below the list. To sign out, select
 </tr>
 </tbody>
 </table></div>
+<p>To show these pictures beside the game list, choose one in Settings &gt; Appearance &gt; Game picture. See
+<a href="menu-and-themes.html#game-picture">Menu and themes</a>.</p>
 <p>To choose the systems, select Systems and press A. Press A to select or deselect a system, and X to select or deselect
 all of them.</p>
 <p>With Region set to Auto, the region in the game’s file name is used, for example “(Europe)”.</p>
@@ -166,8 +186,11 @@ found and failed.</p>
 <code>Roms/gba/Skyland.gba</code>:</p>
 <ul>
 <li><strong>Box art:</strong> <code>Roms/gba/boxart/Skyland.png</code></li>
+<li><strong>3D box:</strong> <code>Roms/gba/box3d/Skyland.png</code></li>
 <li><strong>Screenshot:</strong> <code>Roms/gba/screenshots/Skyland.png</code></li>
-<li><strong>Label:</strong> <code>Roms/gba/labels/Skyland.png</code></li>
+<li><strong>Title screen:</strong> <code>Roms/gba/titles/Skyland.png</code></li>
+<li><strong>Logo:</strong> <code>Roms/gba/logos/Skyland.png</code></li>
+<li><strong>Cartridge label:</strong> <code>Roms/gba/labels/Skyland.png</code></li>
 <li><strong>Video:</strong> <code>Roms/gba/video/Skyland.mp4</code></li>
 <li><strong>Ratings and descriptions:</strong> <code>Roms/gba/gamelist.xml</code></li>
 </ul>
@@ -200,7 +223,7 @@ its scraped name. The files keep their names. See <a href="add-games.html#box-ar
 </tr>
 <tr>
 <td>Clock not set</td>
-<td>Set Settings &gt; General &gt; Set time automatically to On.</td>
+<td>Set Settings &gt; General &gt; Time &amp; language &gt; Set time automatically to On.</td>
 </tr>
 <tr>
 <td>ScreenScraper is busy</td>

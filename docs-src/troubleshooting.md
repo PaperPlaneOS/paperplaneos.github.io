@@ -46,7 +46,7 @@ Hold Power until the device switches off, then power it on again. Progress that 
 A system appears when its folder contains a game. Check that the files are in the correct folder and have a supported
 file type. See [Add games](add-games.md).
 
-If the menu shows only one system, One-console mode is on. Set Settings > General > One-console mode to Off.
+If the menu shows only one system, Single system mode is on. Set Settings > General > Single system mode to Off.
 
 ### A game does not start
 
@@ -87,8 +87,8 @@ Put the controller in pairing mode and press X to scan again. Disconnect it from
 
 ### The clock is wrong
 
-Connect to Wi-Fi and set Settings > General > Set time automatically to On. Then select the correct time zone in
-Settings > General > Time zone.
+Connect to Wi-Fi and set Settings > General > Time & language > Set time automatically to On. Then select the correct time zone in
+Settings > General > Time & language > Time zone.
 
 ## Card messages
 

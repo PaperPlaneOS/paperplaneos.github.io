@@ -49,7 +49,7 @@ Folders with the names that ES-DE, knulli, muOS, NextUI and MinUI use are also r
 | Watara Supervision | `Roms/supervision` | .sv .bin .zip |
 | Atari 2600 | `Roms/atari2600` | .a26 .bin .zip |
 | Atari Lynx | `Roms/atarilynx` | .lnx .zip |
-| PICO-8 | `Roms/pico8` | .p8 .png |
+| [PICO-8](pico-8.md) | `Roms/pico8` | .p8 .png |
 | Ports | `Roms/ports` | .sh |
 
 After an update from version 0.1.0, the earlier folders are renamed once. See [Update](update.md#folders-from-version-010).
@@ -101,14 +101,28 @@ For `Roms/gba/Skyland.gba`:
 
 A video size of 320 × 240 pixels is recommended. The screensaver uses the same video previews.
 
-The `.media` and `.videos` folders are also supported. They are used when `boxart` and `video` contain no file for the
-game.
+The game list can also show a 3D box, screenshot, title screen or logo, from the `box3d`, `screenshots`, `titles` and
+`logos` folders. Choose the picture in Settings > Appearance > Game picture.
+
+### Pictures from other systems
+
+Pictures and videos that other systems keep on the card are shown where PaperPlane’s own folders contain no file for the
+game. They are never changed.
+
+| Made by | Location |
+| --- | --- |
+| NextUI | `.media` and `.videos` in the system’s folder |
+| knulli, ROCKNIX, ArkOS and dArkOS | `images` and `videos` in the system’s folder |
+| spruceOS | `Imgs` in the system’s folder |
+| ES-DE | `ES-DE/downloaded_media` or `downloaded_media` at the top of the card |
+
+Pictures from muOS are not supported.
 
 ## Ratings and descriptions
 
 In the Hangar and Art Book Next themes, the game list shows the release year, a rating and a description below the box
 art. They are read from the file `gamelist.xml` in the system’s folder, for example `Roms/gba/gamelist.xml`, in the
-format that the Scraper and other scraping tools write.
+format that the Scraper and other scraping tools write. ES-DE’s own files in `ES-DE/gamelists` are also read.
 
 The game lists, Recent games and the Resuming screen show a game by its name in `gamelist.xml`, and the lists are sorted
 by that name. Games without a name there keep their file names. Box art, labels, video previews, saves and states still

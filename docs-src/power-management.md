@@ -1,7 +1,8 @@
 # Power management
 
-The Power button puts the device to sleep or powers it off. Timers in Settings > General do the same when the device is
-not in use.
+The Power button puts the device to sleep or powers it off. Timers do the same when the device is not in use.
+The settings on this page are in Settings > General > Power management, except the screensaver’s, which are in
+Settings > General.
 
 ## Power button and lid
 
@@ -18,13 +19,13 @@ When a TV is connected, closing the lid has no effect.
 
 ### Confirm before powering off
 
-Set Settings > General > Power button (hold) to “Ask first” to show a confirmation in the menu. It also offers a
+Set Power button (hold) to “Ask first” to show a confirmation in the menu. It also offers a
 restart. During a game, holding Power always powers off without asking.
 
 ### Tap to power
 
 On Anbernic models, a short press of Power starts the device. To start it only after holding Power for one second,
-set Settings > General > Tap to power to Off.
+set Tap to power to Off.
 
 ## Timers
 

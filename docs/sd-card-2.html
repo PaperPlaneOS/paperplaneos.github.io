@@ -55,6 +55,7 @@
 <li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="amiga-and-nintendo-ds.html">Amiga and Nintendo DS</a></li>
+<li><a href="pico-8.html">PICO-8</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
 <li><a href="portmaster.html">PortMaster</a></li>
@@ -80,8 +81,8 @@
 first slot.</p>
 <h2 id="use-an-empty-card">Use an empty card</h2>
 <ol>
-<li>Insert an empty microSD card in the second slot. It must use the FAT32 or exFAT format.</li>
-<li>When the menu asks “Use SD card 2 for games?”, press A for Yes.</li>
+<li>Insert an empty microSD card in the second slot. It must use the FAT32, exFAT or ext4 format.</li>
+<li>When the menu asks “Use 2nd SD card for games?”, press A for Yes.</li>
 <li>Copy games to the folders in <code>Roms</code> on that card. The menu creates a folder for each system. See
    <a href="add-games.html">Add games</a>.</li>
 </ol>
@@ -90,8 +91,10 @@ first slot.</p>
 <p>If you use muOS, knulli, BaseOS, NextUI, ArkOS, dArkOS, dArkOSRE or ArkOS4Clone with two cards, insert your games
 card in the second slot. PaperPlane uses it as it is: your games and in-game saves carry over. Saves of Arcade, Neo
 Geo, PICO-8, Dreamcast and PSP games are not copied, and save states are not carried over.</p>
+<p>The pictures and videos that the other system or ES-DE keeps on the card are also shown. See
+<a href="add-games.html#pictures-from-other-systems">Add games</a>.</p>
 <h2 id="settings">Settings</h2>
-<p>Settings &gt; General &gt; SD card 2 for games is shown while a card is in the second slot.</p>
+<p>Settings &gt; General &gt; 2nd SD card is shown while a card is in the second slot.</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -112,7 +115,7 @@ Geo, PICO-8, Dreamcast and PSP games are not copied, and save states are not car
 </table></div>
 <p>The setting is kept for each card. Settings, accounts and logs stay on the <code>GAMES</code> drive. BIOS files on SD card 2 are
 used when its <code>Bios</code> folder contains them; otherwise the <code>GAMES</code> drive’s are used.</p>
-<p>To remove the card while the device is on, set SD card 2 for games to Off first.</p>
+<p>To remove the card while the device is on, set 2nd SD card to Off first.</p>
 <h2 id="messages">Messages</h2>
 <div class="scroll"><table>
 <thead>
@@ -123,19 +126,19 @@ used when its <code>Bios</code> folder contains them; otherwise the <code>GAMES<
 </thead>
 <tbody>
 <tr>
-<td>SD card 2 removed</td>
+<td>2nd SD card removed</td>
 <td>The card was taken out. The games on the <code>GAMES</code> drive are shown.</td>
 </tr>
 <tr>
-<td>Failed to read SD card 2</td>
-<td>The card cannot be read. Check that it uses the FAT32 or exFAT format.</td>
+<td>Failed to read 2nd SD card</td>
+<td>The card cannot be read. Check that it uses the FAT32, exFAT or ext4 format.</td>
 </tr>
 <tr>
-<td>SD card 2 is read-only</td>
+<td>2nd SD card is read-only</td>
 <td>The card cannot be written to. Check it on a computer.</td>
 </tr>
 <tr>
-<td>Restart to use SD card 2</td>
+<td>Restart to use 2nd SD card</td>
 <td>The card was inserted while the device was on. Restart the device to use it.</td>
 </tr>
 <tr>

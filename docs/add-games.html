@@ -55,6 +55,7 @@
 <li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="amiga-and-nintendo-ds.html">Amiga and Nintendo DS</a></li>
+<li><a href="pico-8.html">PICO-8</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
 <li><a href="portmaster.html">PortMaster</a></li>
@@ -244,7 +245,7 @@ games or BIOS files.</p>
 <td>.lnx .zip</td>
 </tr>
 <tr>
-<td>PICO-8</td>
+<td><a href="pico-8.html">PICO-8</a></td>
 <td><code>Roms/pico8</code></td>
 <td>.p8 .png</td>
 </tr>
@@ -334,12 +335,42 @@ require the BIOS file <code>neogeo.zip</code>.</p>
   frames per second. It plays when a game stays selected.</li>
 </ul>
 <p>A video size of 320 × 240 pixels is recommended. The screensaver uses the same video previews.</p>
-<p>The <code>.media</code> and <code>.videos</code> folders are also supported. They are used when <code>boxart</code> and <code>video</code> contain no file for the
-game.</p>
+<p>The game list can also show a 3D box, screenshot, title screen or logo, from the <code>box3d</code>, <code>screenshots</code>, <code>titles</code> and
+<code>logos</code> folders. Choose the picture in Settings &gt; Appearance &gt; Game picture.</p>
+<h3 id="pictures-from-other-systems">Pictures from other systems</h3>
+<p>Pictures and videos that other systems keep on the card are shown where PaperPlane’s own folders contain no file for the
+game. They are never changed.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Made by</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NextUI</td>
+<td><code>.media</code> and <code>.videos</code> in the system’s folder</td>
+</tr>
+<tr>
+<td>knulli, ROCKNIX, ArkOS and dArkOS</td>
+<td><code>images</code> and <code>videos</code> in the system’s folder</td>
+</tr>
+<tr>
+<td>spruceOS</td>
+<td><code>Imgs</code> in the system’s folder</td>
+</tr>
+<tr>
+<td>ES-DE</td>
+<td><code>ES-DE/downloaded_media</code> or <code>downloaded_media</code> at the top of the card</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pictures from muOS are not supported.</p>
 <h2 id="ratings-and-descriptions">Ratings and descriptions</h2>
 <p>In the Hangar and Art Book Next themes, the game list shows the release year, a rating and a description below the box
 art. They are read from the file <code>gamelist.xml</code> in the system’s folder, for example <code>Roms/gba/gamelist.xml</code>, in the
-format that the Scraper and other scraping tools write.</p>
+format that the Scraper and other scraping tools write. ES-DE’s own files in <code>ES-DE/gamelists</code> are also read.</p>
 <p>The game lists, Recent games and the Resuming screen show a game by its name in <code>gamelist.xml</code>, and the lists are sorted
 by that name. Games without a name there keep their file names. Box art, labels, video previews, saves and states still
 use the file name.</p>

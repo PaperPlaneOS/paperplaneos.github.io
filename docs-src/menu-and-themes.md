@@ -11,6 +11,7 @@ Appearance.
 | A | Open a system, or play a game |
 | B | Go back |
 | Y | Start a game from its beginning |
+| X | Search all games |
 | L1 / R1 | Previous or next page |
 | L2 / R2 | Previous or next letter |
 | Start | Open Settings |
@@ -24,6 +25,21 @@ In the Art Book Next, Pixel and Cart themes, Left, Right, L1 and R1 move between
 Right open the previous or next system. In the Pixel and Cart game lists, Left and Right move between games, and Up,
 Down, L1 and R1 move by a page.
 
+## Search
+
+Press X on the main screen or in a game list to find games in every system.
+
+1. Type part of a name with the on-screen keyboard. The games found are shown as you type.
+2. Press Start to move to the games found.
+3. Press A to play the selected game, or Y to start it from its beginning.
+
+Capital letters, accents and punctuation do not matter: “pokemon” finds Pokémon, and “megaman” finds Mega Man. Numbers
+also find Roman numerals. Add a system’s short name to search only that system, for example “tetris gb”.
+
+To use Select instead of X, or to switch search off, change Settings > Hotkeys > Search games.
+
+![The Search screen with the letter s typed and the games found](../assets/screens/search.webp)
+
 ## Settings
 
 Press Start to open Settings. L1 and R1 switch between the tabs. Left and Right change the selected setting, and A opens
@@ -31,11 +47,13 @@ a list of its options. On Theme, A opens the theme picker. Settings shows only t
 
 | Tab | Contents |
 | --- | --- |
-| General | Sound, brightness, screensaver, timers, power button, resume, Recent games, One-console mode, Emulators, SD card 2, clock, language, diagnostic logs, updates |
-| Appearance | Theme, game list, colours, font, text size, video previews |
+| General | Volume, brightness, Time & language, Power management, button sounds, screensaver, resume, Recent games, Single system mode, Emulators, 2nd SD card, diagnostic logs, updates |
+| Appearance | Theme, game list, colours, font, text size, game picture, video previews |
 | Network | Wi-Fi, Bluetooth, SSH, Tailscale, Syncthing |
-| Hotkeys | Button combinations used in games |
-| Apps | Files, File transfer, Scraper, RetroAchievements, PortMaster, RetroArch, Input test |
+| Hotkeys | The search button, and button combinations used in games |
+| Apps | Files, File transfer, Scraper, RetroAchievements, PortMaster, [PICO-8](pico-8.md), RetroArch, Input test |
+
+Time & language, Power management and Emulators open a page of their own. Press A to open it, and B to go back.
 
 ## Themes
 
@@ -86,8 +104,10 @@ to close the message. The [Scraper](scraper.md) downloads labels and box art.
 | Accent colour | Theme, Blue, Teal, Green, Amber, Rose, Violet | Theme |
 | Font | Theme, Classic, Rounded, Recursive, Ubuntu, Departure | Theme |
 | Text size | Normal, Large | Normal |
+| Game picture | The picture shown beside a game list. See [Game picture](#game-picture). | Box art |
 | Show preview video | On, Off | On |
 | Play preview audio | On, Off | On |
+| Preview video delay | 0.5, 0.8, 1, 2, 3, 5 or 10 seconds | 0.8 seconds |
 | Show menu controls | On, Off | On |
 
 With Theme, Background, Accent colour and Font use the theme’s own colours and font. For Hangar, these are Charcoal,
@@ -100,13 +120,26 @@ Input test.
 
 ![The Appearance settings with the Sand background](../assets/screens/look-2.webp)
 
-## One-console mode
+### Game picture
 
-One-console mode starts the menu in the game list of one system, without the main screen. Set Settings > General >
-One-console mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A
+| Option | Shows |
+| --- | --- |
+| Box art, 3D box, Screenshot, Title screen, Logo | That picture |
+| Mix, screenshot | The screenshot, with the 3D box and the logo over it |
+| Mix, title screen | The title screen, with the 3D box over it |
+| Screenshot and logo | The screenshot, with the logo over it |
+
+A game without the chosen picture shows none. The [Scraper](scraper.md) can download all of these pictures.
+
+Game picture and Preview video delay are not shown for the Cart and Pixel themes, which choose their own pictures.
+
+## Single system mode
+
+Single system mode starts the menu in the game list of one system, without the main screen. Set Settings > General >
+Single system mode to a system, or to Off to show every system. The first start also asks for it, after the theme. A
 change applies when Settings is closed.
 
-In One-console mode:
+In Single system mode:
 
 - B does not leave the system’s game list. Start opens Settings.
 - The hotkey button opens Recent games with this system’s games only.
@@ -116,12 +149,12 @@ If the system has no games yet, its game list shows “No games yet.”
 
 ## Language
 
-Change the language in Settings > General > Language. The menu is available in English, Español, Português and 简体中文.
+Change the language in Settings > General > Time & language > Language. The menu is available in English, Español, Português and 简体中文.
 Names of games, files and systems are not translated.
 
 ## Clock
 
-| Setting in General | Options |
+| Setting in General > Time & language | Options |
 | --- | --- |
 | Clock | 24-hour, 12-hour, Off |
 | Time zone | The local time zone, including daylight saving time |

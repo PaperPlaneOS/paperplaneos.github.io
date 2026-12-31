@@ -1,6 +1,6 @@
 # Scraper
 
-The Scraper downloads box art, labels, screenshots, video previews, ratings and descriptions for the games on the card
+The Scraper downloads box art, cartridge labels and other pictures, video previews, ratings and descriptions for the games on the card
 from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.
 
 ## Sign in
@@ -8,12 +8,14 @@ from ScreenScraper.fr. It requires Wi-Fi and a ScreenScraper account.
 1. Create an account at [ScreenScraper.fr](https://www.screenscraper.fr/).
 2. Connect the device to [Wi-Fi](wi-fi.md).
 3. Open Settings > Apps > Scraper, select Account and press A.
-4. Enter the username, then the password, with the on-screen keyboard. Press Start after each.
+4. Select Username, press A and enter it with the on-screen keyboard. Press Start when done, then do the same for
+   Password.
+5. Select Sign in and press A.
 
 When the sign-in is complete, Account shows the username. With Account selected, the number of requests used today
 and the daily limit of the account are shown below the list. To sign out, select Account and press X.
 
-![The Scraper screen with two systems selected](../assets/screens/scraper.webp)
+![The Scraper screen with the items to download](../assets/screens/scraper.webp)
 
 ## Choose what to download
 
@@ -21,13 +23,19 @@ and the daily limit of the account are shown below the list. To sign out, select
 | --- | --- | --- |
 | Systems | All systems with games, or the selected ones | All |
 | Box art | The front of the box | On |
+| 3D box | The box, seen from an angle | Off |
 | Screenshot | A picture of the game | Off |
-| Label | The label of the cartridge or disc | On |
+| Title screen | The game’s title screen | Off |
+| Logo | The game’s logo | Off |
+| Cartridge label | The label of the cartridge or disc | On |
 | Video | A short video preview, about 3 MB for each game | Off |
 | Rating | The game’s rating | On |
 | Synopsis | A description of the game | On |
 | Overwrite | Off: only missing items are downloaded. On: existing items are replaced. | Off |
 | Region | The region whose box art and names are preferred: Auto, USA, Europe, Japan or World | Auto |
+
+To show these pictures beside the game list, choose one in Settings > Appearance > Game picture. See
+[Menu and themes](menu-and-themes.md#game-picture).
 
 To choose the systems, select Systems and press A. Press A to select or deselect a system, and X to select or deselect
 all of them.
@@ -54,8 +62,11 @@ Files are saved in the game’s folder on the `GAMES` drive, with the same name 
 `Roms/gba/Skyland.gba`:
 
 - **Box art:** `Roms/gba/boxart/Skyland.png`
+- **3D box:** `Roms/gba/box3d/Skyland.png`
 - **Screenshot:** `Roms/gba/screenshots/Skyland.png`
-- **Label:** `Roms/gba/labels/Skyland.png`
+- **Title screen:** `Roms/gba/titles/Skyland.png`
+- **Logo:** `Roms/gba/logos/Skyland.png`
+- **Cartridge label:** `Roms/gba/labels/Skyland.png`
 - **Video:** `Roms/gba/video/Skyland.mp4`
 - **Ratings and descriptions:** `Roms/gba/gamelist.xml`
 
@@ -70,7 +81,7 @@ its scraped name. The files keep their names. See [Add games](add-games.md#box-a
 | Wrong username or password | Select Account and sign in again. |
 | Waiting for Wi-Fi | Wi-Fi is not connected. Scraping continues when it is connected. After 5 minutes it stops. |
 | No connection | ScreenScraper cannot be reached. The Scraper tries again for 5 minutes, then stops. Select Resume to continue. |
-| Clock not set | Set Settings > General > Set time automatically to On. |
+| Clock not set | Set Settings > General > Time & language > Set time automatically to On. |
 | ScreenScraper is busy | The site has too many requests. The Scraper tries again for 5 minutes, then stops. Select Resume to continue. |
 | ScreenScraper is down | The site is not available. The Scraper tries again for 5 minutes, then stops. Select Resume to continue. |
 | Daily limit reached | The account has used all its requests for today. Scraping stops. Select Resume after midnight, Paris time. |

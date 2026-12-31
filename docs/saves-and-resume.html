@@ -55,6 +55,7 @@
 <li><a href="retroachievements.html">RetroAchievements</a></li>
 <li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
 <li><a href="amiga-and-nintendo-ds.html">Amiga and Nintendo DS</a></li>
+<li><a href="pico-8.html">PICO-8</a></li>
 <li><a href="power-management.html">Power management</a></li>
 <li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
 <li><a href="portmaster.html">PortMaster</a></li>
@@ -84,7 +85,7 @@
 <li>Press Y to start the game from its beginning. In-game saves are kept.</li>
 </ul>
 <p>Ports do not support this feature. They keep their own saves. It is also not available in
-<a href="retroachievements.html">RetroAchievements</a> Hardcore mode, which does not allow save states.</p>
+<a href="pico-8.html">PICO-8’s own program</a> and in <a href="retroachievements.html">RetroAchievements</a> Hardcore mode, which does not allow save states.</p>
 <h2 id="recent-games">Recent games</h2>
 <p>Recent games shows the last 20 games played, with a picture of where each one was left. Press the hotkey button (Menu,
 or F on the A10 Mini V4 and the R36S) on the main screen or in a game list.</p>
@@ -118,8 +119,8 @@ or F on the A10 Mini V4 and the R36S) on the main screen or in a game list.</p>
 </tr>
 </tbody>
 </table></div>
-<p>In One-console mode, Recent games shows only the games of the chosen system. See
-<a href="menu-and-themes.html#one-console-mode">Menu and themes</a>.</p>
+<p>In Single system mode, Recent games shows only the games of the chosen system. See
+<a href="menu-and-themes.html#single-system-mode">Menu and themes</a>.</p>
 <p><img width="1440" height="960" loading="lazy" alt="Recent games with a picture of the selected game" src="../assets/screens/switcher.webp" /></p>
 <h3 id="during-a-game">During a game</h3>
 <p>Hold the hotkey button and press Select during a game to pause it and open Recent games over it, with the current
@@ -171,7 +172,8 @@ game. This also applies when the device powers off by itself while asleep.</p>
 <p>In-game saves are the most reliable format. A save state may stop working after the emulator is updated.</p>
 </div>
 <h2 id="where-saves-are-stored">Where saves are stored</h2>
-<p>All saves are on the <code>GAMES</code> drive, in one folder for each system.</p>
+<p>All saves are on the <code>GAMES</code> drive, in one folder for each system. Save states also have a folder for each emulator,
+because they work only in the emulator that created them.</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -189,7 +191,7 @@ game. This also applies when the device powers off by itself while asleep.</p>
 <tr>
 <td>Save states</td>
 <td><code>States</code></td>
-<td><code>States/gba</code></td>
+<td><code>States/gba/mGBA</code></td>
 </tr>
 <tr>
 <td>Screenshots</td>

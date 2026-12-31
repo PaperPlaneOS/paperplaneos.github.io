@@ -16,7 +16,7 @@ About.
 
 Press B to cancel a download. The next download continues from the same point.
 
-![The Update screen with version 0.2.0 available to download](../assets/screens/update-available.webp)
+![The Update screen with version 0.3.0 available to download](../assets/screens/update-available.webp)
 
 ## Update channel
 
@@ -43,6 +43,11 @@ version. The update file is removed from the card.
 
 PaperPlane keeps the previous version on the card. If the new version does not start, the device returns to the previous
 version and the menu shows “Update not installed”.
+
+### Save states from version 0.2.0
+
+After an update from version 0.2.0 or earlier, save states are moved once to a folder for each emulator, for example
+`States/gba/gpSP`. Earlier versions do not find them there.
 
 ### Folders from version 0.1.0
 

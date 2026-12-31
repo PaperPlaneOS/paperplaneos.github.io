@@ -25,9 +25,9 @@ Open the image in [balenaEtcher](https://etcher.balena.io/), or choose “Use cu
 If the device has two card slots, use the one marked TF1. The first start shows “Preparing card…” and takes longer than
 usual.
 
-## Choose a language, a theme and One-console mode
+## Choose a language, a theme and Single system mode
 
-Select with the D-pad and press A to confirm. The last question is One-console mode: choose Off to show every system, or
+Select with the D-pad and press A to confirm. The last question is Single system mode: choose Off to show every system, or
 a system to start directly in its game list. All three can be changed later in Settings.
 
 ![The language list: English, Español, Português, Chinese](../assets/screens/first-language.webp)
@@ -41,7 +41,7 @@ a system to start directly in its game list. All three can be changed later in S
 3. Copy each game to the folder for its system, for example `Roms/gba` for Game Boy Advance.
 4. Eject the card safely, return it to the device and power on.
 
-The menu shows every system that has games. Press A to open a system, then A again to start a game. With One-console
+The menu shows every system that has games. Press A to open a system, then A again to start a game. With Single system
 mode, the menu opens directly in the chosen system’s game list.
 
 Box art, labels and video previews are optional. Place them in the `boxart`, `labels` and `video` folders inside the
@@ -52,7 +52,7 @@ system’s folder, with the same file name as the game. For `Roms/gba/Skyland.gb
 ## Use a second card (optional)
 
 On a device with two card slots, games can be stored on a second microSD card. Insert an empty card in the second
-slot and choose Yes when the menu asks “Use SD card 2 for games?”.
+slot and choose Yes when the menu asks “Use 2nd SD card for games?”.
 
 If you use muOS, knulli, BaseOS, NextUI, ArkOS, dArkOS, dArkOSRE or ArkOS4Clone with two cards, insert your games
 card in the second slot. Your games and in-game saves carry over. See [SD card 2](sd-card-2.md).
