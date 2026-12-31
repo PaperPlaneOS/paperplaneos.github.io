@@ -192,7 +192,8 @@ if (lists.length) {
     const get = el('div', { className: 'get' });
     const { url, sha256 } = d.download;
     if (url) {
-      get.append(el('a', { className: 'btn', href: url, ariaLabel: `Download for ${d.name}` }, 'Download'));
+      const count = () => window.goatcounter?.count?.({ path: `download-${d.id}`, title: `Download: ${d.name}`, event: true });
+      get.append(el('a', { className: 'btn', href: url, onclick: count, ariaLabel: `Download for ${d.name}` }, 'Download'));
       if (sha256) get.append(el('a', { href: sha256, ariaLabel: `Checksum for ${d.name}` }, 'Checksum'));
     } else if (d.status === 'supported') {
       get.append(el('span', { className: 'wait' }, 'Coming soon'));
