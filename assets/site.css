@@ -297,6 +297,9 @@ code { font: 700 .97em var(--mono); color: var(--link); overflow-wrap: anywhere;
 .admonition p { margin: 0; }
 .admonition-title { font-weight: 900; }
 .doc .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.3rem; }
+.doc .pair:has(figure) { margin-bottom: 1.6rem; }
+.doc .pair figure { margin: 0; }
+.doc .pair figcaption { margin-top: .4rem; color: var(--soft); font-size: .95rem; }
 .numbered { counter-reset: s; }
 .numbered h2 { counter-increment: s; display: flex; align-items: baseline; gap: .8rem; padding-top: 1.7rem; border-top: 1px solid var(--line); margin-top: 2rem; }
 .numbered h2::before { content: counter(s); color: var(--mark); font-size: 2.3rem; line-height: 1; }

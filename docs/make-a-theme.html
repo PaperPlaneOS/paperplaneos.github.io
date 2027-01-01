@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a theme: PaperPlane Docs</title>
+<meta name="description" content="A theme sets how the menu looks: its colours, fonts and backgrounds, the main screen and the game lists. A theme is a folder with a text file, theme.txt, and the pictures and fonts it names. No programming is needed.">
+<meta name="theme-color" content="#12181f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Make a theme: PaperPlane Docs">
+<meta property="og:description" content="A theme sets how the menu looks: its colours, fonts and backgrounds, the main screen and the game lists. A theme is a folder with a text file, theme.txt, and the pictures and fonts it names. No programming is needed.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://paperplaneos.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/plane.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.className = 'js'; try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark' } catch {}</script>
+<script src="../assets/site.js" defer></script>
+<script data-goatcounter="https://paperplane.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="../"><img class="on-dark" src="../assets/logo-dark.svg" alt="PaperPlane" width="629" height="120"><img class="on-light" src="../assets/logo.svg" alt="PaperPlane" width="629" height="120"></a>
+  <nav aria-label="Main">
+    <a href="../#features">Features</a>
+    <a href="../download.html">Download</a>
+    <a href="./" aria-current="page">Docs</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane">GitHub</a>
+    <a href="https://discord.gg/HRFgGp22f">Discord</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Switch to light mode">
+    <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v3.2M12 19.3v3.2M1.5 12h3.2M19.3 12h3.2M4.6 4.6l2.2 2.2M17.2 17.2l2.2 2.2M4.6 19.4l2.2-2.2M17.2 6.8l2.2-2.2"/></svg>
+    <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A9 9 0 0 1 9.6 3.5a9 9 0 1 0 10.9 10.9Z"/></svg>
+  </button>
+</header>
+<div class="docs">
+<nav class="side" aria-label="Docs">
+<button type="button" aria-expanded="false" aria-controls="side">Docs: Make a theme</button>
+<div id="side">
+<h2>Getting started</h2>
+<ul>
+<li><a href="./">Quick start</a></li>
+<li><a href="install.html">Install</a></li>
+<li><a href="add-games.html">Add games</a></li>
+<li><a href="sd-card-2.html">SD card 2</a></li>
+<li><a href="update.html">Update</a></li>
+<li><a href="supported-devices.html">Supported devices</a></li>
+</ul>
+<h2>Using PaperPlane</h2>
+<ul>
+<li><a href="menu-and-themes.html">Menu and themes</a></li>
+<li><a href="make-a-theme.html" aria-current="page">Make a theme</a></li>
+<li><a href="scraper.html">Scraper</a></li>
+<li><a href="saves-and-resume.html">Saves and resume</a></li>
+<li><a href="retroachievements.html">RetroAchievements</a></li>
+<li><a href="inputs-and-hotkeys.html">Inputs and hotkeys</a></li>
+<li><a href="amiga-and-nintendo-ds.html">Amiga and Nintendo DS</a></li>
+<li><a href="pico-8.html">PICO-8</a></li>
+<li><a href="power-management.html">Power management</a></li>
+<li><a href="bluetooth-and-hdmi.html">Bluetooth and HDMI</a></li>
+<li><a href="portmaster.html">PortMaster</a></li>
+</ul>
+<h2>Network</h2>
+<ul>
+<li><a href="wi-fi.html">Wi-Fi</a></li>
+<li><a href="file-transfer.html">File transfer</a></li>
+<li><a href="ssh.html">SSH</a></li>
+<li><a href="tailscale.html">Tailscale</a></li>
+<li><a href="syncthing.html">Syncthing</a></li>
+</ul>
+<h2>Help</h2>
+<ul>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+</ul>
+</div>
+</nav>
+<main id="main">
+<article class="doc">
+<h1>Make a theme</h1>
+<p class="lead">A theme sets how the menu looks: its colours, fonts and backgrounds, the main screen and the game lists. A theme is a
+folder with a text file, <code>theme.txt</code>, and the pictures and fonts it names. No programming is needed.</p>
+<h2 id="what-a-theme-can-change">What a theme can change</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What a theme sets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colours</td>
+<td>The background, text, accent and the other colours of every screen</td>
+</tr>
+<tr>
+<td>Fonts</td>
+<td>The menu’s font, and fonts of its own for titles and moved text</td>
+</tr>
+<tr>
+<td>Backgrounds</td>
+<td>A picture for every screen, and a picture for each system</td>
+</tr>
+<tr>
+<td>Main screen</td>
+<td>A list, a grid, a row of icons, or artwork for each system</td>
+</tr>
+<tr>
+<td>Game lists</td>
+<td>Names with box art, or a row of covers, optionally in frames such as cartridges</td>
+</tr>
+<tr>
+<td>Text</td>
+<td>Where the system name, the game count, the clock, the battery and the game’s position appear</td>
+</tr>
+<tr>
+<td>Motion</td>
+<td>How the selection moves, and how a game starts and returns</td>
+</tr>
+</tbody>
+</table></div>
+<p>A theme cannot change what the lists show, what the buttons do, the layout of Settings or the sounds. On a TV, the
+menu always uses its built-in look.</p>
+<h2 id="start-from-the-theme-kit">Start from the theme kit</h2>
+<p>The <a href="https://github.com/PaperPlaneOS/paperplane-menu/tree/main/kit">theme kit</a> is part of the menu’s source code on
+GitHub.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/PaperPlaneOS/paperplane-menu/tree/main/kit/starter">Starter theme</a></td>
+<td>A small theme with every line of its <code>theme.txt</code> explained. Copy it to begin a new theme.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/PaperPlaneOS/paperplane-menu/tree/main/kit/examples/full">Example theme</a></td>
+<td>A fuller theme: a background for each system, a font of its own, and covers in frames</td>
+</tr>
+<tr>
+<td><a href="https://github.com/PaperPlaneOS/paperplane-menu/blob/main/kit/theme-keys.md">List of keys</a></td>
+<td>Every setting of <code>theme.txt</code>, with its values and default, the systems and the limits</td>
+</tr>
+<tr>
+<td><a href="https://github.com/PaperPlaneOS/paperplane-menu/blob/main/kit/theme-spec.md">Theme spec</a></td>
+<td>The whole format in one file, for use with an AI assistant</td>
+</tr>
+</tbody>
+</table></div>
+<p>The starter theme, the example theme and the theme spec can be copied into a theme under any licence. The example
+theme’s font has its own licence.</p>
+<p>To make a theme with an AI assistant, give it the theme spec, your pictures and a description of the theme. Check the
+result with the <a href="#preview-a-theme">preview tool</a>, and give the assistant the report if anything needs to be fixed.</p>
+<h2 id="the-theme-folder">The theme folder</h2>
+<pre><code>my-theme/
+  theme.txt
+  LICENSE.txt
+  art/
+  fonts/
+</code></pre>
+<ul>
+<li>The folder’s name is the theme’s ID: 1 to 32 characters from <code>a</code>-<code>z</code>, <code>0</code>-<code>9</code> and <code>-</code>. It cannot be the ID of a
+  built-in theme, such as <code>cart</code> or <code>pixel</code>.</li>
+<li><code>theme.txt</code> is the only file that is required. It names every other file, with paths relative to the folder, such
+  as <code>art/background.png</code>.</li>
+<li>Write each file name exactly as it is, with the same upper and lower case letters.</li>
+<li>Pictures are PNG or JPEG files. Fonts are TrueType or OpenType files.</li>
+</ul>
+<h2 id="write-themetxt">Write theme.txt</h2>
+<p><code>theme.txt</code> has one setting on each line, in the form <code>key = value</code>. A line that starts with <code>#</code> is a comment. This is
+a complete theme:</p>
+<pre><code>format = 2
+theme.name = Mint
+theme.author = Your Name
+theme.licence = CC0-1.0
+colour.background = 0f1f1a
+colour.text = e6f2ee
+colour.accent = 1f7a5c
+colour.line = 6f8a80
+</code></pre>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Form</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colour</td>
+<td>Six hexadecimal digits, without <code>#</code></td>
+<td><code>1f7a5c</code></td>
+</tr>
+<tr>
+<td>Length</td>
+<td>A share of the screen, or pixels</td>
+<td><code>0.5</code>, <code>52px</code></td>
+</tr>
+<tr>
+<td>Position</td>
+<td>Two lengths: across, then down</td>
+<td><code>0.06 0.10</code></td>
+</tr>
+<tr>
+<td>Opacity</td>
+<td>0 to 1</td>
+<td><code>0.35</code></td>
+</tr>
+<tr>
+<td>Switch</td>
+<td><code>on</code> or <code>off</code></td>
+<td><code>on</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Every key is optional, and a key that is left out keeps the menu’s own value. A key that is not known, or a value that
+is not valid, is ignored. The report of the <a href="#preview-a-theme">preview tool</a> names it with its line number.</p>
+<p>This page explains the main keys. The
+<a href="https://github.com/PaperPlaneOS/paperplane-menu/blob/main/kit/theme-keys.md">list of keys</a> has all of them.</p>
+<h2 id="the-main-screen">The main screen</h2>
+<p><code>view.home</code> selects one of four views:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>View</th>
+<th>Value</th>
+<th>Look</th>
+<th>Pictures to supply</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>List</td>
+<td><code>list@1</code></td>
+<td>The systems as a list</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Grid</td>
+<td><code>grid@1</code></td>
+<td>The systems as a grid of icons</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Row</td>
+<td><code>row@1</code></td>
+<td>A row of icons under the selected system’s name</td>
+<td>An icon for each system</td>
+</tr>
+<tr>
+<td>Artwork</td>
+<td><code>artwork@1</code></td>
+<td>A slanted stripe of artwork for each system</td>
+<td>Artwork and a logo for each system</td>
+</tr>
+</tbody>
+</table></div>
+<div class="pair">
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-list.webp" alt="The systems as a list of names"><figcaption>List, in Hangar - List</figcaption></figure>
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-grid.webp" alt="The systems as a grid of icons"><figcaption>Grid, in Hangar - Grid</figcaption></figure>
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-row.webp" alt="A row of pixel-art consoles under the name Game Boy Advance"><figcaption>Row, in Pixel</figcaption></figure>
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-artwork.webp" alt="Slanted stripes of artwork with the Game Boy Advance logo over them"><figcaption>Artwork, in Art Book Next</figcaption></figure>
+</div>
+
+<p>The row view uses an icon for each system, and the artwork view a picture and a logo:</p>
+<pre><code>view.home = row@1
+icon.GBA = art/icons/gba.png
+icon._default = art/icons/default.png
+icon._settings = art/icons/settings.png
+</code></pre>
+<p><code>GBA</code> is the system’s key. <code>_default</code> stands for every system without a picture of its own, and <code>_settings</code> for the
+Settings entry. The artwork view uses <code>home.art</code> and <code>home.logo</code> in the same way. The
+<a href="https://github.com/PaperPlaneOS/paperplane-menu/blob/main/kit/theme-keys.md#systems">list of systems</a> gives every
+system’s key.</p>
+<h2 id="game-lists">Game lists</h2>
+<p><code>view.games</code> selects one of two views:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>View</th>
+<th>Value</th>
+<th>Look</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>List with preview</td>
+<td><code>list-preview@1</code></td>
+<td>Names on the left. On the right, the selected game’s picture, release year, rating and description.</td>
+</tr>
+<tr>
+<td>Shelf</td>
+<td><code>shelf@1</code></td>
+<td>A row of covers, the selected one in the middle</td>
+</tr>
+</tbody>
+</table></div>
+<p>A theme with the Shelf can also offer Flip, with <code>shelf.flip = on</code>: the selected cover faces the front, and the others
+are stacked on both sides. The user then chooses between Shelf and Flip in Settings &gt; Appearance &gt; Game list.
+<code>shelf.flip = default</code> makes Flip the first choice.</p>
+<div class="pair">
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-preview.webp" alt="Game names beside the cover, year, rating and description of Skyland"><figcaption>List with preview, in Hangar - List</figcaption></figure>
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-shelf.webp" alt="A row of covers, with Skyland in the middle"><figcaption>Shelf without frames, in Pixel</figcaption></figure>
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-frames.webp" alt="A row of cartridges, with Skyland in the middle"><figcaption>Shelf with frames, in Cart</figcaption></figure>
+<figure><img width="1440" height="960" loading="lazy" src="../assets/screens/view-flip.webp" alt="The Skyland cartridge facing the front between two stacks of cartridges"><figcaption>Flip, in Cart</figcaption></figure>
+</div>
+
+<h3 id="list-with-preview">List with preview</h3>
+<p>A theme can move or hide the picture, the rating and the description, and change the colours of the year, the rating
+and the description. The release year is shown beside the rating and can be hidden. This places the picture in the
+lower half of the preview and hides the rest:</p>
+<pre><code>games.art.box = 0 0.5 1 0.5
+games.year.visible = off
+games.rating.visible = off
+games.synopsis.visible = off
+</code></pre>
+<p><code>box</code> is a position and a size, as shares of the space to the right of the names: across, down, width and height.</p>
+<h3 id="covers">Covers</h3>
+<p><code>shelf.cover.source</code> sets which picture of a game is its cover: <code>label</code> (a scan of the cartridge’s label), <code>boxart</code> or
+<code>screenshot</code>. With more than one, the first that the game has is used. A game without a cover shows its name.</p>
+<p><code>theme.uses = labels</code> or <code>theme.uses = boxart</code> names the pictures the theme works best with. When the theme is selected,
+the menu says so and refers to the <a href="scraper.html">Scraper</a>.</p>
+<h3 id="frames">Frames</h3>
+<p>A frame is a picture drawn around the cover, such as a cartridge, with a window for the cover:</p>
+<pre><code>view.games = shelf@1
+shelf.cover.source = label, boxart
+shelf.frame.w = 0.5
+shelf.frame.h = 0.5
+frame._default.picture = art/frames/cart.png
+frame._default.cover = 28 56 184 208
+frame.GBA.picture = art/frames/gba.png
+frame.GBA.cover = 24 40 192 104
+</code></pre>
+<p><code>cover</code> is the window’s position and size in the frame picture, in pixels: across, down, width and height.
+<code>shelf.frame.w</code> and <code>shelf.frame.h</code> are the largest width and height of the selected frame on the screen. For covers
+without frames, as in Pixel, use <code>shelf.cover.fit = natural</code>, which keeps each cover’s shape.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>frame.GBA.mask</code></td>
+<td>A window that is not a rectangle, such as an arched label or a disc</td>
+</tr>
+<tr>
+<td><code>frame.GBA.overlay</code></td>
+<td>A picture drawn over the cover, such as a reflection</td>
+</tr>
+<tr>
+<td><code>frame.GBA.tint</code></td>
+<td>A colour for a grey frame picture</td>
+</tr>
+<tr>
+<td><code>frame.GBA.label</code></td>
+<td>The picture for a game without a cover, under its name</td>
+</tr>
+<tr>
+<td><code>frame.GBA.flip.depth</code></td>
+<td>The frame’s thickness in Flip</td>
+</tr>
+<tr>
+<td><code>frame.ARCADE.flip.profile</code></td>
+<td>A frame that is not flat in Flip, such as an arcade cabinet</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="start-and-return">Start and return</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>shelf.launch</code></td>
+<td><code>fade</code>; <code>insert</code>: the cartridge slides into a slot; <code>zoom</code>: the cover fills the screen</td>
+</tr>
+<tr>
+<td><code>shelf.return</code></td>
+<td><code>none</code>; <code>eject</code>: the cartridge rises out of the slot after a game</td>
+</tr>
+<tr>
+<td><code>shelf.open</code></td>
+<td><code>none</code>; <code>zoom</code>: the icon on the main screen grows into the Shelf’s cartridge. For the row view.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The pictures of the slot are <code>shelf.slot.back</code>, behind the cartridge, and <code>shelf.slot.front</code>, in front of it.</p>
+<h2 id="colours">Colours</h2>
+<p>The theme’s colours are named by what they are used for:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>colour.background</code></td>
+<td>The background of every screen</td>
+</tr>
+<tr>
+<td><code>colour.panel</code></td>
+<td>Title bar, footer, panes and dialogs</td>
+</tr>
+<tr>
+<td><code>colour.text</code></td>
+<td>Names and titles</td>
+</tr>
+<tr>
+<td><code>colour.text_dim</code></td>
+<td>Secondary text: counts, the clock, values</td>
+</tr>
+<tr>
+<td><code>colour.accent</code></td>
+<td>The selected row and the line under the title bar</td>
+</tr>
+<tr>
+<td><code>colour.line</code></td>
+<td>Scroll bars and rules</td>
+</tr>
+<tr>
+<td><code>colour.hint_key</code></td>
+<td>Button names in the hints</td>
+</tr>
+</tbody>
+</table></div>
+<p>Set at least <code>background</code>, <code>text</code> and <code>accent</code>. A colour that is not set is worked out from the others.</p>
+<p>A theme whose text is hard to read cannot be used. Text needs a contrast of at least 4.5:1 with the background and panel
+colours, and with at least 98% of each background picture.</p>
+<h2 id="backgrounds">Backgrounds</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Picture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>background.picture</code></td>
+<td>One picture under every screen</td>
+</tr>
+<tr>
+<td><code>background.tile</code></td>
+<td>A small picture repeated across the screen</td>
+</tr>
+<tr>
+<td><code>background.picture.GBA</code></td>
+<td>The Game Boy Advance’s own picture</td>
+</tr>
+<tr>
+<td><code>background.system</code></td>
+<td>A picture for every system, from a pattern</td>
+</tr>
+<tr>
+<td><code>background.dim</code></td>
+<td>Mixes the pictures towards the background colour. 0.3 to 0.5 makes most busy pictures readable.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A system’s picture is shown on its game lists, and on the main screen while the system is selected. A pattern names
+every system’s picture at once:</p>
+<pre><code>background.system = art/bg/${system.theme}.png
+</code></pre>
+<p><code>${system.theme}</code> becomes each system’s ES-DE name, such as <code>gba</code> or <code>megadrive</code>, and <code>${system}</code> becomes its key, such
+as <code>GBA</code>. Pictures made for ES-DE themes can therefore keep their file names.</p>
+<p>When Settings &gt; Appearance &gt; Background is not set to Theme, the menu shows that colour and no theme pictures.</p>
+<h2 id="fonts">Fonts</h2>
+<p><code>font.body</code> selects one of the menu’s own fonts for lists and Settings: <code>classic</code>, <code>rounded</code>, <code>recursive</code>, <code>ubuntu</code> or
+<code>departure</code>.</p>
+<p>A theme can add fonts of its own for the title bar and for moved text. Each has a name, here <code>title</code>, and needs a size:</p>
+<pre><code>face.title.file = fonts/Title.ttf
+font.title_bar.face = title
+font.title_bar.size = 0.065
+font.title_bar.size_large = 0.08
+</code></pre>
+<p>These fonts draw the characters of English and other Western European languages. For pixel fonts, <code>face.title.grid</code>
+keeps every pixel sharp.</p>
+<h2 id="move-text">Move text</h2>
+<p>A theme can move, align, resize, recolour or hide these texts:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Text</th>
+<th>Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>System name and game count (row view)</td>
+<td><code>home.name</code>, <code>home.count</code></td>
+</tr>
+<tr>
+<td>Name and count line (artwork view)</td>
+<td><code>home.info</code></td>
+</tr>
+<tr>
+<td>Button help (row and artwork views)</td>
+<td><code>home.help</code></td>
+</tr>
+<tr>
+<td>Clock and battery on the main screen</td>
+<td><code>home.clock</code>, <code>home.status</code></td>
+</tr>
+<tr>
+<td>The selected game’s name and position</td>
+<td><code>games.name</code>, <code>games.place</code></td>
+</tr>
+<tr>
+<td>Clock and battery on game lists</td>
+<td><code>games.clock</code>, <code>games.status</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><code>pos</code> sets where the text goes, and <code>origin</code> which point of the text that is: <code>0 0</code> is its top left corner, <code>1 1</code> its
+bottom right corner. This places the game’s position, such as “4/7”, in the bottom right corner of the Shelf, just above
+the footer:</p>
+<pre><code>games.place.pos = 0.97 1
+games.place.origin = 1 1
+games.place.area = content
+</code></pre>
+<p>With <code>area = content</code>, the position is measured between the title bar and the footer, so the text stays clear of them at
+both text sizes.</p>
+<p>The row and artwork views and the Shelf have room for moved text. In the other views, the lists fill the screen.</p>
+<h2 id="screen-sizes">Screen sizes</h2>
+<p>The menu converts a theme for the screen it runs on. A theme should work at every screen size:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Size</th>
+<th>Shape</th>
+<th>Devices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>640 × 480</td>
+<td>4:3</td>
+<td>R36S, RG28XX, RG35XX and RG40XX models</td>
+</tr>
+<tr>
+<td>720 × 480</td>
+<td>3:2</td>
+<td>RG SP, RG34XX, RG34XX SP</td>
+</tr>
+<tr>
+<td>720 × 540</td>
+<td>4:3</td>
+<td>A10 Mini V4</td>
+</tr>
+<tr>
+<td>720 × 720</td>
+<td>1:1</td>
+<td>RG CubeXX, R36 Plus</td>
+</tr>
+<tr>
+<td>1024 × 768</td>
+<td>4:3</td>
+<td>R36H Pro Max</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lengths given as a share of the screen suit every size. To set a value for one size only, put it in a section for that
+size, after the other keys:</p>
+<pre><code>[size 720x720]
+home.name.pos = 0.06 0.16
+</code></pre>
+<p>Pictures are scaled to cover the screen. A 4:3 background loses its top and bottom on a 3:2 screen, and its sides on a
+square screen. To avoid this, give that size a background of its own in its section.</p>
+<p>A picture file can be up to 4096 × 4096 pixels and 16 MB, and the theme’s files up to 64 MB together.</p>
+<h2 id="preview-a-theme">Preview a theme</h2>
+<p>The preview tool shows a theme’s screens on a Mac or Linux computer, as the device draws them, and lists every problem.
+It needs Python 3, make and a C compiler. On macOS, install the compiler with <code>xcode-select --install</code>. On Debian or
+Ubuntu, install <code>build-essential</code>. To show box art in the preview, also install the
+<a href="https://github.com/PaperPlaneOS/paperplane-menu/tree/main/kit#requirements">ffmpeg libraries</a>.</p>
+<ol>
+<li>
+<p>Download the menu’s source code, which contains the kit:</p>
+<pre><code>git clone https://github.com/PaperPlaneOS/paperplane-menu.git
+cd paperplane-menu
+</code></pre>
+</li>
+<li>
+<p>Run the preview tool with the theme’s folder, here the starter theme. The first run takes a few minutes.</p>
+<pre><code>python3 tools/theme_preview.py kit/starter
+</code></pre>
+</li>
+<li>
+<p>Open <code>out/preview/starter/index.html</code> in a browser.</p>
+</li>
+</ol>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--watch</code></td>
+<td>Runs again when a file of the theme changes. The open page reloads itself.</td>
+</tr>
+<tr>
+<td><code>--size 720x480</code></td>
+<td>Shows only this screen size</td>
+</tr>
+<tr>
+<td><code>--all-sizes</code></td>
+<td>Adds the larger sizes, such as 1024 × 768</td>
+</tr>
+</tbody>
+</table></div>
+<p>A theme is ready when the report shows no warnings and every size is built.</p>
+<h2 id="install-a-theme">Install a theme</h2>
+<ol>
+<li>Copy the theme’s folder to <code>GAMES/PaperPlane/themes/</code> on the card.</li>
+<li>Select it in Settings &gt; Appearance &gt; Theme. The menu shows “Preparing theme” while it converts the theme for the
+   screen.</li>
+</ol>
+<p>After the theme’s files change on the card, the menu converts the theme again after the next start.</p>
+<p>If the theme cannot be used, the menu keeps its built-in look, and the hint at the bottom of Settings shows the reason
+while the Theme row is selected:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Can’t open theme (Update PaperPlane)</td>
+<td>The theme needs a newer version of PaperPlane</td>
+</tr>
+<tr>
+<td>Can’t open theme (Low contrast)</td>
+<td>A colour is hard to read on its background</td>
+</tr>
+<tr>
+<td>Can’t open theme (Doesn’t fit screen)</td>
+<td>Text does not fit on this screen, or overlaps other text</td>
+</tr>
+<tr>
+<td>Can’t open theme (Too large)</td>
+<td>A file or the theme is over its size limit</td>
+</tr>
+<tr>
+<td>Can’t open theme (Read error)</td>
+<td><code>theme.txt</code> could not be read</td>
+</tr>
+<tr>
+<td>Can’t open theme (Damaged file)</td>
+<td>A picture or font could not be read</td>
+</tr>
+<tr>
+<td>Can’t open theme</td>
+<td>Another problem</td>
+</tr>
+</tbody>
+</table></div>
+<p>The file <code>errors.txt</code> in the theme’s folder lists each problem, with the line of <code>theme.txt</code> it is on.</p>
+<h2 id="licences-and-sharing">Licences and sharing</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>theme.author</code></td>
+<td>The author’s name</td>
+</tr>
+<tr>
+<td><code>theme.licence</code></td>
+<td>The licence, as an SPDX name such as <code>CC-BY-4.0</code> or <code>CC0-1.0 AND OFL-1.1</code></td>
+</tr>
+<tr>
+<td><code>theme.licence_file</code></td>
+<td>The licence text in the folder, such as <code>LICENSE.txt</code></td>
+</tr>
+<tr>
+<td><code>theme.credits.1</code></td>
+<td>A credit for a font, a picture or the theme it is based on. Number further credits 2, 3 and so on.</td>
+</tr>
+<tr>
+<td><code>theme.noncommercial</code></td>
+<td><code>on</code> if the theme may not be used commercially</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use only pictures and fonts that you made or that you are allowed to share. Logos, box art, screenshots and photos of
+products usually belong to others.</p>
+<p>To share a theme, share its folder, for example as a zip file.</p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a class="previous" href="menu-and-themes.html"><small>Previous</small>Menu and themes</a><a class="next" href="scraper.html"><small>Next</small>Scraper</a></nav>
+</main>
+<nav class="toc" aria-labelledby="toc"><h2 id="toc">On this page</h2><ul><li><a href="#what-a-theme-can-change">What a theme can change</a></li><li><a href="#start-from-the-theme-kit">Start from the theme kit</a></li><li><a href="#the-theme-folder">The theme folder</a></li><li><a href="#write-themetxt">Write theme.txt</a></li><li><a href="#the-main-screen">The main screen</a></li><li><a href="#game-lists">Game lists</a></li><li><a href="#colours">Colours</a></li><li><a href="#backgrounds">Backgrounds</a></li><li><a href="#fonts">Fonts</a></li><li><a href="#move-text">Move text</a></li><li><a href="#screen-sizes">Screen sizes</a></li><li><a href="#preview-a-theme">Preview a theme</a></li><li><a href="#install-a-theme">Install a theme</a></li><li><a href="#licences-and-sharing">Licences and sharing</a></li></ul></nav>
+</div>
+<footer class="foot">
+  <p>PaperPlane is free software under the GPL&nbsp;3.0. Games and BIOS files are not included.</p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/PaperPlaneOS/paperplane">Firmware source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane-menu">Menu source</a>
+    <a href="https://github.com/PaperPlaneOS/paperplane/issues">Report a problem</a>
+    <a href="../credits.html">Credits</a>
+  </nav>
+</footer>
+</body>
+</html>

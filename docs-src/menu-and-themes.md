@@ -58,7 +58,7 @@ Time & language, Power management and Emulators open a page of their own. Press 
 ## Themes
 
 The theme sets the appearance of the menu: the main screen, the game lists, and the colours, fonts and backgrounds of
-every screen. Change it in Settings > Appearance > Theme.
+every screen. Change it in Settings > Appearance > Theme. To create a theme, see [Make a theme](make-a-theme.md).
 
 | Theme | Main screen | Game lists |
 | --- | --- | --- |
